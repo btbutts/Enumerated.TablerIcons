@@ -1,0 +1,58 @@
+# .NET build output and NuGet packages
+[Bb]in/
+[Oo]bj/
+.nuget/
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+nupkg/
+TestResults/
+*.binlog
+
+# Staged SVG copies. The source of truth is the tabler-icons submodule.
+Avalonia/**/icons/*.svg
+
+# Visual Studio / Rider user files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+.idea/
+*.sln.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift / Xcode / SPM build products. Do not commit these.
+.build/
+.swiftpm/
+.swift-version
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+Package.resolved
+indexstore/
+*.dSYM/
+
+# Compiled native libraries produced by a Swift build
+*.o
+*.a
+
+# Editor leftovers
+*~
+*.swp
