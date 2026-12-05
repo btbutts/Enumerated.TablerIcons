@@ -7,5 +7,29 @@
 	],
 	"settings": {
 		"dotnet.defaultSolution": "Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx"
+	},
+	"launch": {
+		"configurations": [
+			{
+				"type": "swift",
+				"request": "launch",
+				"args": [],
+				"cwd": "${workspaceFolder:Enumerated.TablerIcons}",
+				"name": "Debug IconPreview (Enumerated.TablerIcons)",
+				"target": "IconPreview",
+				"configuration": "debug",
+				"preLaunchTask": "swift: Build Debug IconPreview (Enumerated.TablerIcons)"
+			},
+			{
+				"type": "swift",
+				"request": "launch",
+				"args": [],
+				"cwd": "${workspaceFolder:Enumerated.TablerIcons}",
+				"name": "Release IconPreview (Enumerated.TablerIcons)",
+				"target": "IconPreview",
+				"configuration": "release",
+				"preLaunchTask": "swift: Build Release IconPreview (Enumerated.TablerIcons)"
+			}
+		]
 	}
 }
