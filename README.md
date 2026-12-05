@@ -7,13 +7,15 @@ Icon names match across both languages: the Tabler icon `trash-x` is `IconTrashX
 | Package | Identifier |
 | --- | --- |
 | NuGet | `Enumerated.TablerIcons.Avalonia` |
-| Swift | `EnumeratedTablerIcons` |
+| Swift Lib | `EnumeratedTablerIcons` |
 
 License is [License.md](License.md) (MIT, Tabler Icons + the Avalonia wrapper + this repository).
 
 The Avalonia projects under `Avalonia/src` started from [Epacik/tabler-icons-avalonia](https://github.com/Epacik/tabler-icons-avalonia) but has now significantly diverged in that this Solution vendors the Tabler Icon SVG paths into native C#.
 
-The Swift library is `Swift/Sources/EnumeratedTablerIcons`. Both are generated from the submodule when the Avalonia solution builds.
+The Swift library is `Swift/Sources/EnumeratedTablerIcons`. Both are generated from the submodule when the Avalonia solution builds. When `Enumerated.TablerIcons.Avalonia.Generator` writes the SVG paths into `Swift/Sources/EnumeratedTablerIcons/Generated/Catalog*.swift` it converts the Tabler relative paths to Absolute. This ensures that his library can be easier implemented in cross-platform applications, such as for Android using [`skip`](https://github.com/skiptools/skip) (Native Swift Compilation leveraging Android SDK).
+
+The paths `Enumerated.TablerIcons.Avalonia.Generator` writes to `Avalonia/src/Enumerated.TablerIcons.Avalonia/Generated/{Filled,Outline}.md` are still relative, but the performance gain is not having to rely on `Avalonia.Skia` which can be beneficial for WASM and Native AOT applications.
 
 ## Usage
 
