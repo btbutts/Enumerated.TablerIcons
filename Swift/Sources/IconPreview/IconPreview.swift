@@ -15,8 +15,10 @@ struct IconPreviewApp: App {
             object: nil,
             queue: .main
         ) { notification in
-            guard let window = notification.object as? NSWindow else { return }
-            WindowChrome.makeResizable(window)
+            MainActor.assumeIsolated {
+                guard let window = notification.object as? NSWindow else { return }
+                WindowChrome.makeResizable(window)
+            }
         }
     }
 
@@ -25,7 +27,7 @@ struct IconPreviewApp: App {
             IconPreviewView()
                 .onAppear {
                     NSApplication.shared.activate()
-                    DispatchQueue.main.async {
+                    Task { @MainActor in
                         NSApplication.shared.windows.forEach(WindowChrome.makeResizable)
                     }
                 }
@@ -34,6 +36,7 @@ struct IconPreviewApp: App {
     }
 }
 
+@MainActor
 private enum WindowChrome {
     static func makeResizable(_ window: NSWindow) {
         window.styleMask.insert(.resizable)
