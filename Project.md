@@ -1,0 +1,131 @@
+# Enumerated.TablerIcons
+
+One repository for native Tabler icon wrappers. The SVG files stay in the upstream [tabler-icons](https://github.com/tabler/tabler-icons) submodule. This repo only owns the Avalonia and Swift projections of those files.
+
+## Why this layout
+
+Community wrappers (`TablerIcons.Avalonia`, the various Swift ports) copy icons into their own trees and then fall behind. Their histories have diverged far enough that rebasing onto `tabler/tabler-icons` is not practical, and none of Tabler's framework packages are useful here. The only input that matters is the SVG paths:
+
+- `resources/submodules/tabler-icons/icons/outline/*.svg`
+- `resources/submodules/tabler-icons/icons/filled/*.svg`
+
+Updating icons is `git submodule update` (or a pin bump) followed by a rebuild. Nothing in Tabler's own source has to merge into this repo.
+
+## Names
+
+Published identifiers are prefixed so they do not collide with the upstream Tabler name or with `TablerIcons.Avalonia` on NuGet.
+
+| Surface | Name |
+| --- | --- |
+| GitHub repository | `Enumerated.TablerIcons` |
+| NuGet package / Avalonia assembly | `Enumerated.TablerIcons.Avalonia` |
+| Solution | `Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx` |
+| Swift package (Swift Package Index product) | `EnumeratedTablerIcons` |
+| C# icon namespace | `TablerIcons` (kept so generated members stay `IconTrashX`) |
+
+Projects, all under `Avalonia/src/`:
+
+- `Enumerated.TablerIcons.Avalonia`
+- `Enumerated.TablerIcons.Avalonia.Generator`
+- `Enumerated.TablerIcons.Avalonia.Preview`
+- `Enumerated.TablerIcons.Avalonia.Preview.Desktop`
+
+The public icon namespace stays `TablerIcons` on purpose. Renaming the assembly does not rename `IconTrashX`.
+
+## Icon identifiers
+
+Official Tabler names are kebab-case (`trash-x`). Both languages expose the same identifier the existing Avalonia generator already produces:
+
+1. Split the file stem on `-` and `_`.
+2. Pascal-case each segment.
+3. Prefix `Icon`.
+4. Filled variants get a `Filled` suffix.
+
+| SVG | Identifier |
+| --- | --- |
+| `icons/outline/trash-x.svg` | `IconTrashX` |
+| `icons/filled/trash-x.svg` | `IconTrashXFilled` |
+
+The Avalonia library still implements that rule by staging filled files as `*-filled.svg` before the source generator runs (`GetPascalName` in the generator). The Swift generator, when it is written, must use the same rule so a call site can use one name in both codebases.
+
+## Submodule pin
+
+| | |
+| --- | --- |
+| Path | `resources/submodules/tabler-icons` |
+| URL | `https://github.com/tabler/tabler-icons.git` |
+| Release | `v3.55.0` |
+| Commit | `61253b1946364dd4bb187b423eb43ff5b52ed8fd` |
+
+The gitlink is pinned to that commit. `.gitmodules` does not track a moving branch. Bump the pin on purpose when a newer Tabler release should ship.
+
+Clone with the icons present:
+
+```bash
+git clone --recurse-submodules https://github.com/btbutts/Enumerated.TablerIcons.git
+```
+
+If the repo is already cloned:
+
+```bash
+git submodule update --init --recursive
+```
+
+## Repository layout
+
+```
+/
+├── License.md
+├── Project.md
+├── Package.swift                          # Swift package manifest (repository root; see below)
+├── global.json                            # .NET SDK 10 or newer
+├── resources/submodules/tabler-icons/     # git submodule, SVG source of truth
+├── Avalonia/src/
+│   ├── Directory.Build.props
+│   ├── Enumerated.TablerIcons.Avalonia.slnx
+│   ├── Enumerated.TablerIcons.Avalonia/
+│   ├── Enumerated.TablerIcons.Avalonia.Generator/
+│   ├── Enumerated.TablerIcons.Avalonia.Preview/
+│   └── Enumerated.TablerIcons.Avalonia.Preview.Desktop/
+└── Swift/Sources/EnumeratedTablerIcons/   # Swift sources (not a second package root)
+```
+
+## Avalonia / .NET
+
+- The library, preview, and desktop projects target `net10.0` (the floor is .NET 10; `global.json` rolls forward to a newer installed SDK).
+- The Roslyn generator stays `netstandard2.0`. Analyzers have to load into the compiler host; that target is not the app TFM.
+- At build time the library project globs the submodule, copies outline icons to `obj/<configuration>/net10.0/tabler-icons/<name>.svg` and filled icons to `obj/<configuration>/net10.0/tabler-icons/<name>-filled.svg`, then passes those files to the generator as `AdditionalFiles`. The parent directory name ends in `icons`, which is what `GetIsIcon` checks. The staged copies are build output and are not committed.
+- Relative path from `Avalonia/src/` to the icons is `../../resources/submodules/tabler-icons/icons`.
+- NuGet metadata: package id `Enumerated.TablerIcons.Avalonia`, license file `License.md`, repository `https://github.com/btbutts/Enumerated.TablerIcons`. Package version starts at `0.1.0` and is independent from the Tabler release pin (`v3.55.0` is the icon catalog, not the wrapper version).
+- The generator is a project analyzer reference. It is not packed on build. Pack the library project when publishing.
+
+The Avalonia control code started from [Epacik/tabler-icons-avalonia](https://github.com/Epacik/tabler-icons-avalonia) (Damian 'Epat' Kuśmierz). Icon artwork is Paweł Kuna's Tabler Icons. Both are MIT; see [License.md](License.md).
+
+## Swift
+
+Scaffolding only. The real generator comes after the Avalonia path is settled, and it should follow the same staging idea: read the submodule, emit `IconTrashX` / `IconTrashXFilled`, do not vendor SVGs.
+
+### Swift Package Index
+
+The package has to be indexable later. Requirements applied here:
+
+- The repository is public.
+- `Package.swift` is in the **repository root**, not under `Swift/`. Swift Package Manager and Swift Package Index both resolve a remote git URL from the root manifest. Sources still live under `Swift/Sources/EnumeratedTablerIcons` via the target `path`.
+- Tools version is Swift 6.0 (built with the Swift 6.x toolchain, including Swift 6.3).
+- The product name is `EnumeratedTablerIcons`.
+- A semantic-version tag is required before the index will list it. Do not tag until `swift package dump-package` prints valid JSON and the package compiles.
+- Package URLs used by the index include the `https://` scheme and the `.git` suffix: `https://github.com/btbutts/Enumerated.TablerIcons.git`.
+- No dependencies yet. Keep it that way unless a dependency is known to compile for every platform this package claims.
+
+### Skip (Android)
+
+The first consumer is a Swift mobile app built with [Skip](https://github.com/skiptools/skip) (Skip Fuse / Swift SDK for Android), which transpiles Swift into Kotlin and Jetpack Compose. Constraints for this library:
+
+- Shared code may `import SwiftUI` and `import Foundation`.
+- Do not take a dependency that is not Skip-friendly. If a dependency cannot cross to Android, it has to be split into two graphs; that split is what this package is trying to avoid.
+- AppKit-only API, when it is added, stays behind `#if canImport(AppKit)` so the Android build does not see it.
+- The package is a plain Swift package. Skip consumes it as a Swift library; this repo does not import Skip.
+
+## License
+
+[License.md](License.md) is the MIT license used by `tabler/tabler-icons` and by `Epacik/tabler-icons-avalonia` (the Avalonia license already included the Tabler copyright). Brian Butts is added as a copyright holder for this repository's wrapper code. The icon SVGs remain Paweł Kuna's work under the same MIT terms and travel with the submodule; do not relicense them.
