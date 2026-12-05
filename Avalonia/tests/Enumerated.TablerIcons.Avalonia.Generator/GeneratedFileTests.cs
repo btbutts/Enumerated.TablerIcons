@@ -45,5 +45,39 @@ public class GeneratedFileTests
         Assert.DoesNotContain("IconHeartOutline", source);
     }
 
+    [Fact]
+    public void Swift_catalog_matches_a_fresh_generator_run()
+    {
+        var csharp = Directory.CreateTempSubdirectory("tabler-icons-csharp");
+        var swift = Directory.CreateTempSubdirectory("tabler-icons-swift");
+        try
+        {
+            var exit = Program.Main(["--icons", Repo.IconsDirectory, "--out", csharp.FullName, "--swift-out", swift.FullName]);
+            Assert.Equal(0, exit);
+
+            var committed = Directory.GetFiles(Repo.SwiftGeneratedDirectory, "*.swift")
+                .Select(Path.GetFileName)
+                .OrderBy(name => name, StringComparer.Ordinal)
+                .ToArray();
+            var generated = Directory.GetFiles(swift.FullName, "*.swift")
+                .Select(Path.GetFileName)
+                .OrderBy(name => name, StringComparer.Ordinal)
+                .ToArray();
+            Assert.Equal(committed, generated);
+            foreach (var name in committed)
+            {
+                Assert.NotNull(name);
+                var expected = Normalize(File.ReadAllText(Path.Combine(Repo.SwiftGeneratedDirectory, name!)));
+                var actual = Normalize(File.ReadAllText(Path.Combine(swift.FullName, name!)));
+                Assert.Equal(expected, actual);
+            }
+        }
+        finally
+        {
+            csharp.Delete(recursive: true);
+            swift.Delete(recursive: true);
+        }
+    }
+
     static string Normalize(string text) => text.Replace("\r\n", "\n", StringComparison.Ordinal).Replace('\r', '\n');
 }

@@ -116,7 +116,11 @@ The Avalonia control code started from [Epacik/tabler-icons-avalonia](https://gi
 
 ## Swift
 
-Scaffolding only. The real generator comes after this Avalonia path, and it must use the same names: read the submodule, emit `IconTrashX` / `IconTrashXFilled`.
+The Swift package reads the same submodule through the Avalonia generator. `dotnet build Avalonia/src/Enumerated.TablerIcons.Avalonia.Generator` rewrites both `Avalonia/src/Enumerated.TablerIcons.Avalonia/Generated/*.g.cs` and `Swift/Sources/EnumeratedTablerIcons/Generated/*.swift`. The C# files keep the original SVG `d` strings. The Swift files store those paths as absolute `M`/`L`/`C`/`Z` commands in the 24×24 grid. Quadratics are exact cubics. Arcs are cubics of at most 90 degrees. Stroke width is not stored.
+
+`public enum Icons` has one case per icon, with the same names as the Avalonia enum: `IconTrashX` and `IconTrashXFilled`. `TablerIcon` is the SwiftUI view. Its `width`, `height`, and `strokeWidth` are independent. `strokeWidth` is in the 24-unit grid, so it scales with the icon unless the caller changes it. AppKit drawing is `TablerIcon.nsImage`, compiled only with `#if canImport(AppKit)`.
+
+After the generator has written the Swift files, compile the package with the Swift toolchain. `Package.swift` stays at the repository root and has no dependencies. The generator does not have to run again until the submodule pin or the generator changes.
 
 ### Swift Package Index
 

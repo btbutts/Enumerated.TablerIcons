@@ -11,6 +11,7 @@ internal static class Program
     {
         string? icons = null;
         string? output = null;
+        string? swiftOutput = null;
         for (var i = 0; i < args.Length; i++)
         {
             switch (args[i])
@@ -21,8 +22,11 @@ internal static class Program
                 case "--out" when i + 1 < args.Length:
                     output = args[++i];
                     break;
+                case "--swift-out" when i + 1 < args.Length:
+                    swiftOutput = args[++i];
+                    break;
                 default:
-                    Console.Error.WriteLine("Usage: Enumerated.TablerIcons.Avalonia.Generator --icons <icons-dir> --out <generated-dir>");
+                    Console.Error.WriteLine("Usage: Enumerated.TablerIcons.Avalonia.Generator --icons <icons-dir> --out <csharp-dir> [--swift-out <swift-dir>]");
                     return 2;
             }
         }
@@ -45,6 +49,8 @@ internal static class Program
         WriteIfChanged(iconsPath, WriteIcons(records));
         WriteIfChanged(outlinePath, WriteCatalog("OutlineIcons", outline));
         WriteIfChanged(filledPath, WriteCatalog("FilledIcons", filled));
+        if (swiftOutput is not null)
+            SwiftSources.Write(Path.GetFullPath(swiftOutput), records);
         File.WriteAllText(Path.Combine(output, ".generate-stamp"), $"{records.Count}\n");
 
         Console.WriteLine($"Generated {records.Count} icons ({outline.Length} outline, {filled.Length} filled).");

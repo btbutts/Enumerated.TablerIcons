@@ -29,6 +29,7 @@
     <PackageLicenseFile>License.md</PackageLicenseFile>
     <IconGeneratorProject>$(MSBuildThisFileDirectory)..\Enumerated.TablerIcons.Avalonia.Generator\Enumerated.TablerIcons.Avalonia.Generator.csproj</IconGeneratorProject>
     <TablerIconGeneratedDir>$(MSBuildThisFileDirectory)Generated</TablerIconGeneratedDir>
+    <TablerSwiftGeneratedDir>$(MSBuildThisFileDirectory)..\..\..\Swift\Sources\EnumeratedTablerIcons\Generated</TablerSwiftGeneratedDir>
   </PropertyGroup>
 
   <ItemGroup>
@@ -43,6 +44,7 @@
     <Compile Include="Generated\Icons.g.cs" />
     <Compile Include="Generated\Outline.g.cs" />
     <Compile Include="Generated\Filled.g.cs" />
+    <ProjectReference Include="$(IconGeneratorProject)" ReferenceOutputAssembly="false" PrivateAssets="All" />
   </ItemGroup>
 
   <ItemGroup>
@@ -68,12 +70,12 @@
           Condition="'$(DesignTimeBuild)' != 'true'">
     <MSBuild Projects="$(IconGeneratorProject)"
              Targets="Build"
-             Properties="Configuration=$(Configuration)" />
+             Properties="Configuration=$(Configuration);SkipTablerIconGeneration=true" />
     <MSBuild Projects="$(IconGeneratorProject)"
              Targets="GetTargetPath"
-             Properties="Configuration=$(Configuration)">
+             Properties="Configuration=$(Configuration);SkipTablerIconGeneration=true">
       <Output TaskParameter="TargetOutputs" ItemName="IconGeneratorAssembly" />
     </MSBuild>
-    <Exec Command="dotnet exec %(IconGeneratorAssembly.Identity) --icons $(TablerIconsSubmodule)icons --out $(TablerIconGeneratedDir)" />
+    <Exec Command="dotnet exec %(IconGeneratorAssembly.Identity) --icons $(TablerIconsSubmodule)icons --out $(TablerIconGeneratedDir) --swift-out $(TablerSwiftGeneratedDir)" />
   </Target>
 </Project>

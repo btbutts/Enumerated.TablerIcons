@@ -8,6 +8,8 @@ static class Repo
 
     public static string GeneratedDirectory => Path.Combine(Root, "Avalonia", "src", "Enumerated.TablerIcons.Avalonia", "Generated");
 
+    public static string SwiftGeneratedDirectory => Path.Combine(Root, "Swift", "Sources", "EnumeratedTablerIcons", "Generated");
+
     static string FindRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

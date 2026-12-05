@@ -13,4 +13,28 @@
   <ItemGroup>
     <InternalsVisibleTo Include="Enumerated.TablerIcons.Avalonia.Generator.Tests" />
   </ItemGroup>
+
+  <ItemGroup>
+    <TablerIconSvgs Include="$(TablerIconsOutlineDir)*.svg" />
+    <TablerIconSvgs Include="$(TablerIconsFilledDir)*.svg" />
+    <UpToDateCheckInput Include="@(TablerIconSvgs)" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TablerIconGeneratedDir>$(MSBuildThisFileDirectory)../Enumerated.TablerIcons.Avalonia/Generated/</TablerIconGeneratedDir>
+    <TablerSwiftGeneratedDir>$(MSBuildThisFileDirectory)../../../Swift/Sources/EnumeratedTablerIcons/Generated/</TablerSwiftGeneratedDir>
+  </PropertyGroup>
+
+  <!--
+    Direct `dotnet build` of this project rewrites the C# catalogs and the Swift sources.
+    The library build sets SkipTablerIconGeneration and runs the same command itself,
+    so a solution build does not write the files twice at the same time.
+  -->
+  <Target Name="WriteTablerIconSources"
+          AfterTargets="Build"
+          Inputs="@(TablerIconSvgs);@(Compile)"
+          Outputs="$(TablerIconGeneratedDir).generate-stamp"
+          Condition="'$(DesignTimeBuild)' != 'true' AND '$(SkipTablerIconGeneration)' != 'true'">
+    <Exec Command="dotnet exec $(TargetPath) --icons $(TablerIconsSubmodule)icons --out $(TablerIconGeneratedDir) --swift-out $(TablerSwiftGeneratedDir)" />
+  </Target>
 </Project>
