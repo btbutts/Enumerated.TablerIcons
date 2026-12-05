@@ -1,0 +1,144 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ti="using:TablerIcons"
+        x:Class="Enumerated.TablerIcons.Avalonia.Visual.MainWindow"
+        Title="Enumerated.TablerIcons.Avalonia visual check"
+        Width="980"
+        Height="820"
+        Background="#C8C8C8">
+    <Window.Styles>
+        <Style Selector="Button.icon-host">
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="MinWidth" Value="0"/>
+            <Setter Property="MinHeight" Value="0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="TextBlock.caption">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="TextAlignment" Value="Center"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="MaxWidth" Value="160"/>
+        </Style>
+        <Style Selector="TextBlock.row-title">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="#222222"/>
+            <Setter Property="Margin" Value="0,0,0,12"/>
+        </Style>
+    </Window.Styles>
+
+    <ScrollViewer>
+        <StackPanel Margin="28" Spacing="28">
+            <TextBlock Text="Package Enumerated.TablerIcons.Avalonia 0.1.0 — 12 icons, mixed filled/outline and outline-only"
+                       FontSize="14"
+                       Foreground="#333333"/>
+
+            <!-- 24×24, StrokeWidth=2 -->
+            <StackPanel>
+                <TextBlock Classes="row-title" Text="24×24 px, StrokeWidth=2"/>
+                <StackPanel Orientation="Horizontal" Spacing="28">
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Button Classes="icon-host" Width="40" Height="40">
+                            <ti:TablerIcon Icon="IconHeart" Width="24" Height="24" StrokeWidth="2" Brush="#C41E3A"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Button>
+                        <TextBlock Classes="caption" Text="Button · IconHeart · outline pair · #C41E3A"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Button Classes="icon-host" Width="40" Height="40">
+                            <ti:TablerIcon Icon="IconHeartFilled" Width="24" Height="24" StrokeWidth="2" Brush="#1B4F72"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Button>
+                        <TextBlock Classes="caption" Text="Button · IconHeartFilled · filled pair · #1B4F72"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Border Width="40" Height="40">
+                            <ti:TablerIcon Icon="IconAbacus" Width="24" Height="24" StrokeWidth="2" Brush="#1D8348"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Classes="caption" Text="Icon · IconAbacus · outline-only · #1D8348"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Border Width="40" Height="40">
+                            <ti:TablerIcon Icon="IconActivity" Width="24" Height="24" StrokeWidth="2" Brush="#6C3483"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Classes="caption" Text="Icon · IconActivity · outline-only · #6C3483"/>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- 48×48, StrokeWidth=4 -->
+            <StackPanel>
+                <TextBlock Classes="row-title" Text="48×48 px, StrokeWidth=4"/>
+                <StackPanel Orientation="Horizontal" Spacing="28">
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Button Classes="icon-host" Width="72" Height="72">
+                            <ti:TablerIcon Icon="IconStar" Width="48" Height="48" StrokeWidth="4" Brush="#D35400"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Button>
+                        <TextBlock Classes="caption" Text="Button · IconStar · outline pair · #D35400"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Button Classes="icon-host" Width="72" Height="72">
+                            <ti:TablerIcon Icon="IconStarFilled" Width="48" Height="48" StrokeWidth="4" Brush="#117A65"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Button>
+                        <TextBlock Classes="caption" Text="Button · IconStarFilled · filled pair · #117A65"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Border Width="72" Height="72">
+                            <ti:TablerIcon Icon="IconFocus2" Width="48" Height="48" StrokeWidth="4" Brush="#1A5276"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Classes="caption" Text="Icon · IconFocus2 · outline-only mixed · #1A5276"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Border Width="72" Height="72">
+                            <ti:TablerIcon Icon="IconPercentage20" Width="48" Height="48" StrokeWidth="4" Brush="#922B21"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Classes="caption" Text="Icon · IconPercentage20 · outline-only mixed · #922B21"/>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- 96×96, StrokeWidth=2 (scales to 8px on screen) -->
+            <StackPanel>
+                <TextBlock Classes="row-title" Text="96×96 px, StrokeWidth=2 (8px on screen)"/>
+                <StackPanel Orientation="Horizontal" Spacing="28">
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Button Classes="icon-host" Width="128" Height="128">
+                            <ti:TablerIcon Icon="IconHome" Width="96" Height="96" StrokeWidth="2" Brush="#4A235A"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Button>
+                        <TextBlock Classes="caption" Text="Button · IconHome · outline pair · #4A235A"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Button Classes="icon-host" Width="128" Height="128">
+                            <ti:TablerIcon Icon="IconHomeFilled" Width="96" Height="96" StrokeWidth="2" Brush="#0E6655"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Button>
+                        <TextBlock Classes="caption" Text="Button · IconHomeFilled · filled pair · #0E6655"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Border Width="128" Height="128">
+                            <ti:TablerIcon Icon="IconBrandParsinta" Width="96" Height="96" StrokeWidth="2" Brush="#7B241C"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Classes="caption" Text="Icon · IconBrandParsinta · outline-only opacity · #7B241C"/>
+                    </StackPanel>
+                    <StackPanel Spacing="8" HorizontalAlignment="Center">
+                        <Border Width="128" Height="128">
+                            <ti:TablerIcon Icon="IconTrashX" Width="96" Height="96" StrokeWidth="2" Brush="#1F618D"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Classes="caption" Text="Icon · IconTrashX · outline pair · #1F618D"/>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
