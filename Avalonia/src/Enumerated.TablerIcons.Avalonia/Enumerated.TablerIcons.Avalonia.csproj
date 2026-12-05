@@ -13,15 +13,16 @@
     <AssemblyName>Enumerated.TablerIcons.Avalonia</AssemblyName>
     <PackageId>Enumerated.TablerIcons.Avalonia</PackageId>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <Title>Enumerated Tabler Icons for Avalonia</Title>
+    <Title>Tabler Icons for Avalonia</Title>
     <PackageProjectUrl>https://github.com/btbutts/Enumerated.TablerIcons</PackageProjectUrl>
     <PackageTags>avalonia;tablericons;tabler icons;tabler-icons;tabler;icons;icon;iconset;icon set;iconpack;icon pack</PackageTags>
     <Version>0.1.0</Version>
     <FileVersion>$(Version)</FileVersion>
     <AssemblyVersion>$(Version)</AssemblyVersion>
-    <Description>MIT-licensed Tabler icons for Avalonia. Path data from the tabler-icons submodule is compiled into this package. Icon names follow IconTrashX, and filled variants are IconTrashXFilled.</Description>
+    <Description>Tabler icons enumerated in C# for use with Avalonia, negating the need for a SVG source generator</Description>
     <Authors>Brian Butts</Authors>
-    <PackageReleaseNotes>Icons are compiled path data. Consumers do not run a source generator. See Project.md for the catalog pin.</PackageReleaseNotes>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReleaseNotes>Icons are compiled path data. Consumers do not run a SVG source generator. See Project.md for the catalog pin.</PackageReleaseNotes>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/btbutts/Enumerated.TablerIcons</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
