@@ -1,13 +1,21 @@
 #if os(macOS)
+import AppKit
 import CoreText
 import EnumeratedTablerIcons
 import SwiftUI
 
 @main
 struct IconPreviewApp: App {
+    init() {
+        // A bare executable is an accessory process: clicks work, keystrokes do not.
+        // SwiftUI has no equivalent of the application activation policy.
+        NSApplication.shared.setActivationPolicy(.regular)
+    }
+
     var body: some Scene {
         WindowGroup {
             IconPreviewView()
+                .onAppear { NSApplication.shared.activate() }
         }
         .defaultSize(width: 1210, height: 670)
     }
@@ -20,6 +28,8 @@ struct IconPreviewView: View {
     @State private var iconHeight = 90.0
 
     private static let strokeWidths: [Double] = (2...16).map { Double($0) / 4 }
+    private static let controlHeight: CGFloat = 32
+    private static let arrowSide: CGFloat = 26
 
     private var cellWidth: CGFloat {
         max(IconColumns.nameWidth, iconWidth + 16)
@@ -41,22 +51,13 @@ struct IconPreviewView: View {
                     spacing: 16
                 ) {
                     ForEach(visibleIcons) { entry in
-                        VStack(spacing: 8) {
-                            TablerIcon(
-                                entry.icon,
-                                width: iconWidth,
-                                height: iconHeight,
-                                strokeWidth: strokeWidth,
-                                color: .accentColor
-                            )
-                            VStack(spacing: 0) {
-                                nameLine(entry.firstLine)
-                                nameLine(entry.secondLine ?? " ")
-                                    .opacity(entry.secondLine == nil ? 0 : 1)
-                            }
-                            .frame(width: cellWidth, height: IconColumns.nameBlockHeight, alignment: .top)
-                        }
-                        .frame(width: cellWidth, alignment: .top)
+                        IconTile(
+                            entry: entry,
+                            iconWidth: iconWidth,
+                            iconHeight: iconHeight,
+                            strokeWidth: strokeWidth,
+                            cellWidth: cellWidth
+                        )
                     }
                 }
                 .padding(12)
@@ -73,24 +74,19 @@ struct IconPreviewView: View {
                     .textFieldStyle(.plain)
             }
             .padding(.horizontal, 8)
-            .padding(.vertical, 6)
+            .frame(maxWidth: .infinity)
+            .frame(height: Self.controlHeight)
             .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
 
-            compactMenu("Stroke Width") {
-                Picker("Stroke Width", selection: $strokeWidth) {
-                    ForEach(Self.strokeWidths, id: \.self) { width in
-                        Text(width.formatted(.number.precision(.fractionLength(2)))).tag(width)
-                    }
-                }
-                .labelsHidden()
-                .frame(width: 76)
+            labeledControl("Stroke Width") {
+                strokeMenu
             }
 
-            compactMenu("Width") {
+            labeledControl("Width") {
                 numericBox(value: $iconWidth)
             }
 
-            compactMenu("Height") {
+            labeledControl("Height") {
                 numericBox(value: $iconHeight)
             }
         }
@@ -99,14 +95,39 @@ struct IconPreviewView: View {
         .background(.bar)
     }
 
-    private func compactMenu<Control: View>(_ title: String, @ViewBuilder control: () -> Control) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
+    private func labeledControl<Control: View>(_ title: String, @ViewBuilder control: () -> Control) -> some View {
+        HStack(alignment: .center, spacing: 6) {
             Text(title)
-                .font(.caption2)
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
+                .fixedSize()
             control()
+                .frame(height: Self.controlHeight)
         }
+    }
+
+    private var strokeMenu: some View {
+        Menu {
+            ForEach(Self.strokeWidths, id: \.self) { width in
+                Button(width.formatted(.number.precision(.fractionLength(2)))) {
+                    strokeWidth = width
+                }
+            }
+        } label: {
+            HStack(spacing: 0) {
+                Text(strokeWidth.formatted(.number.precision(.fractionLength(2))))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.leading, 8)
+                Image(systemName: "chevron.down")
+                    .font(.system(size: 11, weight: .semibold))
+                    .frame(width: Self.arrowSide, height: Self.arrowSide)
+                    .padding(.trailing, 3)
+            }
+            .frame(width: 92, height: Self.controlHeight)
+            .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+        }
+        .menuStyle(.borderlessButton)
+        .menuIndicator(.hidden)
         .fixedSize()
     }
 
@@ -115,15 +136,63 @@ struct IconPreviewView: View {
             TextField("", value: value, format: .number.precision(.fractionLength(0)))
                 .textFieldStyle(.plain)
                 .multilineTextAlignment(.trailing)
-                .frame(width: 36)
-            Stepper("", value: value, in: 10...200, step: 5)
-                .labelsHidden()
-                .controlSize(.small)
+                .frame(width: 40)
+            stepButton(systemName: "chevron.up") {
+                value.wrappedValue = min(200, value.wrappedValue + 5)
+            }
+            stepButton(systemName: "chevron.down") {
+                value.wrappedValue = max(10, value.wrappedValue - 5)
+            }
         }
         .padding(.leading, 6)
-        .padding(.trailing, 2)
-        .padding(.vertical, 2)
+        .padding(.trailing, 3)
+        .frame(height: Self.controlHeight)
         .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+    }
+
+    private func stepButton(systemName: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: systemName)
+                .font(.system(size: 11, weight: .semibold))
+                .frame(width: Self.arrowSide, height: Self.arrowSide)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+private struct IconTile: View {
+    let entry: IconEntry
+    let iconWidth: Double
+    let iconHeight: Double
+    let strokeWidth: Double
+    let cellWidth: CGFloat
+
+    @State private var hovering = false
+
+    var body: some View {
+        VStack(spacing: 8) {
+            TablerIcon(
+                entry.icon,
+                width: iconWidth,
+                height: iconHeight,
+                strokeWidth: strokeWidth,
+                color: .accentColor
+            )
+            VStack(spacing: 0) {
+                nameLine(entry.firstLine)
+                nameLine(entry.secondLine ?? " ")
+                    .opacity(entry.secondLine == nil ? 0 : 1)
+            }
+            .frame(width: cellWidth, height: IconColumns.nameBlockHeight, alignment: .top)
+        }
+        .frame(width: cellWidth, alignment: .top)
+        .padding(6)
+        .background(
+            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                .fill(hovering ? Color(nsColor: .unemphasizedSelectedContentBackgroundColor) : Color.clear)
+        )
+        .onHover { hovering = $0 }
     }
 
     private func nameLine(_ text: String) -> some View {
