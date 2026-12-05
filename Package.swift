@@ -10,17 +10,32 @@ let package = Package(
     platforms: [
         .macOS(.v14),
         .iOS(.v17),
+        .tvOS(.v17),
+        .watchOS(.v10),
+        .visionOS(.v1),
     ],
     products: [
         .library(
             name: "EnumeratedTablerIcons",
             targets: ["EnumeratedTablerIcons"]
         ),
+        .executable(
+            name: "IconPreview",
+            targets: ["IconPreview"]
+        ),
     ],
     targets: [
         .target(
             name: "EnumeratedTablerIcons",
             path: "Swift/Sources/EnumeratedTablerIcons",
+            swiftSettings: [
+                .swiftLanguageMode(.v6),
+            ]
+        ),
+        .executableTarget(
+            name: "IconPreview",
+            dependencies: ["EnumeratedTablerIcons"],
+            path: "Swift/Sources/IconPreview",
             swiftSettings: [
                 .swiftLanguageMode(.v6),
             ]
