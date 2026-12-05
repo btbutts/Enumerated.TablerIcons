@@ -1,0 +1,34 @@
+name: Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Install Skia native dependencies
+        run: sudo apt-get update && sudo apt-get install -y libfontconfig1 libfreetype6
+
+      - name: Test
+        run: dotnet test Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx -c Release
+
+      - name: Pack
+        run: dotnet pack Avalonia/src/Enumerated.TablerIcons.Avalonia/Enumerated.TablerIcons.Avalonia.csproj -c Release --output artifacts
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Enumerated.TablerIcons.Avalonia
+          path: artifacts/*
+          if-no-files-found: error
