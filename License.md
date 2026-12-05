@@ -1,7 +1,9 @@
 MIT License
 
 Copyright (c) 2020-2026 Paweł Kuna
+
 Copyright (c) 2024-2026 Damian 'Epat' Kuśmierz
+
 Copyright (c) 2026 Brian Butts
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
