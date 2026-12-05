@@ -21,7 +21,6 @@
     <AssemblyVersion>$(Version)</AssemblyVersion>
     <Description>Tabler icons enumerated in C# for use with Avalonia, negating the need for a SVG source generator</Description>
     <Authors>Brian Butts</Authors>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReleaseNotes>Icons are compiled path data. Consumers do not run a SVG source generator. See Project.md for the catalog pin.</PackageReleaseNotes>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/btbutts/Enumerated.TablerIcons</RepositoryUrl>
