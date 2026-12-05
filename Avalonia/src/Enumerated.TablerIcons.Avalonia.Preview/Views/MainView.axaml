@@ -16,7 +16,7 @@
     <vm:MainViewModel />
   </Design.DataContext>
 
-    <Grid RowDefinitions="50,*,50">
+    <Grid RowDefinitions="50,*">
 
         <Border Margin="10,5">
             <Grid ColumnDefinitions="*,5,140,5,140,5,140">
@@ -130,40 +130,5 @@
           </ItemsPanelTemplate>
         </ItemsControl.ItemsPanel>
       </ListBox>
-        <!--<StackPanel
-            Grid.Row="2"
-            Orientation="Horizontal"
-            HorizontalAlignment="Center"
-            Spacing="10">
-            <Button
-                Content="{ti:TablerIcon IconChevronsLeft}"
-                Command="{Binding GoToFirstPageCommand}"/>
-            <Button
-                Content="{ti:TablerIcon IconChevronLeft}"
-                Command="{Binding GoToPreviousPageCommand}"/>
-            
-            <NumericUpDown 
-                Minimum="1"
-                Maximum="{Binding TotalPages}"
-                Value="{Binding CurrentPage}"
-                Height="20"
-                ShowButtonSpinner="False"
-                FormatString="0"
-                VerticalAlignment="Center"/>
-
-            <TextBlock 
-                FontSize="20"
-                VerticalAlignment="Center">
-                <Run Text="/"/>
-                <Run Text="{Binding TotalPages}"/>
-            </TextBlock>
-            
-            <Button
-                Content="{ti:TablerIcon IconChevronRight}"
-                Command="{Binding GoToNextPageCommand}"/>
-            <Button
-                Content="{ti:TablerIcon IconChevronsRight}"
-                Command="{Binding GoToLastPageCommand}"/>
-        </StackPanel>-->
     </Grid>
 </UserControl>
