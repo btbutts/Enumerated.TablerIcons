@@ -21,9 +21,21 @@ public class PathFlattenTests
         Assert.StartsWith("M 10 0C", flattened);
         Assert.EndsWith(" 0 10", flattened);
         Assert.DoesNotContain("A", flattened);
+        Assert.Equal(1, flattened.Count(character => character == 'C'));
         var midpoint = CubicMidpoint(flattened);
         Assert.InRange(midpoint.X, 6.9, 7.3);
         Assert.InRange(midpoint.Y, 6.9, 7.3);
+    }
+
+    [Fact]
+    public void Exact_quarter_and_three_quarter_arcs_do_not_gain_a_segment()
+    {
+        var wheels = PathFlatten.ToAbsoluteCubics("M7 14a3 3 0 1 1 -3 3m11 0a3 3 0 1 1 -3 3");
+        Assert.Equal(6, wheels.Count(character => character == 'C'));
+
+        var corner = PathFlatten.ToAbsoluteCubics("M2 8v-1.778a3.222 3.222 0 0 1 3.222 -3.222");
+        Assert.Equal(1, corner.Count(character => character == 'C'));
+        Assert.Contains("C 2 4.442539 3.442539 3 5.222 3", corner);
     }
 
     [Fact]

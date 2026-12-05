@@ -265,7 +265,16 @@ internal static class PathFlatten
             else if (sweep && delta < 0)
                 delta += 2 * Math.PI;
 
-            var segments = Math.Max(1, (int)Math.Ceiling(Math.Abs(delta) / (Math.PI / 2d)));
+            // A quarter, half, or three-quarter circle lands on an integer
+            // multiple of 90 degrees. libm on macOS and Linux can round that
+            // value to opposite sides of the integer, and Math.Ceiling then
+            // emits a different number of cubics for the same arc. Snap those
+            // boundaries so the Swift files are identical on both platforms.
+            var ratio = Math.Abs(delta) / (Math.PI / 2d);
+            var nearest = Math.Round(ratio, MidpointRounding.AwayFromZero);
+            if (Math.Abs(ratio - nearest) <= 1e-6)
+                ratio = nearest;
+            var segments = Math.Max(1, (int)Math.Ceiling(ratio - 1e-12));
             var step = delta / segments;
             for (var i = 0; i < segments; i++)
             {
