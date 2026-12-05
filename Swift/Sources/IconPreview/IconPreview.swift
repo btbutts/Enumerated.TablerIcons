@@ -10,14 +10,38 @@ struct IconPreviewApp: App {
         // A bare executable is an accessory process: clicks work, keystrokes do not.
         // SwiftUI has no equivalent of the application activation policy.
         NSApplication.shared.setActivationPolicy(.regular)
+        NotificationCenter.default.addObserver(
+            forName: NSWindow.didBecomeKeyNotification,
+            object: nil,
+            queue: .main
+        ) { notification in
+            guard let window = notification.object as? NSWindow else { return }
+            WindowChrome.makeResizable(window)
+        }
     }
 
     var body: some Scene {
         WindowGroup {
             IconPreviewView()
-                .onAppear { NSApplication.shared.activate() }
+                .onAppear {
+                    NSApplication.shared.activate()
+                    DispatchQueue.main.async {
+                        NSApplication.shared.windows.forEach(WindowChrome.makeResizable)
+                    }
+                }
         }
         .defaultSize(width: 1210, height: 670)
+    }
+}
+
+private enum WindowChrome {
+    static func makeResizable(_ window: NSWindow) {
+        window.styleMask.insert(.resizable)
+        window.minSize = NSSize(width: IconColumns.nameWidth + 32, height: 320)
+        window.maxSize = NSSize(width: 10_000, height: 10_000)
+        if let frameView = window.contentView?.superview {
+            window.invalidateCursorRects(for: frameView)
+        }
     }
 }
 
