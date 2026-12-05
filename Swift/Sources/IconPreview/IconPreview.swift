@@ -15,6 +15,8 @@ struct IconPreviewApp: App {
             object: nil,
             queue: .main
         ) { notification in
+            // Delivered on the main queue. The notification is not Sendable, and it never leaves this thread.
+            nonisolated(unsafe) let notification = notification
             MainActor.assumeIsolated {
                 guard let window = notification.object as? NSWindow else { return }
                 WindowChrome.makeResizable(window)
