@@ -1,25 +1,25 @@
-# Enumerated.TablerIcons
+# Tabler Icons
 
-Native Tabler icon wrappers for Avalonia (`net10.0`) and Swift. SVG files are not copied into this repository. They come from the `tabler-icons` submodule pinned at **v3.55.0**.
+Native Tabler icon wrappers for Avalonia (`net10.0` and newer) and Swift. SVG files are not copied into this repository. They come from the [`tabler-icons`](https://github.com/tabler/tabler-icons) submodule.
 
 Icon names match across both languages: the Tabler icon `trash-x` is `IconTrashX`, and the filled variant is `IconTrashXFilled`.
 
 | Package | Identifier |
 | --- | --- |
 | NuGet | `Enumerated.TablerIcons.Avalonia` |
-| Swift product | `EnumeratedTablerIcons` |
+| Swift | `EnumeratedTablerIcons` |
 
-```bash
-git clone --recurse-submodules https://github.com/btbutts/Enumerated.TablerIcons.git
-```
+License is [License.md](License.md) (MIT, Tabler Icons + the Avalonia wrapper + this repository).
 
-Layout, the Swift Package Index rules, and the Skip/Android constraints are in [Project.md](Project.md). Build and preview commands are in [Contributing.md](Contributing.md). License is [License.md](License.md) (MIT, Tabler Icons + the Avalonia wrapper + this repository).
+The Avalonia projects under `Avalonia/src` started from [Epacik/tabler-icons-avalonia](https://github.com/Epacik/tabler-icons-avalonia) but has now significantly diverged in that this Solution vendors the Tabler Icon SVG paths into native C#.
 
-The Avalonia projects under `Avalonia/src` started from [Epacik/tabler-icons-avalonia](https://github.com/Epacik/tabler-icons-avalonia). The Swift library is `Swift/Sources/EnumeratedTablerIcons`. Both are generated from the submodule when the Avalonia solution builds.
+The Swift library is `Swift/Sources/EnumeratedTablerIcons`. Both are generated from the submodule when the Avalonia solution builds.
 
 ## Usage
 
 Outline icons keep the Tabler stem with no suffix. A filled twin adds `Filled`. An icon with neither word, such as `IconActivity`, exists only as an outline. `Width` and `Height` apply to every icon. `StrokeWidth` applies to outline strokes. The default stroke is `2`, in Tabler's 24×24 grid, and it scales with the icon unless you change it.
+
+### Avalonia Usage
 
 ```xml
 <StackPanel xmlns:ti="using:TablerIcons">
@@ -28,6 +28,8 @@ Outline icons keep the Tabler stem with no suffix. A filled twin adds `Filled`. 
   <ti:TablerIcon Icon="IconActivity" Width="24" Height="24" StrokeWidth="1.5"/>
 </StackPanel>
 ```
+
+### Swift Usage
 
 ```swift
 import EnumeratedTablerIcons
