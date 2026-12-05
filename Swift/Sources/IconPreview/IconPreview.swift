@@ -169,15 +169,15 @@ private enum IconColumns {
         return ceil(widest) + 16
     }()
 
-    /// Names longer than 20 characters break just before the capital closest to the 20th character.
+    /// Names longer than 20 characters break just before the capital closest to the midpoint.
     static func split(_ name: String) -> (String, String?) {
         let characters = Array(name)
         guard characters.count > 20 else { return (name, nil) }
-        let target = 19
+        let midpoint = (characters.count - 1) / 2
         var breakIndex: Int?
         var bestDistance = Int.max
         for index in 1..<characters.count where characters[index].isUppercase {
-            let distance = abs(index - target)
+            let distance = abs(index - midpoint)
             if distance < bestDistance {
                 bestDistance = distance
                 breakIndex = index
