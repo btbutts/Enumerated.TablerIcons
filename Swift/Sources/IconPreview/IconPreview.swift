@@ -49,13 +49,14 @@ struct IconPreviewView: View {
                                 strokeWidth: strokeWidth,
                                 color: .accentColor
                             )
-                            Text(entry.name)
-                                .font(.caption)
-                                .foregroundStyle(.primary)
-                                .lineLimit(1)
-                                .fixedSize(horizontal: true, vertical: false)
+                            VStack(spacing: 0) {
+                                nameLine(entry.firstLine)
+                                nameLine(entry.secondLine ?? " ")
+                                    .opacity(entry.secondLine == nil ? 0 : 1)
+                            }
+                            .frame(width: cellWidth, height: IconColumns.nameBlockHeight, alignment: .top)
                         }
-                        .frame(width: cellWidth)
+                        .frame(width: cellWidth, alignment: .top)
                     }
                 }
                 .padding(12)
@@ -124,30 +125,72 @@ struct IconPreviewView: View {
         .padding(.vertical, 2)
         .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
     }
+
+    private func nameLine(_ text: String) -> some View {
+        Text(text)
+            .font(.system(size: IconColumns.fontSize))
+            .foregroundStyle(.primary)
+            .lineLimit(1)
+            .frame(height: IconColumns.lineHeight, alignment: .center)
+    }
 }
 
 private struct IconEntry: Identifiable {
     let icon: Icons
     let name: String
+    let firstLine: String
+    let secondLine: String?
     var id: Icons { icon }
 }
 
 private enum IconColumns {
-    static let entries: [IconEntry] = Icons.allCases.map { IconEntry(icon: $0, name: String(describing: $0)) }
+    static let fontSize: CGFloat = 11
+    static let lineHeight: CGFloat = 14
+    static let nameBlockHeight = (lineHeight * 2)
 
-    /// Width of the longest icon name at caption size, plus room so neighbors do not touch.
+    static let entries: [IconEntry] = Icons.allCases.map { icon in
+        let name = String(describing: icon)
+        let lines = split(name)
+        return IconEntry(icon: icon, name: name, firstLine: lines.0, secondLine: lines.1)
+    }
+
+    /// Width of the longest displayed line, plus room so neighboring names do not touch.
     static let nameWidth: CGFloat = {
-        let font = CTFontCreateUIFontForLanguage(.system, 12, nil)
-            ?? CTFontCreateWithName(".AppleSystemUIFont" as CFString, 12, nil)
+        let font = CTFontCreateUIFontForLanguage(.system, fontSize, nil)
+            ?? CTFontCreateWithName(".AppleSystemUIFont" as CFString, fontSize, nil)
         let attributes = [kCTFontAttributeName: font] as CFDictionary
         var widest: CGFloat = 0
         for entry in entries {
-            let attributed = CFAttributedStringCreate(nil, entry.name as CFString, attributes)!
-            let line = CTLineCreateWithAttributedString(attributed)
-            widest = max(widest, CGFloat(CTLineGetTypographicBounds(line, nil, nil, nil)))
+            widest = max(widest, lineWidth(entry.firstLine, attributes: attributes))
+            if let secondLine = entry.secondLine {
+                widest = max(widest, lineWidth(secondLine, attributes: attributes))
+            }
         }
-        return ceil(widest) + 24
+        return ceil(widest) + 16
     }()
+
+    /// Names longer than 20 characters break just before the capital closest to the 20th character.
+    static func split(_ name: String) -> (String, String?) {
+        let characters = Array(name)
+        guard characters.count > 20 else { return (name, nil) }
+        let target = 19
+        var breakIndex: Int?
+        var bestDistance = Int.max
+        for index in 1..<characters.count where characters[index].isUppercase {
+            let distance = abs(index - target)
+            if distance < bestDistance {
+                bestDistance = distance
+                breakIndex = index
+            }
+        }
+        guard let breakIndex else { return (name, nil) }
+        return (String(characters[..<breakIndex]), String(characters[breakIndex...]))
+    }
+
+    private static func lineWidth(_ text: String, attributes: CFDictionary) -> CGFloat {
+        let attributed = CFAttributedStringCreate(nil, text as CFString, attributes)!
+        return CGFloat(CTLineGetTypographicBounds(CTLineCreateWithAttributedString(attributed), nil, nil, nil))
+    }
 }
 #else
 @main
