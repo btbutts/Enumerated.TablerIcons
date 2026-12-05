@@ -10,4 +10,7 @@
     <IsPackable>false</IsPackable>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
   </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Enumerated.TablerIcons.Avalonia.Generator.Tests" />
+  </ItemGroup>
 </Project>

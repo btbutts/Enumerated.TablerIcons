@@ -99,9 +99,18 @@ git submodule update --init --recursive
 - Outline stems keep the unsuffixed name (`icons/outline/heart.svg` is `IconHeart`). Filled stems are `IconHeartFilled`. There is no `IconHeartOutline`.
 - The public control is `TablerIcons.TablerIcon`. `Width` and `Height` size the control. The path stays in the 24×24 grid and is scaled uniformly into that rect. `StrokeWidth` defaults to `2`. The pen thickness is in that same grid, so it scales with the icon.
 - NuGet metadata: package id `Enumerated.TablerIcons.Avalonia`, license file `License.md`, repository `https://github.com/btbutts/Enumerated.TablerIcons`. Package version starts at `0.1.0` and is independent from the Tabler release pin (`v3.55.0` is the icon catalog, not the wrapper version).
-- Preview and Preview.Desktop stay in the solution for browsing icons. Both are `IsPackable=false`.
+- Preview and Preview.Desktop stay in the solution for browsing icons. Both are `IsPackable=false`. They do not reference `Avalonia.Diagnostics` (removed in Avalonia 12) or `MyToolkit`.
 
-The build contract and the file list live in [resources/planning/TablerAvaloniaRefactor.md](resources/planning/TablerAvaloniaRefactor.md).
+Tests:
+
+```bash
+dotnet test Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx -c Release
+```
+
+- `Avalonia/tests/Enumerated.TablerIcons.Avalonia.Generator` checks the catalog rules and that `Generated/*.g.cs` matches a fresh generator run.
+- `Avalonia/tests/Enumerated.TablerIcons.Avalonia` renders a fixed sample of 20 icons (pairs plus outline-only) and checks `Width`, `Height`, `StrokeWidth`, and `Brush`.
+
+The build contract and the file list live in [resources/planning/TablerAvaloniaRefactor.md](resources/planning/TablerAvaloniaRefactor.md). A CLI handoff is in [resources/planning/GrokCliHandoff.md](resources/planning/GrokCliHandoff.md).
 
 The Avalonia control code started from [Epacik/tabler-icons-avalonia](https://github.com/Epacik/tabler-icons-avalonia) (Damian 'Epat' Kuśmierz). Icon artwork is Paweł Kuna's Tabler Icons. Both are MIT; see [License.md](License.md).
 

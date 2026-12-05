@@ -62,29 +62,29 @@ internal static class Program
     {
         var builder = new StringBuilder();
         AppendHeader(builder);
-        builder.AppendLine("public enum Icons");
-        builder.AppendLine("{");
+        builder.AppendLf("public enum Icons");
+        builder.AppendLf("{");
         for (var i = 0; i < records.Count; i++)
         {
             builder.Append("    ");
             builder.Append(records[i].Name);
-            builder.AppendLine(i == records.Count - 1 ? "" : ",");
+            builder.AppendLf(i == records.Count - 1 ? "" : ",");
         }
-        builder.AppendLine("}");
-        builder.AppendLine();
-        builder.AppendLine("internal static class IconCatalog");
-        builder.AppendLine("{");
+        builder.AppendLf("}");
+        builder.AppendLf();
+        builder.AppendLf("internal static class IconCatalog");
+        builder.AppendLf("{");
         builder.Append("    internal const int Count = ");
         builder.Append(records.Count.ToString(CultureInfo.InvariantCulture));
-        builder.AppendLine(";");
-        builder.AppendLine();
-        builder.AppendLine("    internal static IconDefinition Get(Icons icon)");
-        builder.AppendLine("    {");
-        builder.AppendLine("        var index = (int)icon;");
-        builder.AppendLine("        if ((uint)index >= Count)");
-        builder.AppendLine("            return default;");
-        builder.AppendLine("        return (index / " + BucketSize.ToString(CultureInfo.InvariantCulture) + ") switch");
-        builder.AppendLine("        {");
+        builder.AppendLf(";");
+        builder.AppendLf();
+        builder.AppendLf("    internal static IconDefinition Get(Icons icon)");
+        builder.AppendLf("    {");
+        builder.AppendLf("        var index = (int)icon;");
+        builder.AppendLf("        if ((uint)index >= Count)");
+        builder.AppendLf("            return default;");
+        builder.AppendLf("        return (index / " + BucketSize.ToString(CultureInfo.InvariantCulture) + ") switch");
+        builder.AppendLf("        {");
         var buckets = (records.Count + BucketSize - 1) / BucketSize;
         for (var bucket = 0; bucket < buckets; bucket++)
         {
@@ -92,21 +92,21 @@ internal static class Program
             builder.Append(bucket.ToString(CultureInfo.InvariantCulture));
             builder.Append(" => Get");
             builder.Append(bucket.ToString(CultureInfo.InvariantCulture));
-            builder.AppendLine("(icon),");
+            builder.AppendLf("(icon),");
         }
-        builder.AppendLine("            _ => default,");
-        builder.AppendLine("        };");
-        builder.AppendLine("    }");
+        builder.AppendLf("            _ => default,");
+        builder.AppendLf("        };");
+        builder.AppendLf("    }");
 
         for (var bucket = 0; bucket < buckets; bucket++)
         {
             var start = bucket * BucketSize;
             var count = Math.Min(BucketSize, records.Count - start);
-            builder.AppendLine();
+            builder.AppendLf();
             builder.Append("    static IconDefinition Get");
             builder.Append(bucket.ToString(CultureInfo.InvariantCulture));
-            builder.AppendLine("(Icons icon) => icon switch");
-            builder.AppendLine("    {");
+            builder.AppendLf("(Icons icon) => icon switch");
+            builder.AppendLf("    {");
             for (var i = 0; i < count; i++)
             {
                 var record = records[start + i];
@@ -117,13 +117,13 @@ internal static class Program
                 builder.Append(type);
                 builder.Append('.');
                 builder.Append(record.Name);
-                builder.AppendLine("(),");
+                builder.AppendLf("(),");
             }
-            builder.AppendLine("        _ => default,");
-            builder.AppendLine("    };");
+            builder.AppendLf("        _ => default,");
+            builder.AppendLf("    };");
         }
 
-        builder.AppendLine("}");
+        builder.AppendLf("}");
         return builder.ToString();
     }
 
@@ -132,8 +132,8 @@ internal static class Program
         var builder = new StringBuilder();
         AppendHeader(builder);
         builder.Append("internal static class ");
-        builder.AppendLine(className);
-        builder.AppendLine("{");
+        builder.AppendLf(className);
+        builder.AppendLf("{");
         foreach (var record in records)
         {
             builder.Append("    internal static global::TablerIcons.IconDefinition ");
@@ -142,21 +142,21 @@ internal static class Program
             if (record.Figures.Count == 1)
             {
                 AppendFigure(builder, "new", record.Figures[0]);
-                builder.AppendLine(";");
+                builder.AppendLf(";");
                 continue;
             }
 
-            builder.AppendLine("new(new global::TablerIcons.IconFigure[]");
-            builder.AppendLine("    {");
+            builder.AppendLf("new(new global::TablerIcons.IconFigure[]");
+            builder.AppendLf("    {");
             foreach (var figure in record.Figures)
             {
                 builder.Append("        ");
                 AppendFigure(builder, "new", figure);
-                builder.AppendLine(",");
+                builder.AppendLf(",");
             }
-            builder.AppendLine("    });");
+            builder.AppendLf("    });");
         }
-        builder.AppendLine("}");
+        builder.AppendLf("}");
         return builder.ToString();
     }
 
@@ -205,11 +205,18 @@ internal static class Program
 
     static void AppendHeader(StringBuilder builder)
     {
-        builder.AppendLine("// <auto-generated>");
-        builder.AppendLine("// Generated by Enumerated.TablerIcons.Avalonia.Generator from the tabler-icons submodule.");
-        builder.AppendLine("// Do not edit. The library build overwrites this file when the icon pin or the generator changes.");
-        builder.AppendLine("#nullable enable");
-        builder.AppendLine("namespace TablerIcons;");
-        builder.AppendLine();
+        builder.AppendLf("// <auto-generated>");
+        builder.AppendLf("// Generated by Enumerated.TablerIcons.Avalonia.Generator from the tabler-icons submodule.");
+        builder.AppendLf("// Do not edit. The library build overwrites this file when the icon pin or the generator changes.");
+        builder.AppendLf("#nullable enable");
+        builder.AppendLf("namespace TablerIcons;");
+        builder.AppendLf();
+    }
+
+    static StringBuilder AppendLf(this StringBuilder builder, string? value = null)
+    {
+        if (value is not null)
+            builder.Append(value);
+        return builder.Append('\n');
     }
 }

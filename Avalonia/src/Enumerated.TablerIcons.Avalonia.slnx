@@ -6,4 +6,6 @@
   <Project Path="Enumerated.TablerIcons.Avalonia.Preview.Desktop/Enumerated.TablerIcons.Avalonia.Preview.Desktop.csproj" />
   <Project Path="Enumerated.TablerIcons.Avalonia.Preview/Enumerated.TablerIcons.Avalonia.Preview.csproj" />
   <Project Path="Enumerated.TablerIcons.Avalonia/Enumerated.TablerIcons.Avalonia.csproj" />
+  <Project Path="../tests/Enumerated.TablerIcons.Avalonia.Generator/Enumerated.TablerIcons.Avalonia.Generator.Tests.csproj" />
+  <Project Path="../tests/Enumerated.TablerIcons.Avalonia/Enumerated.TablerIcons.Avalonia.Tests.csproj" />
 </Solution>
