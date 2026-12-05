@@ -136,29 +136,40 @@ struct IconPreviewView: View {
     }
 
     private var strokeMenu: some View {
-        Menu {
-            ForEach(Self.strokeWidths, id: \.self) { width in
-                Button(width.formatted(.number.precision(.fractionLength(2)))) {
-                    strokeWidth = width
+        HStack(spacing: 2) {
+            Text(strokeWidth.formatted(.number.precision(.fractionLength(2))))
+                .frame(width: 40, alignment: .trailing)
+                .contentShape(Rectangle())
+                .onTapGesture { strokeMenuPresented = true }
+            ArrowButton(systemName: "chevron.down", side: Self.arrowSide) {
+                strokeMenuPresented = true
+            }
+        }
+        .padding(.leading, 6)
+        .padding(.trailing, 3)
+        .frame(height: Self.controlHeight)
+        .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+        .popover(isPresented: $strokeMenuPresented, arrowEdge: .bottom) {
+            VStack(alignment: .leading, spacing: 0) {
+                ForEach(Self.strokeWidths, id: \.self) { width in
+                    Button {
+                        strokeWidth = width
+                        strokeMenuPresented = false
+                    } label: {
+                        Text(width.formatted(.number.precision(.fractionLength(2))))
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 3)
+                    }
+                    .buttonStyle(.plain)
                 }
             }
-        } label: {
-            HStack(spacing: 0) {
-                Text(strokeWidth.formatted(.number.precision(.fractionLength(2))))
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.leading, 8)
-                Image(systemName: "chevron.down")
-                    .font(.system(size: 11, weight: .semibold))
-                    .frame(width: Self.arrowSide, height: Self.arrowSide)
-                    .padding(.trailing, 3)
-            }
-            .frame(width: 92, height: Self.controlHeight)
-            .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
+            .padding(4)
+            .frame(width: 88)
         }
-        .menuStyle(.borderlessButton)
-        .menuIndicator(.hidden)
-        .fixedSize()
     }
+
+    @State private var strokeMenuPresented = false
 
     private func numericBox(value: Binding<Double>) -> some View {
         HStack(spacing: 2) {
@@ -166,10 +177,10 @@ struct IconPreviewView: View {
                 .textFieldStyle(.plain)
                 .multilineTextAlignment(.trailing)
                 .frame(width: 40)
-            stepButton(systemName: "chevron.up") {
+            ArrowButton(systemName: "chevron.up", side: Self.arrowSide) {
                 value.wrappedValue = min(200, value.wrappedValue + 5)
             }
-            stepButton(systemName: "chevron.down") {
+            ArrowButton(systemName: "chevron.down", side: Self.arrowSide) {
                 value.wrappedValue = max(10, value.wrappedValue - 5)
             }
         }
@@ -178,15 +189,28 @@ struct IconPreviewView: View {
         .frame(height: Self.controlHeight)
         .background(.quaternary.opacity(0.45), in: RoundedRectangle(cornerRadius: 6, style: .continuous))
     }
+}
 
-    private func stepButton(systemName: String, action: @escaping () -> Void) -> some View {
+private struct ArrowButton: View {
+    let systemName: String
+    let side: CGFloat
+    let action: () -> Void
+
+    @State private var hovering = false
+
+    var body: some View {
         Button(action: action) {
             Image(systemName: systemName)
                 .font(.system(size: 11, weight: .semibold))
-                .frame(width: Self.arrowSide, height: Self.arrowSide)
+                .frame(width: side, height: side)
                 .contentShape(Rectangle())
+                .background(
+                    RoundedRectangle(cornerRadius: 4, style: .continuous)
+                        .fill(hovering ? Color(nsColor: .unemphasizedSelectedContentBackgroundColor) : Color.clear)
+                )
         }
         .buttonStyle(.plain)
+        .onHover { hovering = $0 }
     }
 }
 
