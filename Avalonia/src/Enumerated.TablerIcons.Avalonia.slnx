@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Project Path="Enumerated.TablerIcons.Avalonia.Generator/Enumerated.TablerIcons.Avalonia.Generator.csproj" />
+  <Project Path="Enumerated.TablerIcons.Avalonia.Preview.Desktop/Enumerated.TablerIcons.Avalonia.Preview.Desktop.csproj" />
+  <Project Path="Enumerated.TablerIcons.Avalonia.Preview/Enumerated.TablerIcons.Avalonia.Preview.csproj" />
+  <Project Path="Enumerated.TablerIcons.Avalonia/Enumerated.TablerIcons.Avalonia.csproj" />
+</Solution>

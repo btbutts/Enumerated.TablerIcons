@@ -1,0 +1,106 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+      <OutputType>Library</OutputType>
+      <TargetFramework>net10.0</TargetFramework>
+      <EnableDefaultCompileItems>False</EnableDefaultCompileItems>
+      <EnableDefaultItems>False</EnableDefaultItems>
+      <NoWarn>CS1591</NoWarn>
+      <IsPackable>True</IsPackable>
+      <Nullable>disable</Nullable>
+      <LangVersion>latest</LangVersion>
+      <ProduceReferenceAssembly>True</ProduceReferenceAssembly>
+      <RootNamespace>TablerIcons</RootNamespace>
+      <AssemblyName>Enumerated.TablerIcons.Avalonia</AssemblyName>
+      <PackageId>Enumerated.TablerIcons.Avalonia</PackageId>
+      <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+      <Title>Enumerated Tabler Icons for Avalonia</Title>
+      <PackageProjectUrl>https://github.com/btbutts/Enumerated.TablerIcons</PackageProjectUrl>
+      <PackageTags>avalonia;tablericons;tabler icons;tabler-icons;tabler;icons;icon;iconset;icon set;iconpack;icon pack</PackageTags>
+      <Version>0.1.0</Version>
+      <FileVersion>$(Version)</FileVersion>
+      <AssemblyVersion>$(Version)</AssemblyVersion>
+      <Description>
+        MIT-licensed Tabler icons for Avalonia, generated from the tabler-icons submodule.
+        Icon names follow the IconTrashX convention (filled variants are IconTrashXFilled).
+      </Description>
+      <Authors>Brian Butts</Authors>
+      <PackageReleaseNotes>Initial import. Icon catalog pin is independent of this package version; see Project.md.</PackageReleaseNotes>
+      <PackageReadmeFile>README.md</PackageReadmeFile>
+      <RepositoryUrl>https://github.com/btbutts/Enumerated.TablerIcons</RepositoryUrl>
+      <RepositoryType>git</RepositoryType>
+      <IncludeSymbols>True</IncludeSymbols>
+      <PackageLicenseFile>License.md</PackageLicenseFile>
+  </PropertyGroup>
+
+  <Import Project="..\Enumerated.TablerIcons.Avalonia.Generator\Enumerated.TablerIcons.Avalonia.Generator.props" />
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Skia" Version="12.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Remove="Assets\.gitkeep" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaXaml Include="TablerIcon.axaml">
+      <SubType>Designer</SubType>
+    </AvaloniaXaml>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="AssemblyAttributes.cs" />
+    <Compile Include="Extensions.cs" />
+    <Compile Include="SvgData.cs" />
+    <Compile Include="TablerIcon.axaml.cs" />
+    <Compile Include="TablerIconDrawOperation.cs" />
+    <Compile Include="TablerIconSource.cs" />
+    <Compile Include="TablerIconSourceExtension.cs" />
+    <Compile Include="TablerIconExtension.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)..\..\..\License.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="$(MSBuildThisFileDirectory)..\..\..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="Assets\.gitkeep" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <OutlinedIconsSourceFiles Include="$(TablerIconsOutlineDir)*.svg" />
+    <FilledIconsSourceFiles Include="$(TablerIconsFilledDir)*.svg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Enumerated.TablerIcons.Avalonia.Generator\Enumerated.TablerIcons.Avalonia.Generator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <!--
+    Flatten submodule SVGs into obj/.../tabler-icons so the generator's
+    GetIsIcon check (parent directory name ends with "icons") still matches,
+    and so filled icons are named *-filled.svg -> IconTrashXFilled.
+    AdditionalFiles are added here, after the copy, because a glob evaluated
+    at project load would not see files created during the build.
+  -->
+  <Target Name="StageTablerIconFiles" BeforeTargets="CoreCompile;GenerateMSBuildEditorConfigFile">
+    <MakeDir Directories="$(IntermediateOutputPath)tabler-icons" />
+    <Copy SourceFiles="@(OutlinedIconsSourceFiles)"
+          DestinationFiles="@(OutlinedIconsSourceFiles->'$(IntermediateOutputPath)tabler-icons\%(Filename).svg')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(FilledIconsSourceFiles)"
+          DestinationFiles="@(FilledIconsSourceFiles->'$(IntermediateOutputPath)tabler-icons\%(Filename)-filled.svg')"
+          SkipUnchangedFiles="true" />
+    <ItemGroup>
+      <AdditionalFiles Include="$(IntermediateOutputPath)tabler-icons\*.svg" IconGenerator="true" />
+    </ItemGroup>
+  </Target>
+</Project>

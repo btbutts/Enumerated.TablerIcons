@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Profil 1": {
+      "commandName": "DebugRoslynComponent",
+      "targetProject": "..\\Enumerated.TablerIcons.Avalonia\\Enumerated.TablerIcons.Avalonia.csproj"
+    }
+  }
+}
