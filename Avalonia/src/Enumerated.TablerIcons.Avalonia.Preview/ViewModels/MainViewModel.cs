@@ -1,4 +1,3 @@
-using Avalonia.Controls;
 using Avalonia.Threading;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -15,7 +14,7 @@ public partial class MainViewModel : ObservableObject
 {
     public MainViewModel()
     {
-        foreach (var value in Enum.GetValues<Icons>())
+        foreach (var value in Enum.GetValues<global::TablerIcons.Icons>())
         {
             Icons.Add(new IconModel(value, value.ToString()));
         }
@@ -23,8 +22,6 @@ public partial class MainViewModel : ObservableObject
         _iconsView = new ObservableCollectionView<IconModel>(Icons);
         _iconsView.Filter = (x)
             => string.IsNullOrWhiteSpace(SearchText) || x.Name.Contains(SearchText, StringComparison.OrdinalIgnoreCase);
-        //_iconsView.Limit = 1000;
-        //_iconsView.Offset = 0;
 
         TotalPages = GetTotalPages();
         CurrentPage = 1;
@@ -39,7 +36,7 @@ public partial class MainViewModel : ObservableObject
     ObservableCollectionView<IconModel> _iconsView;
 
     [ObservableProperty]
-    Icons? _selectedIcon;
+    global::TablerIcons.Icons? _selectedIcon;
 
     [ObservableProperty]
     int _totalPages;
@@ -65,7 +62,7 @@ public partial class MainViewModel : ObservableObject
     }
 
     [ObservableProperty]
-    string _searchText;
+    string _searchText = "";
 
     CancellationTokenSource? _startSearchCancellationToken;
     partial void OnSearchTextChanged(string value)
@@ -133,13 +130,13 @@ public partial class MainViewModel : ObservableObject
 
 public partial class IconModel : ObservableObject
 {
+    [ObservableProperty]
+    global::TablerIcons.Icons _icon;
 
     [ObservableProperty]
-    Icons _icon;
-    [ObservableProperty]
     string _name;
-    
-    public IconModel(Icons icon, string name)
+
+    public IconModel(global::TablerIcons.Icons icon, string name)
     {
         Icon = icon;
         Name = name;

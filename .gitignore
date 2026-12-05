@@ -15,6 +15,9 @@ nupkg/
 TestResults/
 *.binlog
 
+# Written by the icon generator on each real build. The .g.cs catalogs are committed.
+Avalonia/**/Generated/.generate-stamp
+
 # Staged SVG copies. The source of truth is the tabler-icons submodule.
 Avalonia/**/icons/*.svg
 

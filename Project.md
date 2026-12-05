@@ -46,7 +46,7 @@ Official Tabler names are kebab-case (`trash-x`). Both languages expose the same
 | `icons/outline/trash-x.svg` | `IconTrashX` |
 | `icons/filled/trash-x.svg` | `IconTrashXFilled` |
 
-The Avalonia library still implements that rule by staging filled files as `*-filled.svg` before the source generator runs (`GetPascalName` in the generator). The Swift generator, when it is written, must use the same rule so a call site can use one name in both codebases.
+The Avalonia library emits that identifier from the SVG stem. Filled variants are a separate enum member with a `Filled` suffix, not a renamed file. The Swift generator, when it is written, must use the same rule so a call site can use one name in both codebases.
 
 ## Submodule pin
 
@@ -83,8 +83,8 @@ git submodule update --init --recursive
 ├── Avalonia/src/
 │   ├── Directory.Build.props
 │   ├── Enumerated.TablerIcons.Avalonia.slnx
-│   ├── Enumerated.TablerIcons.Avalonia/
-│   ├── Enumerated.TablerIcons.Avalonia.Generator/
+│   ├── Enumerated.TablerIcons.Avalonia/          # packed library; Generated/*.g.cs committed
+│   ├── Enumerated.TablerIcons.Avalonia.Generator/ # net10.0 console tool, not packed
 │   ├── Enumerated.TablerIcons.Avalonia.Preview/
 │   └── Enumerated.TablerIcons.Avalonia.Preview.Desktop/
 └── Swift/Sources/EnumeratedTablerIcons/   # Swift sources (not a second package root)
@@ -92,18 +92,22 @@ git submodule update --init --recursive
 
 ## Avalonia / .NET
 
-- The library, preview, and desktop projects target `net10.0` (the floor is .NET 10; `global.json` rolls forward to a newer installed SDK).
-- The Roslyn generator stays `netstandard2.0`. Analyzers have to load into the compiler host; that target is not the app TFM.
-- At build time the library project globs the submodule, copies outline icons to `obj/<configuration>/net10.0/tabler-icons/<name>.svg` and filled icons to `obj/<configuration>/net10.0/tabler-icons/<name>-filled.svg`, then passes those files to the generator as `AdditionalFiles`. The parent directory name ends in `icons`, which is what `GetIsIcon` checks. The staged copies are build output and are not committed.
-- Relative path from `Avalonia/src/` to the icons is `../../resources/submodules/tabler-icons/icons`.
+- The library, preview, and desktop projects target `net10.0`. `global.json` rolls forward to a newer installed SDK. Avalonia is `12.2.1`.
+- `Enumerated.TablerIcons.Avalonia.Generator` is a `net10.0` console tool. It is not a Roslyn analyzer, it is not a runtime dependency, and it is not packed into the nupkg.
+- `dotnet build` of the library (and `dotnet pack`, which builds first) runs that tool before `CoreCompile`, unless `DesignTimeBuild` is set. The tool reads the submodule and overwrites `Avalonia/src/Enumerated.TablerIcons.Avalonia/Generated/Icons.g.cs`, `Outline.g.cs`, and `Filled.g.cs` when their contents change. A gitignored `Generated/.generate-stamp` makes the next unchanged build skip the tool.
+- Those files hold SVG path `d` strings and a stroke/fill flag. They do not construct `StreamGeometry`. The control parses a geometry the first time that icon is drawn and caches it. `StrokeWidth`, `Width`, `Height`, and `Brush` are applied at draw time through `Avalonia.Media`, not SkiaSharp.
+- Outline stems keep the unsuffixed name (`icons/outline/heart.svg` is `IconHeart`). Filled stems are `IconHeartFilled`. There is no `IconHeartOutline`.
+- The public control is `TablerIcons.TablerIcon`. `Width` and `Height` size the control. The path stays in the 24×24 grid and is scaled uniformly into that rect. `StrokeWidth` defaults to `2`. The pen thickness is in that same grid, so it scales with the icon.
 - NuGet metadata: package id `Enumerated.TablerIcons.Avalonia`, license file `License.md`, repository `https://github.com/btbutts/Enumerated.TablerIcons`. Package version starts at `0.1.0` and is independent from the Tabler release pin (`v3.55.0` is the icon catalog, not the wrapper version).
-- The generator is a project analyzer reference. It is not packed on build. Pack the library project when publishing.
+- Preview and Preview.Desktop stay in the solution for browsing icons. Both are `IsPackable=false`.
+
+The build contract and the file list live in [resources/planning/TablerAvaloniaRefactor.md](resources/planning/TablerAvaloniaRefactor.md).
 
 The Avalonia control code started from [Epacik/tabler-icons-avalonia](https://github.com/Epacik/tabler-icons-avalonia) (Damian 'Epat' Kuśmierz). Icon artwork is Paweł Kuna's Tabler Icons. Both are MIT; see [License.md](License.md).
 
 ## Swift
 
-Scaffolding only. The real generator comes after the Avalonia path is settled, and it should follow the same staging idea: read the submodule, emit `IconTrashX` / `IconTrashXFilled`, do not vendor SVGs.
+Scaffolding only. The real generator comes after this Avalonia path, and it must use the same names: read the submodule, emit `IconTrashX` / `IconTrashXFilled`.
 
 ### Swift Package Index
 

@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
     <Nullable>enable</Nullable>
-    <AvaloniaVersion>11.3.2</AvaloniaVersion>
+    <AvaloniaVersion>12.2.1</AvaloniaVersion>
     <!-- Avalonia/src -> repository root -> resources/submodules/tabler-icons/ -->
     <TablerIconsSubmodule>$(MSBuildThisFileDirectory)../../resources/submodules/tabler-icons/</TablerIconsSubmodule>
     <TablerIconsOutlineDir>$(TablerIconsSubmodule)icons/outline/</TablerIconsOutlineDir>
