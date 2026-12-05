@@ -1,9 +1,10 @@
 # Contributing
 
-Commands below are run from the repository root. Clone with the icon submodule:
+Clone the repository, then the submodule:
 
 ```bash
-git clone --recurse-submodules https://github.com/btbutts/Enumerated.TablerIcons.git
+git clone https://github.com/btbutts/Enumerated.TablerIcons.git
+git submodule update --init --depth 1
 ```
 
 ## Prerequisites
@@ -29,7 +30,7 @@ The Apple device and simulator commands further down use `xcrun` and only run on
 
 ### Swift on macOS
 
-Install Xcode. It supplies the Swift toolchain and the platform SDKs. Install the .NET 10 SDK from [dotnet.microsoft.com/download](https://dotnet.microsoft.com/en-us/download) when you also build the Avalonia projects or regenerate icons.
+Install Xcode `xcode-select --install`. It supplies the Swift toolchain and the platform SDKs. Install the .NET 10 SDK from [dotnet.microsoft.com/download](https://dotnet.microsoft.com/en-us/download) when you also build the Avalonia projects or regenerate icons.
 
 ## Avalonia
 
@@ -40,6 +41,9 @@ dotnet build Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx -c Release
 ```
 
 That build runs `Enumerated.TablerIcons.Avalonia.Generator` first. The generator rewrites `Avalonia/src/Enumerated.TablerIcons.Avalonia/Generated/*.g.cs` and `Swift/Sources/EnumeratedTablerIcons/Generated/*.swift` from the `tabler-icons` submodule when those outputs are out of date.
+
+> [!NOTE]
+> You can skip to the **Swift** section below if you are not interested in the C# Avalonia package.
 
 Open the desktop catalog to check that the icons render:
 
