@@ -1,4 +1,4 @@
-[[# Tabler Icons
+# Tabler Icons
 
 Native Tabler icon wrappers for Avalonia (`net10.0` and newer) and Swift. SVG files are not copied into this repository. They come from the [`tabler-icons`](https://github.com/tabler/tabler-icons) submodule.
 
@@ -41,5 +41,3 @@ TablerIcon(.IconHeart, width: 24, height: 24, strokeWidth: 2)
 TablerIcon(.IconHeartFilled, width: 32, height: 32)
 TablerIcon(.IconActivity, width: 24, height: 24, strokeWidth: 1.5)
 ```
-
-](https://github.com/btbutts/Enumerated.TablerIcons/edit/main/README.md)](https://github.com/btbutts/Enumerated.TablerIcons/edit/main/README.md)
