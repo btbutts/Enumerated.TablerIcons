@@ -40,5 +40,13 @@ let package = Package(
                 .swiftLanguageMode(.v6),
             ]
         ),
+        .testTarget(
+            name: "EnumeratedTablerIconsTests",
+            dependencies: ["EnumeratedTablerIcons"],
+            path: "Swift/Tests/EnumeratedTablerIconsTests",
+            swiftSettings: [
+                .swiftLanguageMode(.v6),
+            ]
+        ),
     ]
 )
