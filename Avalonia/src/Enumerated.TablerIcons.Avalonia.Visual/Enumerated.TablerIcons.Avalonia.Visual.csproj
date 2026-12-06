@@ -10,13 +10,15 @@
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <RootNamespace>Enumerated.TablerIcons.Avalonia.Visual</RootNamespace>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
-    <RestoreAdditionalProjectSources>$(MSBuildThisFileDirectory)../nupkg</RestoreAdditionalProjectSources>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
     <PackageReference Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
     <PackageReference Include="Avalonia.Fonts.Inter" Version="$(AvaloniaVersion)" />
-    <PackageReference Include="Enumerated.TablerIcons.Avalonia" Version="0.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Enumerated.TablerIcons.Avalonia\Enumerated.TablerIcons.Avalonia.csproj" />
   </ItemGroup>
 </Project>
