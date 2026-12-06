@@ -26,6 +26,9 @@
     <RepositoryUrl>https://github.com/btbutts/Enumerated.TablerIcons</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
     <PackageLicenseFile>License.md</PackageLicenseFile>
     <IconGeneratorProject>$(MSBuildThisFileDirectory)..\Enumerated.TablerIcons.Avalonia.Generator\Enumerated.TablerIcons.Avalonia.Generator.csproj</IconGeneratorProject>
     <TablerIconGeneratedDir>$(MSBuildThisFileDirectory)Generated</TablerIconGeneratedDir>
