@@ -19,10 +19,6 @@ let package = Package(
             name: "EnumeratedTablerIcons",
             targets: ["EnumeratedTablerIcons"]
         ),
-        .executable(
-            name: "IconPreview",
-            targets: ["IconPreview"]
-        ),
     ],
     targets: [
         .target(

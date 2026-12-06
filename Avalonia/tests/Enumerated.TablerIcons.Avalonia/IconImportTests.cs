@@ -11,6 +11,12 @@ namespace Enumerated.TablerIcons.Avalonia.Tests;
 public class IconImportTests
 {
     [Fact]
+    public void Catalog_is_generated()
+    {
+        Assert.NotEmpty(Enum.GetValues<Icons>());
+    }
+
+    [Fact]
     public void Sample_covers_pairs_and_outline_only_icons()
     {
         Assert.Equal(20, IconSample.All.Count());
@@ -30,26 +36,24 @@ public class IconImportTests
         Assert.False(Enum.TryParse<Icons>("IconHeartOutline", out _));
     }
 
-    [AvaloniaFact]
-    public void Each_sample_icon_keeps_size_stroke_and_brush()
+    [AvaloniaTheory]
+    [MemberData(nameof(IconsUnderTest))]
+    public void Each_icon_keeps_size_stroke_and_brush(Icons icon)
     {
-        foreach (var icon in IconSample.All)
+        var control = new TablerIcon
         {
-            var control = new TablerIcon
-            {
-                Icon = icon,
-                Width = 48,
-                Height = 36,
-                StrokeWidth = 1.5f,
-                Brush = Brushes.Crimson
-            };
+            Icon = icon,
+            Width = 48,
+            Height = 36,
+            StrokeWidth = 1.5f,
+            Brush = Brushes.Crimson
+        };
 
-            Assert.Equal(icon, control.Icon);
-            Assert.Equal(48, control.Width);
-            Assert.Equal(36, control.Height);
-            Assert.Equal(1.5f, control.StrokeWidth);
-            Assert.Same(Brushes.Crimson, control.Brush);
-        }
+        Assert.Equal(icon, control.Icon);
+        Assert.Equal(48, control.Width);
+        Assert.Equal(36, control.Height);
+        Assert.Equal(1.5f, control.StrokeWidth);
+        Assert.Same(Brushes.Crimson, control.Brush);
     }
 
     [AvaloniaFact]
@@ -72,43 +76,50 @@ public class IconImportTests
     }
 
     [AvaloniaTheory]
-    [MemberData(nameof(SampleIcons))]
-    public void Each_sample_icon_draws(Icons icon)
+    [MemberData(nameof(IconsUnderTest))]
+    public void Each_icon_draws(Icons icon)
     {
         var pixels = Inspect(Render(icon, 48, 48, 2, Brushes.Black));
         Assert.True(pixels.Opaque > 10, icon + " did not draw");
     }
 
-    [AvaloniaFact]
-    public void Brush_changes_the_drawn_color()
+    [AvaloniaTheory]
+    [MemberData(nameof(IconsUnderTest))]
+    public void Brush_changes_the_drawn_color(Icons icon)
     {
-        var red = Inspect(Render(Icons.IconHeart, 64, 64, 2, Brushes.Red));
-        var blue = Inspect(Render(Icons.IconHeart, 64, 64, 2, Brushes.Blue));
+        var red = Inspect(Render(icon, 64, 64, 2, Brushes.Red));
+        var blue = Inspect(Render(icon, 64, 64, 2, Brushes.Blue));
 
-        Assert.True(red.Red > red.Blue, "red brush should produce red pixels");
-        Assert.True(blue.Blue > blue.Red, "blue brush should produce blue pixels");
+        Assert.True(red.Red > red.Blue, icon + ": red brush should produce red pixels");
+        Assert.True(blue.Blue > blue.Red, icon + ": blue brush should produce blue pixels");
     }
 
-    [AvaloniaFact]
-    public void StrokeWidth_changes_outline_coverage()
+    [AvaloniaTheory]
+    [MemberData(nameof(IconsUnderTest))]
+    public void StrokeWidth_changes_outline_coverage(Icons icon)
     {
-        var thin = Inspect(Render(Icons.IconHeart, 64, 64, 1, Brushes.Black));
-        var thick = Inspect(Render(Icons.IconHeart, 64, 64, 8, Brushes.Black));
+        if (icon.ToString()!.EndsWith("Filled", StringComparison.Ordinal))
+            return;
 
-        Assert.True(thick.Opaque > thin.Opaque, $"thick {thick.Opaque} should cover more than thin {thin.Opaque}");
+        var thin = Inspect(Render(icon, 64, 64, 1, Brushes.Black));
+        var thick = Inspect(Render(icon, 64, 64, 8, Brushes.Black));
+
+        Assert.True(thick.Opaque > thin.Opaque, $"{icon}: thick {thick.Opaque} should cover more than thin {thin.Opaque}");
     }
 
-    [AvaloniaFact]
-    public void Width_and_height_change_the_drawn_bounds()
+    [AvaloniaTheory]
+    [MemberData(nameof(IconsUnderTest))]
+    public void Width_and_height_change_the_drawn_bounds(Icons icon)
     {
-        var small = Inspect(Render(Icons.IconHome, 24, 24, 2, Brushes.Black));
-        var large = Inspect(Render(Icons.IconHome, 80, 48, 2, Brushes.Black));
+        var small = Inspect(Render(icon, 24, 24, 2, Brushes.Black));
+        var large = Inspect(Render(icon, 80, 48, 2, Brushes.Black));
 
-        Assert.True(large.InkWidth > small.InkWidth, $"large ink {large.InkWidth} should be wider than small ink {small.InkWidth}");
-        Assert.True(large.InkHeight > small.InkHeight, $"large ink {large.InkHeight} should be taller than small ink {small.InkHeight}");
+        Assert.True(large.InkWidth > small.InkWidth, $"{icon}: large ink {large.InkWidth} should be wider than small ink {small.InkWidth}");
+        Assert.True(large.InkHeight > small.InkHeight, $"{icon}: large ink {large.InkHeight} should be taller than small ink {small.InkHeight}");
     }
 
-    public static IEnumerable<object[]> SampleIcons() => IconSample.All.Select(icon => new object[] { icon });
+    public static IEnumerable<object[]> IconsUnderTest() =>
+        IconTestScope.Icons.Select(icon => new object[] { icon });
 
     static WriteableBitmap Render(Icons icon, double width, double height, float strokeWidth, IBrush brush)
     {
