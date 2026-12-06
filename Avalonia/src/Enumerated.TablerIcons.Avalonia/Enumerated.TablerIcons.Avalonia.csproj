@@ -16,7 +16,7 @@
     <Title>Tabler Icons for Avalonia</Title>
     <PackageProjectUrl>https://github.com/btbutts/Enumerated.TablerIcons</PackageProjectUrl>
     <PackageTags>avalonia;tablericons;tabler icons;tabler-icons;tabler;icons;icon;iconset;icon set;iconpack;icon pack</PackageTags>
-    <Version>0.1.1</Version>
+    <Version>0.1.2</Version>
     <FileVersion>$(Version)</FileVersion>
     <AssemblyVersion>$(Version)</AssemblyVersion>
     <Description>Tabler icons enumerated in C# for use with Avalonia, negating the need for a SVG source generator</Description>
@@ -33,6 +33,11 @@
     <IconGeneratorProject>$(MSBuildThisFileDirectory)..\Enumerated.TablerIcons.Avalonia.Generator\Enumerated.TablerIcons.Avalonia.Generator.csproj</IconGeneratorProject>
     <TablerIconGeneratedDir>$(MSBuildThisFileDirectory)Generated</TablerIconGeneratedDir>
     <TablerSwiftGeneratedDir>$(MSBuildThisFileDirectory)..\..\..\Swift\Sources\EnumeratedTablerIcons\Generated</TablerSwiftGeneratedDir>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  
+  <PropertyGroup Condition="'$(GITHUB_ACTIONS)' == 'true'">
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
   </PropertyGroup>
 
   <ItemGroup>
