@@ -23,20 +23,13 @@ struct TablerIconTests {
         #expect(!IconSample.hasCase("IconHeartOutline"))
     }
 
-    @Test("every icon keeps size, stroke, and color")
+    @Test("icon keeps size, stroke, and color", arguments: IconTestScope.icons)
     @MainActor
-    func everyIconKeepsSizeStrokeAndColor() {
-        var mismatches: [String] = []
-        for icon in Icons.allCases {
-            let view = TablerIcon(icon, width: 48, height: 36, strokeWidth: 1.5, color: .red)
-            if view.icon != icon
-                || view.width != 48
-                || view.height != 36
-                || view.strokeWidth != 1.5
-            {
-                mismatches.append(String(describing: icon))
-            }
-        }
-        #expect(mismatches.isEmpty, "property mismatches: \(mismatches.prefix(20).joined(separator: ", "))")
+    func iconKeepsSizeStrokeAndColor(icon: Icons) {
+        let view = TablerIcon(icon, width: 48, height: 36, strokeWidth: 1.5, color: .red)
+        #expect(view.icon == icon)
+        #expect(view.width == 48)
+        #expect(view.height == 36)
+        #expect(view.strokeWidth == 1.5)
     }
 }

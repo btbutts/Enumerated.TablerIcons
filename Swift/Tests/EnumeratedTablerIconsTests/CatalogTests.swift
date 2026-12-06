@@ -9,22 +9,16 @@ struct CatalogTests {
         #expect(!Icons.allCases.isEmpty)
     }
 
-    @Test("every icon has parseable path figures")
-    func everyIconHasParseableFigures() {
-        var missing: [String] = []
-        for icon in Icons.allCases {
-            let figures = IconCatalog.definition(icon).figures
-            if figures.isEmpty {
-                missing.append(String(describing: icon))
-                continue
-            }
-            for figure in figures {
-                if figure.commands.isEmpty || IconGeometry.commands(in: figure.commands).isEmpty {
-                    missing.append(String(describing: icon))
-                    break
-                }
-            }
+    @Test("icon has parseable path figures", arguments: IconTestScope.icons)
+    func iconHasParseableFigures(icon: Icons) {
+        let figures = IconCatalog.definition(icon).figures
+        #expect(!figures.isEmpty, "\(icon) has no figures")
+        for figure in figures {
+            #expect(!figure.commands.isEmpty, "\(icon) has an empty command string")
+            #expect(
+                !IconGeometry.commands(in: figure.commands).isEmpty,
+                "\(icon) did not parse any path commands"
+            )
         }
-        #expect(missing.isEmpty, "icons without geometry: \(missing.prefix(20).joined(separator: ", "))")
     }
 }

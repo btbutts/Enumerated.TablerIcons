@@ -3,36 +3,55 @@ import AppKit
 import EnumeratedTablerIcons
 import Testing
 
+@testable import EnumeratedTablerIcons
+
 @Suite("TablerIcon drawing")
 @MainActor
 struct IconDrawingTests {
-    @Test("each sample icon draws", arguments: IconSample.all)
-    func eachSampleIconDraws(icon: Icons) {
+    @Test("icon draws", arguments: IconTestScope.icons)
+    func iconDraws(icon: Icons) {
         let pixels = inspect(render(icon, width: 48, height: 48, strokeWidth: 2, color: .black))
         #expect(pixels.opaque > 10, "\(icon) did not draw")
     }
 
-    @Test("color changes the drawn pixels")
-    func colorChangesTheDrawnPixels() {
-        let red = inspect(render(.IconHeart, width: 64, height: 64, strokeWidth: 2, color: .red))
-        let blue = inspect(render(.IconHeart, width: 64, height: 64, strokeWidth: 2, color: .blue))
-        #expect(red.red > red.blue, "red color should produce red pixels")
-        #expect(blue.blue > blue.red, "blue color should produce blue pixels")
+    @Test("color changes the drawn pixels", arguments: IconTestScope.icons)
+    func colorChangesTheDrawnPixels(icon: Icons) {
+        let red = inspect(render(icon, width: 64, height: 64, strokeWidth: 2, color: .red))
+        let blue = inspect(render(icon, width: 64, height: 64, strokeWidth: 2, color: .blue))
+        #expect(red.red > red.blue, "\(icon): red color should produce red pixels")
+        #expect(blue.blue > blue.red, "\(icon): blue color should produce blue pixels")
     }
 
-    @Test("strokeWidth changes outline coverage")
-    func strokeWidthChangesOutlineCoverage() {
-        let thin = inspect(render(.IconHeart, width: 64, height: 64, strokeWidth: 1, color: .black))
-        let thick = inspect(render(.IconHeart, width: 64, height: 64, strokeWidth: 8, color: .black))
-        #expect(thick.opaque > thin.opaque, "thick \(thick.opaque) should cover more than thin \(thin.opaque)")
+    @Test("strokeWidth changes outline coverage", arguments: IconTestScope.icons)
+    func strokeWidthChangesOutlineCoverage(icon: Icons) {
+        let hasStroke = IconCatalog.definition(icon).figures.contains { figure in
+            switch figure.paint {
+            case .stroke, .strokeAndFill: true
+            case .fill: false
+            }
+        }
+        guard hasStroke else { return }
+
+        let thin = inspect(render(icon, width: 64, height: 64, strokeWidth: 1, color: .black))
+        let thick = inspect(render(icon, width: 64, height: 64, strokeWidth: 8, color: .black))
+        #expect(
+            thick.opaque > thin.opaque,
+            "\(icon): thick \(thick.opaque) should cover more than thin \(thin.opaque)"
+        )
     }
 
-    @Test("width and height change the drawn bounds")
-    func widthAndHeightChangeTheDrawnBounds() {
-        let small = inspect(render(.IconHome, width: 24, height: 24, strokeWidth: 2, color: .black))
-        let large = inspect(render(.IconHome, width: 80, height: 48, strokeWidth: 2, color: .black))
-        #expect(large.inkWidth > small.inkWidth, "large ink \(large.inkWidth) should be wider than small ink \(small.inkWidth)")
-        #expect(large.inkHeight > small.inkHeight, "large ink \(large.inkHeight) should be taller than small ink \(small.inkHeight)")
+    @Test("width and height change the drawn bounds", arguments: IconTestScope.icons)
+    func widthAndHeightChangeTheDrawnBounds(icon: Icons) {
+        let small = inspect(render(icon, width: 24, height: 24, strokeWidth: 2, color: .black))
+        let large = inspect(render(icon, width: 80, height: 48, strokeWidth: 2, color: .black))
+        #expect(
+            large.inkWidth > small.inkWidth,
+            "\(icon): large ink \(large.inkWidth) should be wider than small ink \(small.inkWidth)"
+        )
+        #expect(
+            large.inkHeight > small.inkHeight,
+            "\(icon): large ink \(large.inkHeight) should be taller than small ink \(small.inkHeight)"
+        )
     }
 
     private func render(
