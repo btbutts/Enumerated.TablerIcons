@@ -5,6 +5,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   test-and-pack:
@@ -21,11 +22,29 @@ jobs:
       - name: Install Skia native dependencies
         run: sudo apt-get update && sudo apt-get install -y libfontconfig1 libfreetype6
 
+      - name: NuGet login (OIDC API key)
+        uses: NuGet/login@v1
+        id: login
+        with:
+          user: ${{ secrets.NUGET_USERNAME }}
+
       - name: Test
         run: dotnet test Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx -c Release
 
-      - name: Pack
-        run: dotnet pack Avalonia/src/Enumerated.TablerIcons.Avalonia/Enumerated.TablerIcons.Avalonia.csproj -c Release --output artifacts
+      # GeneratePackageOnBuild writes the nupkg and snupkg to artifacts/
+      - name: Build and Pack
+        run: >
+          dotnet build
+          Avalonia/src/Enumerated.TablerIcons.Avalonia/Enumerated.TablerIcons.Avalonia.csproj
+          -c Release
+          -p:PackageOutputPath=${{ github.workspace }}/artifacts
+
+      - name: NuGet push
+        run: >
+          dotnet nuget push
+          ${{ github.workspace }}/artifacts/*.nupkg
+          --api-key ${{ steps.login.outputs.NUGET_API_KEY }}
+          --source https://api.nuget.org/v3/index.json
 
       - uses: actions/upload-artifact@v4
         with:
