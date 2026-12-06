@@ -23,9 +23,24 @@ struct TablerIconTests {
         #expect(!IconSample.hasCase("IconHeartOutline"))
     }
 
-    @Test("icon keeps size, stroke, and color", arguments: IconTestScope.icons)
+    @Test("sample icon keeps size, stroke, and color", arguments: IconSample.all)
+    @MainActor
+    func sampleIconKeepsSizeStrokeAndColor(icon: Icons) {
+        assertKeepsSizeStrokeAndColor(icon)
+    }
+
+    @Test(
+        "icon keeps size, stroke, and color",
+        .disabled(if: IconTestScope.isGitHubActions, "full catalog skipped on GitHub Actions"),
+        arguments: Array(Icons.allCases)
+    )
     @MainActor
     func iconKeepsSizeStrokeAndColor(icon: Icons) {
+        assertKeepsSizeStrokeAndColor(icon)
+    }
+
+    @MainActor
+    private func assertKeepsSizeStrokeAndColor(_ icon: Icons) {
         let view = TablerIcon(icon, width: 48, height: 36, strokeWidth: 1.5, color: .red)
         #expect(view.icon == icon)
         #expect(view.width == 48)

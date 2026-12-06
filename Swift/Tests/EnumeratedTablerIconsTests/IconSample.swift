@@ -36,17 +36,9 @@ enum IconSample {
 }
 
 enum IconTestScope {
-    /// GitHub Actions sets `GITHUB_ACTIONS=true`. Full-catalog arguments would still
-    /// be discovered (and skipped) with `.disabled(if:)`, so the argument list itself
-    /// shrinks in CI.
+    /// GitHub Actions sets `GITHUB_ACTIONS=true`. Full-catalog tests still
+    /// discover every `Icons` case, then `.disabled(if:)` skips them in CI.
     static var isGitHubActions: Bool {
         ProcessInfo.processInfo.environment["GITHUB_ACTIONS"] == "true"
     }
-
-    static let icons: [Icons] = {
-        if isGitHubActions {
-            return IconSample.all
-        }
-        return Array(Icons.allCases)
-    }()
 }

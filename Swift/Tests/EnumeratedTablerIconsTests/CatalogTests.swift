@@ -9,8 +9,21 @@ struct CatalogTests {
         #expect(!Icons.allCases.isEmpty)
     }
 
-    @Test("icon has parseable path figures", arguments: IconTestScope.icons)
+    @Test("sample icon has parseable path figures", arguments: IconSample.all)
+    func sampleIconHasParseableFigures(icon: Icons) {
+        assertParseableFigures(icon)
+    }
+
+    @Test(
+        "icon has parseable path figures",
+        .disabled(if: IconTestScope.isGitHubActions, "full catalog skipped on GitHub Actions"),
+        arguments: Array(Icons.allCases)
+    )
     func iconHasParseableFigures(icon: Icons) {
+        assertParseableFigures(icon)
+    }
+
+    private func assertParseableFigures(_ icon: Icons) {
         let figures = IconCatalog.definition(icon).figures
         #expect(!figures.isEmpty, "\(icon) has no figures")
         for figure in figures {

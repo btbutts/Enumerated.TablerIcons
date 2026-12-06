@@ -8,22 +8,75 @@ import Testing
 @Suite("TablerIcon drawing")
 @MainActor
 struct IconDrawingTests {
-    @Test("icon draws", arguments: IconTestScope.icons)
+    @Test("sample icon draws", arguments: IconSample.all)
+    func sampleIconDraws(icon: Icons) {
+        assertDraws(icon)
+    }
+
+    @Test(
+        "icon draws",
+        .disabled(if: IconTestScope.isGitHubActions, "full catalog skipped on GitHub Actions"),
+        arguments: Array(Icons.allCases)
+    )
     func iconDraws(icon: Icons) {
+        assertDraws(icon)
+    }
+
+    @Test("sample color changes the drawn pixels", arguments: IconSample.all)
+    func sampleColorChangesTheDrawnPixels(icon: Icons) {
+        assertColorChanges(icon)
+    }
+
+    @Test(
+        "color changes the drawn pixels",
+        .disabled(if: IconTestScope.isGitHubActions, "full catalog skipped on GitHub Actions"),
+        arguments: Array(Icons.allCases)
+    )
+    func colorChangesTheDrawnPixels(icon: Icons) {
+        assertColorChanges(icon)
+    }
+
+    @Test("sample strokeWidth changes outline coverage", arguments: IconSample.all)
+    func sampleStrokeWidthChangesOutlineCoverage(icon: Icons) {
+        assertStrokeWidthChangesCoverage(icon)
+    }
+
+    @Test(
+        "strokeWidth changes outline coverage",
+        .disabled(if: IconTestScope.isGitHubActions, "full catalog skipped on GitHub Actions"),
+        arguments: Array(Icons.allCases)
+    )
+    func strokeWidthChangesOutlineCoverage(icon: Icons) {
+        assertStrokeWidthChangesCoverage(icon)
+    }
+
+    @Test("sample width and height change the drawn bounds", arguments: IconSample.all)
+    func sampleWidthAndHeightChangeTheDrawnBounds(icon: Icons) {
+        assertSizeChangesBounds(icon)
+    }
+
+    @Test(
+        "width and height change the drawn bounds",
+        .disabled(if: IconTestScope.isGitHubActions, "full catalog skipped on GitHub Actions"),
+        arguments: Array(Icons.allCases)
+    )
+    func widthAndHeightChangeTheDrawnBounds(icon: Icons) {
+        assertSizeChangesBounds(icon)
+    }
+
+    private func assertDraws(_ icon: Icons) {
         let pixels = inspect(render(icon, width: 48, height: 48, strokeWidth: 2, color: .black))
         #expect(pixels.opaque > 10, "\(icon) did not draw")
     }
 
-    @Test("color changes the drawn pixels", arguments: IconTestScope.icons)
-    func colorChangesTheDrawnPixels(icon: Icons) {
+    private func assertColorChanges(_ icon: Icons) {
         let red = inspect(render(icon, width: 64, height: 64, strokeWidth: 2, color: .red))
         let blue = inspect(render(icon, width: 64, height: 64, strokeWidth: 2, color: .blue))
         #expect(red.red > red.blue, "\(icon): red color should produce red pixels")
         #expect(blue.blue > blue.red, "\(icon): blue color should produce blue pixels")
     }
 
-    @Test("strokeWidth changes outline coverage", arguments: IconTestScope.icons)
-    func strokeWidthChangesOutlineCoverage(icon: Icons) {
+    private func assertStrokeWidthChangesCoverage(_ icon: Icons) {
         let hasStroke = IconCatalog.definition(icon).figures.contains { figure in
             switch figure.paint {
             case .stroke, .strokeAndFill: true
@@ -40,8 +93,7 @@ struct IconDrawingTests {
         )
     }
 
-    @Test("width and height change the drawn bounds", arguments: IconTestScope.icons)
-    func widthAndHeightChangeTheDrawnBounds(icon: Icons) {
+    private func assertSizeChangesBounds(_ icon: Icons) {
         let small = inspect(render(icon, width: 24, height: 24, strokeWidth: 2, color: .black))
         let large = inspect(render(icon, width: 80, height: 48, strokeWidth: 2, color: .black))
         #expect(
