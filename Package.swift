@@ -5,6 +5,9 @@
 
 import PackageDescription
 
+// Skip sets this for its Android compile only, so Apple-only users download nothing from Skip.
+let android = Context.environment["TARGET_OS_ANDROID"] ?? "0" != "0"
+
 let package = Package(
     name: "EnumeratedTablerIcons",
     platforms: [
@@ -20,9 +23,13 @@ let package = Package(
             targets: ["EnumeratedTablerIcons"]
         ),
     ],
+    dependencies: android
+        ? [.package(url: "https://github.com/skiptools/skip-fuse-ui.git", from: "1.0.0")] : [],
     targets: [
         .target(
             name: "EnumeratedTablerIcons",
+            dependencies: android
+                ? [.product(name: "SkipFuseUI", package: "skip-fuse-ui", condition: .when(platforms: [.android]))] : [],
             path: "Swift/Sources/EnumeratedTablerIcons",
             swiftSettings: [
                 .swiftLanguageMode(.v6),

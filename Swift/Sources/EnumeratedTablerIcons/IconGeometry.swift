@@ -1,5 +1,11 @@
 import Foundation
 import SwiftUI
+#if os(Android)
+// Foundation and SkipSwiftUI both declare these; Path and Shape take SkipSwiftUI's.
+import typealias SkipSwiftUI.CGFloat
+import struct SkipSwiftUI.CGPoint
+import struct SkipSwiftUI.CGRect
+#endif
 
 struct IconFigure: Sendable {
     enum Paint: Sendable {
