@@ -13,9 +13,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
-    <PackageReference Include="Avalonia.Fonts.Inter" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaPreviewVersion)" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="$(AvaloniaPreviewVersion)" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="$(AvaloniaPreviewVersion)" />
   </ItemGroup>
 
   <ItemGroup>

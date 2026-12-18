@@ -1,4 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <!-- For AvaloniaPreviewVersion. This project sits outside Avalonia/src, so it is not picked up automatically. -->
+  <Import Project="..\..\src\Directory.Build.props" />
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
@@ -14,9 +16,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia.Headless.XUnit" Version="12.2.1" />
-    <PackageReference Include="Avalonia.Skia" Version="12.2.1" />
-    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Headless.XUnit" Version="$(AvaloniaPreviewVersion)" />
+    <PackageReference Include="Avalonia.Skia" Version="$(AvaloniaPreviewVersion)" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="$(AvaloniaPreviewVersion)" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="xunit.v3" Version="3.2.2" />
   </ItemGroup>

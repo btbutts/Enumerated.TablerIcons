@@ -1,7 +1,10 @@
 <Project>
   <PropertyGroup>
     <Nullable>enable</Nullable>
-    <AvaloniaVersion>12.2.1</AvaloniaVersion>
+    <!-- Minimum Avalonia version for the library, and so for the NuGet package. Keep this low. -->
+    <AvaloniaVersion>12.0.1</AvaloniaVersion>
+    <!-- Version the preview apps (Preview, Preview.Desktop, Visual) run on. Not packaged. -->
+    <AvaloniaPreviewVersion>12.2.2</AvaloniaPreviewVersion>
     <!-- Avalonia/src -> repository root -> resources/submodules/tabler-icons/ -->
     <TablerIconsSubmodule>$(MSBuildThisFileDirectory)../../resources/submodules/tabler-icons/</TablerIconsSubmodule>
     <TablerIconsOutlineDir>$(TablerIconsSubmodule)icons/outline/</TablerIconsOutlineDir>
