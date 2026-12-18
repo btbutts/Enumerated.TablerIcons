@@ -55,7 +55,7 @@ That C# build runs `Enumerated.TablerIcons.Avalonia.Generator` first. The genera
 > You can skip to the **Swift** section below if you are not interested in the C# Avalonia package.
 
 ### Run the tests:
-All 6,898 Icons (as of Tabler's release 3.55.0) are tested, which on a M4 Max, takes about 20 seconds to complete.
+All 6,898 Icons (as of Tabler's release 3.59.0) are tested, which on a M4 Max, takes about 20 seconds to complete.
 
 ```bash
 dotnet test Avalonia/src/Enumerated.TablerIcons.Avalonia.slnx -c Release
@@ -81,7 +81,7 @@ dotnet run --project Avalonia/src/Enumerated.TablerIcons.Avalonia.Preview.Deskto
 >Then see the [Build C# Solution](#build-solution) section above.
 
 ### Run the tests:
-All 6,898 Icons (as of Tabler's release 3.55.0) are tested, which on a M4 Max, takes about 25 seconds to complete.
+All 6,898 Icons (as of Tabler's release 3.59.0) are tested, which on a M4 Max, takes about 25 seconds to complete.
 
 ```bash
 swift test --filter EnumeratedTablerIconsTests

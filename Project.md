@@ -54,8 +54,8 @@ The Avalonia library emits that identifier from the SVG stem. Filled variants ar
 | --- | --- |
 | Path | `resources/submodules/tabler-icons` |
 | URL | `https://github.com/tabler/tabler-icons.git` |
-| Release | `v3.55.0` |
-| Commit | `61253b1946364dd4bb187b423eb43ff5b52ed8fd` |
+| Release | `v3.59.0` |
+| Commit | `c703485ba549bed90bbaae32d87b74f794f97f9f` |
 
 The gitlink is pinned to that commit. `.gitmodules` does not track a moving branch. Bump the pin on purpose when a newer Tabler release should ship.
 
@@ -98,7 +98,7 @@ git submodule update --init --recursive
 - Those files hold SVG path `d` strings and a stroke/fill flag. They do not construct `StreamGeometry`. The control parses a geometry the first time that icon is drawn and caches it. `StrokeWidth`, `Width`, `Height`, and `Brush` are applied at draw time through `Avalonia.Media`, not SkiaSharp.
 - Outline stems keep the unsuffixed name (`icons/outline/heart.svg` is `IconHeart`). Filled stems are `IconHeartFilled`. There is no `IconHeartOutline`.
 - The public control is `TablerIcons.TablerIcon`. `Width` and `Height` size the control. The path stays in the 24×24 grid and is scaled uniformly into that rect. `StrokeWidth` defaults to `2`. The pen thickness is in that same grid, so it scales with the icon.
-- NuGet metadata: package id `Enumerated.TablerIcons.Avalonia`, license file `License.md`, repository `https://github.com/btbutts/Enumerated.TablerIcons`. Package version starts at `0.1.0` and is independent from the Tabler release pin (`v3.55.0` is the icon catalog, not the wrapper version).
+- NuGet metadata: package id `Enumerated.TablerIcons.Avalonia`, license file `License.md`, repository `https://github.com/btbutts/Enumerated.TablerIcons`. Package version starts at `0.1.0` and is independent from the Tabler release pin (`v3.59.0` is the icon catalog, not the wrapper version).
 - Preview and Preview.Desktop stay in the solution for browsing icons. Both are `IsPackable=false`. They do not reference `Avalonia.Diagnostics` (removed in Avalonia 12) or `MyToolkit`.
 
 Tests:

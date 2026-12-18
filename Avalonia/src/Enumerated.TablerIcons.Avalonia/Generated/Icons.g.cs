@@ -777,6 +777,12 @@ public enum Icons
     IconBoom,
     IconBoomFilled,
     IconBorderAll,
+    IconBorderAllOpenBottom,
+    IconBorderAllOpenLeft,
+    IconBorderAllOpenRight,
+    IconBorderAllOpenTop,
+    IconBorderAllSplitHorizontal,
+    IconBorderAllSplitVertical,
     IconBorderBottom,
     IconBorderBottomPlus,
     IconBorderCornerIos,
@@ -854,7 +860,9 @@ public enum Icons
     IconBoxMultipleFilled,
     IconBoxOff,
     IconBoxPadding,
+    IconBoxShapes,
     IconBraces,
+    IconBracesIf,
     IconBracesOff,
     IconBrackets,
     IconBracketsAngle,
@@ -891,6 +899,7 @@ public enum Icons
     IconBrandAngular,
     IconBrandAngularFilled,
     IconBrandAnsible,
+    IconBrandAnthropic,
     IconBrandAo3,
     IconBrandAppgallery,
     IconBrandApple,
@@ -900,6 +909,7 @@ public enum Icons
     IconBrandApplePodcast,
     IconBrandAppstore,
     IconBrandArc,
+    IconBrandArchLinux,
     IconBrandAsana,
     IconBrandAstro,
     IconBrandAudible,
@@ -911,6 +921,7 @@ public enum Icons
     IconBrandBaidu,
     IconBrandBandcamp,
     IconBrandBandlab,
+    IconBrandBash,
     IconBrandBeats,
     IconBrandBebo,
     IconBrandBehance,
@@ -937,10 +948,12 @@ public enum Icons
     IconBrandChrome,
     IconBrandCinema4d,
     IconBrandCitymapper,
+    IconBrandClaude,
     IconBrandCloudflare,
     IconBrandCodecov,
     IconBrandCodepen,
     IconBrandCodesandbox,
+    IconBrandCohere,
     IconBrandCohost,
     IconBrandCoinbase,
     IconBrandComedyCentral,
@@ -960,6 +973,7 @@ public enum Icons
     IconBrandDaysCounter,
     IconBrandDcos,
     IconBrandDebian,
+    IconBrandDeepseek,
     IconBrandDeezer,
     IconBrandDeliveroo,
     IconBrandDeno,
@@ -990,6 +1004,7 @@ public enum Icons
     IconBrandEvernote,
     IconBrandFacebook,
     IconBrandFacebookFilled,
+    IconBrandFedora,
     IconBrandFeedly,
     IconBrandFigma,
     IconBrandFilezilla,
@@ -1020,6 +1035,7 @@ public enum Icons
     IconBrandGoogleDrive,
     IconBrandGoogleFilled,
     IconBrandGoogleFit,
+    IconBrandGoogleGemini,
     IconBrandGoogleHome,
     IconBrandGoogleMaps,
     IconBrandGoogleOne,
@@ -1030,6 +1046,7 @@ public enum Icons
     IconBrandGraphql,
     IconBrandGravatar,
     IconBrandGrindr,
+    IconBrandGrok,
     IconBrandGuardian,
     IconBrandGumroad,
     IconBrandHackerrank,
@@ -1038,6 +1055,7 @@ public enum Icons
     IconBrandHexo,
     IconBrandHipchat,
     IconBrandHtml5,
+    IconBrandHuggingFace,
     IconBrandInertia,
     IconBrandInfakt,
     IconBrandInstagram,
@@ -1048,6 +1066,7 @@ public enum Icons
     IconBrandJira,
     IconBrandJuejin,
     IconBrandKakaoTalk,
+    IconBrandKaliLinux,
     IconBrandKbin,
     IconBrandKick,
     IconBrandKickFilled,
@@ -1062,6 +1081,8 @@ public enum Icons
     IconBrandLinkedinFilled,
     IconBrandLinktree,
     IconBrandLinqpad,
+    IconBrandLinux,
+    IconBrandLinuxMint,
     IconBrandLivewire,
     IconBrandLoom,
     IconBrandMailgun,
@@ -1077,6 +1098,7 @@ public enum Icons
     IconBrandMessengerFilled,
     IconBrandMeta,
     IconBrandMetabrainz,
+    IconBrandMidjourney,
     IconBrandMinecraft,
     IconBrandMiniprogram,
     IconBrandMisskey,
@@ -1093,6 +1115,7 @@ public enum Icons
     IconBrandNexo,
     IconBrandNextcloud,
     IconBrandNextjs,
+    IconBrandNginx,
     IconBrandNodejs,
     IconBrandNordVpn,
     IconBrandNotion,
@@ -1135,6 +1158,7 @@ public enum Icons
     IconBrandPushover,
     IconBrandPython,
     IconBrandQq,
+    IconBrandQwen,
     IconBrandRadixUi,
     IconBrandReact,
     IconBrandReactNative,
@@ -1169,6 +1193,7 @@ public enum Icons
     IconBrandSpeedtest,
     IconBrandSpotify,
     IconBrandSpotifyFilled,
+    IconBrandStabilityAi,
     IconBrandStackoverflow,
     IconBrandStackshare,
     IconBrandSteam,
@@ -1362,6 +1387,7 @@ public enum Icons
     IconBuildingFactory,
     IconBuildingFactory2,
     IconBuildingFortress,
+    IconBuildingGarage,
     IconBuildingHeart,
     IconBuildingHospital,
     IconBuildingHospitalPin,
@@ -1973,27 +1999,69 @@ public enum Icons
     IconCircleX,
     IconCircleXFilled,
     IconCircles,
+    IconCirclesDots,
     IconCirclesFilled,
     IconCirclesRelation,
     IconCircuitAmmeter,
+    IconCircuitAntenna,
     IconCircuitBattery,
+    IconCircuitBreaker,
     IconCircuitBulb,
+    IconCircuitBuzzer,
     IconCircuitCapacitor,
     IconCircuitCapacitorPolarized,
+    IconCircuitCapacitorVariable,
     IconCircuitCell,
     IconCircuitCellPlus,
     IconCircuitChangeover,
+    IconCircuitCrystal,
     IconCircuitDiode,
+    IconCircuitDiodeSchottky,
     IconCircuitDiodeZener,
+    IconCircuitFuse,
+    IconCircuitGalvanometer,
+    IconCircuitGenerator,
     IconCircuitGround,
+    IconCircuitGroundChassis,
     IconCircuitGroundDigital,
+    IconCircuitHeater,
     IconCircuitInductor,
+    IconCircuitInductorCore,
+    IconCircuitJunction,
+    IconCircuitLed,
+    IconCircuitMicrophone,
+    IconCircuitMosfetN,
+    IconCircuitMosfetP,
     IconCircuitMotor,
+    IconCircuitOhmmeter,
+    IconCircuitOpamp,
+    IconCircuitOscilloscope,
+    IconCircuitPhotodiode,
+    IconCircuitPhotoresistor,
+    IconCircuitPotentiometer,
     IconCircuitPushbutton,
+    IconCircuitPushbuttonNc,
+    IconCircuitRelay,
     IconCircuitResistor,
+    IconCircuitResistorIec,
+    IconCircuitResistorVariable,
+    IconCircuitSourceAc,
+    IconCircuitSourceCurrent,
+    IconCircuitSourceDc,
+    IconCircuitSpeaker,
     IconCircuitSwitchClosed,
+    IconCircuitSwitchDpst,
     IconCircuitSwitchOpen,
+    IconCircuitTerminal,
+    IconCircuitThermistor,
+    IconCircuitThyristor,
+    IconCircuitTransformer,
+    IconCircuitTransistorNpn,
+    IconCircuitTransistorPnp,
+    IconCircuitTriac,
     IconCircuitVoltmeter,
+    IconCircuitWattmeter,
+    IconCircuitWireCrossing,
     IconClearAll,
     IconClearFormatting,
     IconClef,
@@ -2205,6 +2273,7 @@ public enum Icons
     IconConfettiOff,
     IconConfucius,
     IconCongruentTo,
+    IconConjunction,
     IconConnection,
     IconContainer,
     IconContainerFilled,
@@ -2956,6 +3025,7 @@ public enum Icons
     IconFaceMaskFilled,
     IconFaceMaskOff,
     IconFall,
+    IconFaucet,
     IconFavicon,
     IconFaviconFilled,
     IconFeather,
@@ -3351,6 +3421,7 @@ public enum Icons
     IconGauge,
     IconGaugeFilled,
     IconGaugeOff,
+    IconGaussianDistribution,
     IconGavel,
     IconGenderAgender,
     IconGenderAgenderFilled,
@@ -3385,6 +3456,7 @@ public enum Icons
     IconGiftCardFilled,
     IconGiftFilled,
     IconGiftOff,
+    IconGiftOpen,
     IconGitBranch,
     IconGitBranchCheck,
     IconGitBranchDeleted,
@@ -3828,6 +3900,7 @@ public enum Icons
     IconJpg,
     IconJson,
     IconJumpRope,
+    IconJupiter,
     IconKarate,
     IconKayak,
     IconKerning,
@@ -4179,6 +4252,7 @@ public enum Icons
     IconLoop,
     IconLuggage,
     IconLuggageOff,
+    IconLunarNode,
     IconLungs,
     IconLungsFilled,
     IconLungsOff,
@@ -4372,6 +4446,7 @@ public enum Icons
     IconMenu4,
     IconMenuDeep,
     IconMenuOrder,
+    IconMercury,
     IconMesh,
     IconMeshFilled,
     IconMessage,
@@ -4694,6 +4769,7 @@ public enum Icons
     IconNeedle,
     IconNeedleFilled,
     IconNeedleThread,
+    IconNeptune,
     IconNetwork,
     IconNetworkOff,
     IconNewSection,
@@ -4726,6 +4802,7 @@ public enum Icons
     IconNumber0Small,
     IconNumber1,
     IconNumber10,
+    IconNumber100Dots,
     IconNumber100Small,
     IconNumber10Small,
     IconNumber11,
@@ -4863,6 +4940,7 @@ public enum Icons
     IconOmega,
     IconOpacity,
     IconOpacityFilled,
+    IconOpposition,
     IconOption,
     IconOrbit,
     IconOrbitVertical,
@@ -4945,7 +5023,6 @@ public enum Icons
     IconPencilPinFilled,
     IconPencilPlus,
     IconPencilQuestion,
-    IconPencilRuler,
     IconPencilSearch,
     IconPencilShare,
     IconPencilSpark,
@@ -5105,6 +5182,7 @@ public enum Icons
     IconPinEnd,
     IconPinFilled,
     IconPinInvoke,
+    IconPinOff,
     IconPingPong,
     IconPinned,
     IconPinnedFilled,
@@ -5211,6 +5289,7 @@ public enum Icons
     IconPlusEqual,
     IconPlusFilled,
     IconPlusMinus,
+    IconPluto,
     IconPng,
     IconPodium,
     IconPodiumOff,
@@ -5437,6 +5516,7 @@ public enum Icons
     IconRobot,
     IconRobotFace,
     IconRobotOff,
+    IconRobotUser,
     IconRocket,
     IconRocketOff,
     IconRockingChair,
@@ -5482,6 +5562,7 @@ public enum Icons
     IconRotateClockwise,
     IconRotateClockwise2,
     IconRotateDot,
+    IconRotateKey,
     IconRotateRectangle,
     IconRoulette,
     IconRoute,
@@ -5492,6 +5573,7 @@ public enum Icons
     IconRouteScan,
     IconRouteSquare,
     IconRouteSquare2,
+    IconRouteText,
     IconRouteX,
     IconRouteX2,
     IconRouter,
@@ -5530,6 +5612,7 @@ public enum Icons
     IconSatellite,
     IconSatelliteFilled,
     IconSatelliteOff,
+    IconSaturn,
     IconSausage,
     IconScale,
     IconScaleFilled,
@@ -5587,6 +5670,7 @@ public enum Icons
     IconSelectAll,
     IconSelectFilled,
     IconSelector,
+    IconSelfHosting,
     IconSemiTrailer,
     IconSend,
     IconSend2,
@@ -5897,6 +5981,10 @@ public enum Icons
     IconSquareChevronsRightFilled,
     IconSquareChevronsUp,
     IconSquareChevronsUpFilled,
+    IconSquareCornerBottomLeft,
+    IconSquareCornerBottomRight,
+    IconSquareCornerTopLeft,
+    IconSquareCornerTopRight,
     IconSquareDashed,
     IconSquareDashedTopSolid,
     IconSquareDashedX,
@@ -6202,6 +6290,7 @@ public enum Icons
     IconSum,
     IconSumOff,
     IconSun,
+    IconSunArrowUp,
     IconSunElectricity,
     IconSunFilled,
     IconSunHigh,
@@ -6533,6 +6622,7 @@ public enum Icons
     IconTriangleSquareCircle,
     IconTriangleSquareCircleFilled,
     IconTriangles,
+    IconTriangularDistribution,
     IconTrident,
     IconTrolley,
     IconTrolleyFilled,
@@ -6568,9 +6658,11 @@ public enum Icons
     IconUnderline,
     IconUnderlineOff,
     IconUnicycle,
+    IconUniformDistribution,
     IconUniverse,
     IconUnlink,
     IconUpload,
+    IconUranus,
     IconUrgent,
     IconUsb,
     IconUser,
@@ -6662,6 +6754,7 @@ public enum Icons
     IconVersionsFilled,
     IconVersionsOff,
     IconVideo,
+    IconVideoConference,
     IconVideoFilled,
     IconVideoMinus,
     IconVideoMinusFilled,
@@ -6908,7 +7001,7 @@ public enum Icons
 
 internal static class IconCatalog
 {
-    internal const int Count = 6898;
+    internal const int Count = 6991;
 
     internal static IconDefinition Get(Icons icon)
     {
@@ -7717,6 +7810,12 @@ internal static class IconCatalog
         Icons.IconBoom => OutlineIcons.IconBoom(),
         Icons.IconBoomFilled => FilledIcons.IconBoomFilled(),
         Icons.IconBorderAll => OutlineIcons.IconBorderAll(),
+        Icons.IconBorderAllOpenBottom => OutlineIcons.IconBorderAllOpenBottom(),
+        Icons.IconBorderAllOpenLeft => OutlineIcons.IconBorderAllOpenLeft(),
+        Icons.IconBorderAllOpenRight => OutlineIcons.IconBorderAllOpenRight(),
+        Icons.IconBorderAllOpenTop => OutlineIcons.IconBorderAllOpenTop(),
+        Icons.IconBorderAllSplitHorizontal => OutlineIcons.IconBorderAllSplitHorizontal(),
+        Icons.IconBorderAllSplitVertical => OutlineIcons.IconBorderAllSplitVertical(),
         Icons.IconBorderBottom => OutlineIcons.IconBorderBottom(),
         Icons.IconBorderBottomPlus => OutlineIcons.IconBorderBottomPlus(),
         Icons.IconBorderCornerIos => OutlineIcons.IconBorderCornerIos(),
@@ -7740,17 +7839,17 @@ internal static class IconCatalog
         Icons.IconBorderTopPlus => OutlineIcons.IconBorderTopPlus(),
         Icons.IconBorderVertical => OutlineIcons.IconBorderVertical(),
         Icons.IconBotId => OutlineIcons.IconBotId(),
+        _ => default,
+    };
+
+    static IconDefinition Get2(Icons icon) => icon switch
+    {
         Icons.IconBottle => OutlineIcons.IconBottle(),
         Icons.IconBottleFilled => FilledIcons.IconBottleFilled(),
         Icons.IconBottleOff => OutlineIcons.IconBottleOff(),
         Icons.IconBounceLeft => OutlineIcons.IconBounceLeft(),
         Icons.IconBounceLeftFilled => FilledIcons.IconBounceLeftFilled(),
         Icons.IconBounceRight => OutlineIcons.IconBounceRight(),
-        _ => default,
-    };
-
-    static IconDefinition Get2(Icons icon) => icon switch
-    {
         Icons.IconBounceRightFilled => FilledIcons.IconBounceRightFilled(),
         Icons.IconBow => OutlineIcons.IconBow(),
         Icons.IconBowFilled => FilledIcons.IconBowFilled(),
@@ -7799,7 +7898,9 @@ internal static class IconCatalog
         Icons.IconBoxMultipleFilled => FilledIcons.IconBoxMultipleFilled(),
         Icons.IconBoxOff => OutlineIcons.IconBoxOff(),
         Icons.IconBoxPadding => OutlineIcons.IconBoxPadding(),
+        Icons.IconBoxShapes => OutlineIcons.IconBoxShapes(),
         Icons.IconBraces => OutlineIcons.IconBraces(),
+        Icons.IconBracesIf => OutlineIcons.IconBracesIf(),
         Icons.IconBracesOff => OutlineIcons.IconBracesOff(),
         Icons.IconBrackets => OutlineIcons.IconBrackets(),
         Icons.IconBracketsAngle => OutlineIcons.IconBracketsAngle(),
@@ -7836,6 +7937,7 @@ internal static class IconCatalog
         Icons.IconBrandAngular => OutlineIcons.IconBrandAngular(),
         Icons.IconBrandAngularFilled => FilledIcons.IconBrandAngularFilled(),
         Icons.IconBrandAnsible => OutlineIcons.IconBrandAnsible(),
+        Icons.IconBrandAnthropic => OutlineIcons.IconBrandAnthropic(),
         Icons.IconBrandAo3 => OutlineIcons.IconBrandAo3(),
         Icons.IconBrandAppgallery => OutlineIcons.IconBrandAppgallery(),
         Icons.IconBrandApple => OutlineIcons.IconBrandApple(),
@@ -7845,6 +7947,7 @@ internal static class IconCatalog
         Icons.IconBrandApplePodcast => OutlineIcons.IconBrandApplePodcast(),
         Icons.IconBrandAppstore => OutlineIcons.IconBrandAppstore(),
         Icons.IconBrandArc => OutlineIcons.IconBrandArc(),
+        Icons.IconBrandArchLinux => OutlineIcons.IconBrandArchLinux(),
         Icons.IconBrandAsana => OutlineIcons.IconBrandAsana(),
         Icons.IconBrandAstro => OutlineIcons.IconBrandAstro(),
         Icons.IconBrandAudible => OutlineIcons.IconBrandAudible(),
@@ -7856,6 +7959,7 @@ internal static class IconCatalog
         Icons.IconBrandBaidu => OutlineIcons.IconBrandBaidu(),
         Icons.IconBrandBandcamp => OutlineIcons.IconBrandBandcamp(),
         Icons.IconBrandBandlab => OutlineIcons.IconBrandBandlab(),
+        Icons.IconBrandBash => OutlineIcons.IconBrandBash(),
         Icons.IconBrandBeats => OutlineIcons.IconBrandBeats(),
         Icons.IconBrandBebo => OutlineIcons.IconBrandBebo(),
         Icons.IconBrandBehance => OutlineIcons.IconBrandBehance(),
@@ -7882,10 +7986,12 @@ internal static class IconCatalog
         Icons.IconBrandChrome => OutlineIcons.IconBrandChrome(),
         Icons.IconBrandCinema4d => OutlineIcons.IconBrandCinema4d(),
         Icons.IconBrandCitymapper => OutlineIcons.IconBrandCitymapper(),
+        Icons.IconBrandClaude => OutlineIcons.IconBrandClaude(),
         Icons.IconBrandCloudflare => OutlineIcons.IconBrandCloudflare(),
         Icons.IconBrandCodecov => OutlineIcons.IconBrandCodecov(),
         Icons.IconBrandCodepen => OutlineIcons.IconBrandCodepen(),
         Icons.IconBrandCodesandbox => OutlineIcons.IconBrandCodesandbox(),
+        Icons.IconBrandCohere => OutlineIcons.IconBrandCohere(),
         Icons.IconBrandCohost => OutlineIcons.IconBrandCohost(),
         Icons.IconBrandCoinbase => OutlineIcons.IconBrandCoinbase(),
         Icons.IconBrandComedyCentral => OutlineIcons.IconBrandComedyCentral(),
@@ -7905,6 +8011,7 @@ internal static class IconCatalog
         Icons.IconBrandDaysCounter => OutlineIcons.IconBrandDaysCounter(),
         Icons.IconBrandDcos => OutlineIcons.IconBrandDcos(),
         Icons.IconBrandDebian => OutlineIcons.IconBrandDebian(),
+        Icons.IconBrandDeepseek => OutlineIcons.IconBrandDeepseek(),
         Icons.IconBrandDeezer => OutlineIcons.IconBrandDeezer(),
         Icons.IconBrandDeliveroo => OutlineIcons.IconBrandDeliveroo(),
         Icons.IconBrandDeno => OutlineIcons.IconBrandDeno(),
@@ -7935,6 +8042,7 @@ internal static class IconCatalog
         Icons.IconBrandEvernote => OutlineIcons.IconBrandEvernote(),
         Icons.IconBrandFacebook => OutlineIcons.IconBrandFacebook(),
         Icons.IconBrandFacebookFilled => FilledIcons.IconBrandFacebookFilled(),
+        Icons.IconBrandFedora => OutlineIcons.IconBrandFedora(),
         Icons.IconBrandFeedly => OutlineIcons.IconBrandFeedly(),
         Icons.IconBrandFigma => OutlineIcons.IconBrandFigma(),
         Icons.IconBrandFilezilla => OutlineIcons.IconBrandFilezilla(),
@@ -7965,6 +8073,7 @@ internal static class IconCatalog
         Icons.IconBrandGoogleDrive => OutlineIcons.IconBrandGoogleDrive(),
         Icons.IconBrandGoogleFilled => FilledIcons.IconBrandGoogleFilled(),
         Icons.IconBrandGoogleFit => OutlineIcons.IconBrandGoogleFit(),
+        Icons.IconBrandGoogleGemini => OutlineIcons.IconBrandGoogleGemini(),
         Icons.IconBrandGoogleHome => OutlineIcons.IconBrandGoogleHome(),
         Icons.IconBrandGoogleMaps => OutlineIcons.IconBrandGoogleMaps(),
         Icons.IconBrandGoogleOne => OutlineIcons.IconBrandGoogleOne(),
@@ -7975,6 +8084,7 @@ internal static class IconCatalog
         Icons.IconBrandGraphql => OutlineIcons.IconBrandGraphql(),
         Icons.IconBrandGravatar => OutlineIcons.IconBrandGravatar(),
         Icons.IconBrandGrindr => OutlineIcons.IconBrandGrindr(),
+        Icons.IconBrandGrok => OutlineIcons.IconBrandGrok(),
         Icons.IconBrandGuardian => OutlineIcons.IconBrandGuardian(),
         Icons.IconBrandGumroad => OutlineIcons.IconBrandGumroad(),
         Icons.IconBrandHackerrank => OutlineIcons.IconBrandHackerrank(),
@@ -7983,6 +8093,7 @@ internal static class IconCatalog
         Icons.IconBrandHexo => OutlineIcons.IconBrandHexo(),
         Icons.IconBrandHipchat => OutlineIcons.IconBrandHipchat(),
         Icons.IconBrandHtml5 => OutlineIcons.IconBrandHtml5(),
+        Icons.IconBrandHuggingFace => OutlineIcons.IconBrandHuggingFace(),
         Icons.IconBrandInertia => OutlineIcons.IconBrandInertia(),
         Icons.IconBrandInfakt => OutlineIcons.IconBrandInfakt(),
         Icons.IconBrandInstagram => OutlineIcons.IconBrandInstagram(),
@@ -7993,6 +8104,7 @@ internal static class IconCatalog
         Icons.IconBrandJira => OutlineIcons.IconBrandJira(),
         Icons.IconBrandJuejin => OutlineIcons.IconBrandJuejin(),
         Icons.IconBrandKakaoTalk => OutlineIcons.IconBrandKakaoTalk(),
+        Icons.IconBrandKaliLinux => OutlineIcons.IconBrandKaliLinux(),
         Icons.IconBrandKbin => OutlineIcons.IconBrandKbin(),
         Icons.IconBrandKick => OutlineIcons.IconBrandKick(),
         Icons.IconBrandKickFilled => FilledIcons.IconBrandKickFilled(),
@@ -8007,6 +8119,8 @@ internal static class IconCatalog
         Icons.IconBrandLinkedinFilled => FilledIcons.IconBrandLinkedinFilled(),
         Icons.IconBrandLinktree => OutlineIcons.IconBrandLinktree(),
         Icons.IconBrandLinqpad => OutlineIcons.IconBrandLinqpad(),
+        Icons.IconBrandLinux => OutlineIcons.IconBrandLinux(),
+        Icons.IconBrandLinuxMint => OutlineIcons.IconBrandLinuxMint(),
         Icons.IconBrandLivewire => OutlineIcons.IconBrandLivewire(),
         Icons.IconBrandLoom => OutlineIcons.IconBrandLoom(),
         Icons.IconBrandMailgun => OutlineIcons.IconBrandMailgun(),
@@ -8022,6 +8136,7 @@ internal static class IconCatalog
         Icons.IconBrandMessengerFilled => FilledIcons.IconBrandMessengerFilled(),
         Icons.IconBrandMeta => OutlineIcons.IconBrandMeta(),
         Icons.IconBrandMetabrainz => OutlineIcons.IconBrandMetabrainz(),
+        Icons.IconBrandMidjourney => OutlineIcons.IconBrandMidjourney(),
         Icons.IconBrandMinecraft => OutlineIcons.IconBrandMinecraft(),
         Icons.IconBrandMiniprogram => OutlineIcons.IconBrandMiniprogram(),
         Icons.IconBrandMisskey => OutlineIcons.IconBrandMisskey(),
@@ -8038,6 +8153,7 @@ internal static class IconCatalog
         Icons.IconBrandNexo => OutlineIcons.IconBrandNexo(),
         Icons.IconBrandNextcloud => OutlineIcons.IconBrandNextcloud(),
         Icons.IconBrandNextjs => OutlineIcons.IconBrandNextjs(),
+        Icons.IconBrandNginx => OutlineIcons.IconBrandNginx(),
         Icons.IconBrandNodejs => OutlineIcons.IconBrandNodejs(),
         Icons.IconBrandNordVpn => OutlineIcons.IconBrandNordVpn(),
         Icons.IconBrandNotion => OutlineIcons.IconBrandNotion(),
@@ -8080,6 +8196,7 @@ internal static class IconCatalog
         Icons.IconBrandPushover => OutlineIcons.IconBrandPushover(),
         Icons.IconBrandPython => OutlineIcons.IconBrandPython(),
         Icons.IconBrandQq => OutlineIcons.IconBrandQq(),
+        Icons.IconBrandQwen => OutlineIcons.IconBrandQwen(),
         Icons.IconBrandRadixUi => OutlineIcons.IconBrandRadixUi(),
         Icons.IconBrandReact => OutlineIcons.IconBrandReact(),
         Icons.IconBrandReactNative => OutlineIcons.IconBrandReactNative(),
@@ -8114,6 +8231,7 @@ internal static class IconCatalog
         Icons.IconBrandSpeedtest => OutlineIcons.IconBrandSpeedtest(),
         Icons.IconBrandSpotify => OutlineIcons.IconBrandSpotify(),
         Icons.IconBrandSpotifyFilled => FilledIcons.IconBrandSpotifyFilled(),
+        Icons.IconBrandStabilityAi => OutlineIcons.IconBrandStabilityAi(),
         Icons.IconBrandStackoverflow => OutlineIcons.IconBrandStackoverflow(),
         Icons.IconBrandStackshare => OutlineIcons.IconBrandStackshare(),
         Icons.IconBrandSteam => OutlineIcons.IconBrandSteam(),
@@ -8126,6 +8244,11 @@ internal static class IconCatalog
         Icons.IconBrandStrava => OutlineIcons.IconBrandStrava(),
         Icons.IconBrandStripe => OutlineIcons.IconBrandStripe(),
         Icons.IconBrandStripeFilled => FilledIcons.IconBrandStripeFilled(),
+        _ => default,
+    };
+
+    static IconDefinition Get3(Icons icon) => icon switch
+    {
         Icons.IconBrandSublimeText => OutlineIcons.IconBrandSublimeText(),
         Icons.IconBrandSugarizer => OutlineIcons.IconBrandSugarizer(),
         Icons.IconBrandSupabase => OutlineIcons.IconBrandSupabase(),
@@ -8151,11 +8274,6 @@ internal static class IconCatalog
         Icons.IconBrandThreejs => OutlineIcons.IconBrandThreejs(),
         Icons.IconBrandTidal => OutlineIcons.IconBrandTidal(),
         Icons.IconBrandTiktok => OutlineIcons.IconBrandTiktok(),
-        _ => default,
-    };
-
-    static IconDefinition Get3(Icons icon) => icon switch
-    {
         Icons.IconBrandTiktokFilled => FilledIcons.IconBrandTiktokFilled(),
         Icons.IconBrandTinder => OutlineIcons.IconBrandTinder(),
         Icons.IconBrandTinderFilled => FilledIcons.IconBrandTinderFilled(),
@@ -8312,6 +8430,7 @@ internal static class IconCatalog
         Icons.IconBuildingFactory => OutlineIcons.IconBuildingFactory(),
         Icons.IconBuildingFactory2 => OutlineIcons.IconBuildingFactory2(),
         Icons.IconBuildingFortress => OutlineIcons.IconBuildingFortress(),
+        Icons.IconBuildingGarage => OutlineIcons.IconBuildingGarage(),
         Icons.IconBuildingHeart => OutlineIcons.IconBuildingHeart(),
         Icons.IconBuildingHospital => OutlineIcons.IconBuildingHospital(),
         Icons.IconBuildingHospitalPin => OutlineIcons.IconBuildingHospitalPin(),
@@ -8530,6 +8649,11 @@ internal static class IconCatalog
         Icons.IconCashBanknoteShare => OutlineIcons.IconCashBanknoteShare(),
         Icons.IconCashBanknoteStar => OutlineIcons.IconCashBanknoteStar(),
         Icons.IconCashBanknoteUp => OutlineIcons.IconCashBanknoteUp(),
+        _ => default,
+    };
+
+    static IconDefinition Get4(Icons icon) => icon switch
+    {
         Icons.IconCashBanknoteX => OutlineIcons.IconCashBanknoteX(),
         Icons.IconCashBolt => OutlineIcons.IconCashBolt(),
         Icons.IconCashCancel => OutlineIcons.IconCashCancel(),
@@ -8556,11 +8680,6 @@ internal static class IconCatalog
         Icons.IconCashStar => OutlineIcons.IconCashStar(),
         Icons.IconCashUp => OutlineIcons.IconCashUp(),
         Icons.IconCashX => OutlineIcons.IconCashX(),
-        _ => default,
-    };
-
-    static IconDefinition Get4(Icons icon) => icon switch
-    {
         Icons.IconCast => OutlineIcons.IconCast(),
         Icons.IconCastOff => OutlineIcons.IconCastOff(),
         Icons.IconCat => OutlineIcons.IconCat(),
@@ -8928,27 +9047,74 @@ internal static class IconCatalog
         Icons.IconCircleX => OutlineIcons.IconCircleX(),
         Icons.IconCircleXFilled => FilledIcons.IconCircleXFilled(),
         Icons.IconCircles => OutlineIcons.IconCircles(),
+        Icons.IconCirclesDots => OutlineIcons.IconCirclesDots(),
         Icons.IconCirclesFilled => FilledIcons.IconCirclesFilled(),
         Icons.IconCirclesRelation => OutlineIcons.IconCirclesRelation(),
         Icons.IconCircuitAmmeter => OutlineIcons.IconCircuitAmmeter(),
+        Icons.IconCircuitAntenna => OutlineIcons.IconCircuitAntenna(),
         Icons.IconCircuitBattery => OutlineIcons.IconCircuitBattery(),
+        Icons.IconCircuitBreaker => OutlineIcons.IconCircuitBreaker(),
+        _ => default,
+    };
+
+    static IconDefinition Get5(Icons icon) => icon switch
+    {
         Icons.IconCircuitBulb => OutlineIcons.IconCircuitBulb(),
+        Icons.IconCircuitBuzzer => OutlineIcons.IconCircuitBuzzer(),
         Icons.IconCircuitCapacitor => OutlineIcons.IconCircuitCapacitor(),
         Icons.IconCircuitCapacitorPolarized => OutlineIcons.IconCircuitCapacitorPolarized(),
+        Icons.IconCircuitCapacitorVariable => OutlineIcons.IconCircuitCapacitorVariable(),
         Icons.IconCircuitCell => OutlineIcons.IconCircuitCell(),
         Icons.IconCircuitCellPlus => OutlineIcons.IconCircuitCellPlus(),
         Icons.IconCircuitChangeover => OutlineIcons.IconCircuitChangeover(),
+        Icons.IconCircuitCrystal => OutlineIcons.IconCircuitCrystal(),
         Icons.IconCircuitDiode => OutlineIcons.IconCircuitDiode(),
+        Icons.IconCircuitDiodeSchottky => OutlineIcons.IconCircuitDiodeSchottky(),
         Icons.IconCircuitDiodeZener => OutlineIcons.IconCircuitDiodeZener(),
+        Icons.IconCircuitFuse => OutlineIcons.IconCircuitFuse(),
+        Icons.IconCircuitGalvanometer => OutlineIcons.IconCircuitGalvanometer(),
+        Icons.IconCircuitGenerator => OutlineIcons.IconCircuitGenerator(),
         Icons.IconCircuitGround => OutlineIcons.IconCircuitGround(),
+        Icons.IconCircuitGroundChassis => OutlineIcons.IconCircuitGroundChassis(),
         Icons.IconCircuitGroundDigital => OutlineIcons.IconCircuitGroundDigital(),
+        Icons.IconCircuitHeater => OutlineIcons.IconCircuitHeater(),
         Icons.IconCircuitInductor => OutlineIcons.IconCircuitInductor(),
+        Icons.IconCircuitInductorCore => OutlineIcons.IconCircuitInductorCore(),
+        Icons.IconCircuitJunction => OutlineIcons.IconCircuitJunction(),
+        Icons.IconCircuitLed => OutlineIcons.IconCircuitLed(),
+        Icons.IconCircuitMicrophone => OutlineIcons.IconCircuitMicrophone(),
+        Icons.IconCircuitMosfetN => OutlineIcons.IconCircuitMosfetN(),
+        Icons.IconCircuitMosfetP => OutlineIcons.IconCircuitMosfetP(),
         Icons.IconCircuitMotor => OutlineIcons.IconCircuitMotor(),
+        Icons.IconCircuitOhmmeter => OutlineIcons.IconCircuitOhmmeter(),
+        Icons.IconCircuitOpamp => OutlineIcons.IconCircuitOpamp(),
+        Icons.IconCircuitOscilloscope => OutlineIcons.IconCircuitOscilloscope(),
+        Icons.IconCircuitPhotodiode => OutlineIcons.IconCircuitPhotodiode(),
+        Icons.IconCircuitPhotoresistor => OutlineIcons.IconCircuitPhotoresistor(),
+        Icons.IconCircuitPotentiometer => OutlineIcons.IconCircuitPotentiometer(),
         Icons.IconCircuitPushbutton => OutlineIcons.IconCircuitPushbutton(),
+        Icons.IconCircuitPushbuttonNc => OutlineIcons.IconCircuitPushbuttonNc(),
+        Icons.IconCircuitRelay => OutlineIcons.IconCircuitRelay(),
         Icons.IconCircuitResistor => OutlineIcons.IconCircuitResistor(),
+        Icons.IconCircuitResistorIec => OutlineIcons.IconCircuitResistorIec(),
+        Icons.IconCircuitResistorVariable => OutlineIcons.IconCircuitResistorVariable(),
+        Icons.IconCircuitSourceAc => OutlineIcons.IconCircuitSourceAc(),
+        Icons.IconCircuitSourceCurrent => OutlineIcons.IconCircuitSourceCurrent(),
+        Icons.IconCircuitSourceDc => OutlineIcons.IconCircuitSourceDc(),
+        Icons.IconCircuitSpeaker => OutlineIcons.IconCircuitSpeaker(),
         Icons.IconCircuitSwitchClosed => OutlineIcons.IconCircuitSwitchClosed(),
+        Icons.IconCircuitSwitchDpst => OutlineIcons.IconCircuitSwitchDpst(),
         Icons.IconCircuitSwitchOpen => OutlineIcons.IconCircuitSwitchOpen(),
+        Icons.IconCircuitTerminal => OutlineIcons.IconCircuitTerminal(),
+        Icons.IconCircuitThermistor => OutlineIcons.IconCircuitThermistor(),
+        Icons.IconCircuitThyristor => OutlineIcons.IconCircuitThyristor(),
+        Icons.IconCircuitTransformer => OutlineIcons.IconCircuitTransformer(),
+        Icons.IconCircuitTransistorNpn => OutlineIcons.IconCircuitTransistorNpn(),
+        Icons.IconCircuitTransistorPnp => OutlineIcons.IconCircuitTransistorPnp(),
+        Icons.IconCircuitTriac => OutlineIcons.IconCircuitTriac(),
         Icons.IconCircuitVoltmeter => OutlineIcons.IconCircuitVoltmeter(),
+        Icons.IconCircuitWattmeter => OutlineIcons.IconCircuitWattmeter(),
+        Icons.IconCircuitWireCrossing => OutlineIcons.IconCircuitWireCrossing(),
         Icons.IconClearAll => OutlineIcons.IconClearAll(),
         Icons.IconClearFormatting => OutlineIcons.IconClearFormatting(),
         Icons.IconClef => OutlineIcons.IconClef(),
@@ -8961,11 +9127,6 @@ internal static class IconCatalog
         Icons.IconClipboardCheckFilled => FilledIcons.IconClipboardCheckFilled(),
         Icons.IconClipboardCopy => OutlineIcons.IconClipboardCopy(),
         Icons.IconClipboardData => OutlineIcons.IconClipboardData(),
-        _ => default,
-    };
-
-    static IconDefinition Get5(Icons icon) => icon switch
-    {
         Icons.IconClipboardDataFilled => FilledIcons.IconClipboardDataFilled(),
         Icons.IconClipboardFilled => FilledIcons.IconClipboardFilled(),
         Icons.IconClipboardHeart => OutlineIcons.IconClipboardHeart(),
@@ -9165,6 +9326,7 @@ internal static class IconCatalog
         Icons.IconConfettiOff => OutlineIcons.IconConfettiOff(),
         Icons.IconConfucius => OutlineIcons.IconConfucius(),
         Icons.IconCongruentTo => OutlineIcons.IconCongruentTo(),
+        Icons.IconConjunction => OutlineIcons.IconConjunction(),
         Icons.IconConnection => OutlineIcons.IconConnection(),
         Icons.IconContainer => OutlineIcons.IconContainer(),
         Icons.IconContainerFilled => FilledIcons.IconContainerFilled(),
@@ -9297,6 +9459,11 @@ internal static class IconCatalog
         Icons.IconCurrencyDollarGuyanese => OutlineIcons.IconCurrencyDollarGuyanese(),
         Icons.IconCurrencyDollarOff => OutlineIcons.IconCurrencyDollarOff(),
         Icons.IconCurrencyDollarSingapore => OutlineIcons.IconCurrencyDollarSingapore(),
+        _ => default,
+    };
+
+    static IconDefinition Get6(Icons icon) => icon switch
+    {
         Icons.IconCurrencyDollarZimbabwean => OutlineIcons.IconCurrencyDollarZimbabwean(),
         Icons.IconCurrencyDong => OutlineIcons.IconCurrencyDong(),
         Icons.IconCurrencyDram => OutlineIcons.IconCurrencyDram(),
@@ -9366,11 +9533,6 @@ internal static class IconCatalog
         Icons.IconDatabase => OutlineIcons.IconDatabase(),
         Icons.IconDatabaseBolt => OutlineIcons.IconDatabaseBolt(),
         Icons.IconDatabaseCancel => OutlineIcons.IconDatabaseCancel(),
-        _ => default,
-    };
-
-    static IconDefinition Get6(Icons icon) => icon switch
-    {
         Icons.IconDatabaseCheck => OutlineIcons.IconDatabaseCheck(),
         Icons.IconDatabaseCode => OutlineIcons.IconDatabaseCode(),
         Icons.IconDatabaseCog => OutlineIcons.IconDatabaseCog(),
@@ -9702,6 +9864,11 @@ internal static class IconCatalog
         Icons.IconDice1Filled => FilledIcons.IconDice1Filled(),
         Icons.IconDice2 => OutlineIcons.IconDice2(),
         Icons.IconDice2Filled => FilledIcons.IconDice2Filled(),
+        _ => default,
+    };
+
+    static IconDefinition Get7(Icons icon) => icon switch
+    {
         Icons.IconDice3 => OutlineIcons.IconDice3(),
         Icons.IconDice3Filled => FilledIcons.IconDice3Filled(),
         Icons.IconDice4 => OutlineIcons.IconDice4(),
@@ -9771,11 +9938,6 @@ internal static class IconCatalog
         Icons.IconDropletCode => OutlineIcons.IconDropletCode(),
         Icons.IconDropletCog => OutlineIcons.IconDropletCog(),
         Icons.IconDropletDollar => OutlineIcons.IconDropletDollar(),
-        _ => default,
-    };
-
-    static IconDefinition Get7(Icons icon) => icon switch
-    {
         Icons.IconDropletDown => OutlineIcons.IconDropletDown(),
         Icons.IconDropletExclamation => OutlineIcons.IconDropletExclamation(),
         Icons.IconDropletFilled => FilledIcons.IconDropletFilled(),
@@ -9926,6 +10088,7 @@ internal static class IconCatalog
         Icons.IconFaceMaskFilled => FilledIcons.IconFaceMaskFilled(),
         Icons.IconFaceMaskOff => OutlineIcons.IconFaceMaskOff(),
         Icons.IconFall => OutlineIcons.IconFall(),
+        Icons.IconFaucet => OutlineIcons.IconFaucet(),
         Icons.IconFavicon => OutlineIcons.IconFavicon(),
         Icons.IconFaviconFilled => FilledIcons.IconFaviconFilled(),
         Icons.IconFeather => OutlineIcons.IconFeather(),
@@ -10106,6 +10269,11 @@ internal static class IconCatalog
         Icons.IconFiles => OutlineIcons.IconFiles(),
         Icons.IconFilesFilled => FilledIcons.IconFilesFilled(),
         Icons.IconFilesOff => OutlineIcons.IconFilesOff(),
+        _ => default,
+    };
+
+    static IconDefinition Get8(Icons icon) => icon switch
+    {
         Icons.IconFilter => OutlineIcons.IconFilter(),
         Icons.IconFilter2 => OutlineIcons.IconFilter2(),
         Icons.IconFilter2Bolt => OutlineIcons.IconFilter2Bolt(),
@@ -10176,11 +10344,6 @@ internal static class IconCatalog
         Icons.IconFishHook => OutlineIcons.IconFishHook(),
         Icons.IconFishHookOff => OutlineIcons.IconFishHookOff(),
         Icons.IconFishOff => OutlineIcons.IconFishOff(),
-        _ => default,
-    };
-
-    static IconDefinition Get8(Icons icon) => icon switch
-    {
         Icons.IconFlag => OutlineIcons.IconFlag(),
         Icons.IconFlag2 => OutlineIcons.IconFlag2(),
         Icons.IconFlag2Filled => FilledIcons.IconFlag2Filled(),
@@ -10326,6 +10489,7 @@ internal static class IconCatalog
         Icons.IconGauge => OutlineIcons.IconGauge(),
         Icons.IconGaugeFilled => FilledIcons.IconGaugeFilled(),
         Icons.IconGaugeOff => OutlineIcons.IconGaugeOff(),
+        Icons.IconGaussianDistribution => OutlineIcons.IconGaussianDistribution(),
         Icons.IconGavel => OutlineIcons.IconGavel(),
         Icons.IconGenderAgender => OutlineIcons.IconGenderAgender(),
         Icons.IconGenderAgenderFilled => FilledIcons.IconGenderAgenderFilled(),
@@ -10360,6 +10524,7 @@ internal static class IconCatalog
         Icons.IconGiftCardFilled => FilledIcons.IconGiftCardFilled(),
         Icons.IconGiftFilled => FilledIcons.IconGiftFilled(),
         Icons.IconGiftOff => OutlineIcons.IconGiftOff(),
+        Icons.IconGiftOpen => OutlineIcons.IconGiftOpen(),
         Icons.IconGitBranch => OutlineIcons.IconGitBranch(),
         Icons.IconGitBranchCheck => OutlineIcons.IconGitBranchCheck(),
         Icons.IconGitBranchDeleted => OutlineIcons.IconGitBranchDeleted(),
@@ -10509,6 +10674,11 @@ internal static class IconCatalog
         Icons.IconHelmet => OutlineIcons.IconHelmet(),
         Icons.IconHelmetOff => OutlineIcons.IconHelmetOff(),
         Icons.IconHelp => OutlineIcons.IconHelp(),
+        _ => default,
+    };
+
+    static IconDefinition Get9(Icons icon) => icon switch
+    {
         Icons.IconHelpCircle => OutlineIcons.IconHelpCircle(),
         Icons.IconHelpCircleFilled => FilledIcons.IconHelpCircleFilled(),
         Icons.IconHelpFilled => FilledIcons.IconHelpFilled(),
@@ -10581,11 +10751,6 @@ internal static class IconCatalog
         Icons.IconHexagonLetterX => OutlineIcons.IconHexagonLetterX(),
         Icons.IconHexagonLetterXFilled => FilledIcons.IconHexagonLetterXFilled(),
         Icons.IconHexagonLetterY => OutlineIcons.IconHexagonLetterY(),
-        _ => default,
-    };
-
-    static IconDefinition Get9(Icons icon) => icon switch
-    {
         Icons.IconHexagonLetterYFilled => FilledIcons.IconHexagonLetterYFilled(),
         Icons.IconHexagonLetterZ => OutlineIcons.IconHexagonLetterZ(),
         Icons.IconHexagonLetterZFilled => FilledIcons.IconHexagonLetterZFilled(),
@@ -10808,6 +10973,7 @@ internal static class IconCatalog
         Icons.IconJpg => OutlineIcons.IconJpg(),
         Icons.IconJson => OutlineIcons.IconJson(),
         Icons.IconJumpRope => OutlineIcons.IconJumpRope(),
+        Icons.IconJupiter => OutlineIcons.IconJupiter(),
         Icons.IconKarate => OutlineIcons.IconKarate(),
         Icons.IconKayak => OutlineIcons.IconKayak(),
         Icons.IconKerning => OutlineIcons.IconKerning(),
@@ -10913,6 +11079,11 @@ internal static class IconCatalog
         Icons.IconLayoutGrid => OutlineIcons.IconLayoutGrid(),
         Icons.IconLayoutGridAdd => OutlineIcons.IconLayoutGridAdd(),
         Icons.IconLayoutGridFilled => FilledIcons.IconLayoutGridFilled(),
+        _ => default,
+    };
+
+    static IconDefinition Get10(Icons icon) => icon switch
+    {
         Icons.IconLayoutGridRemove => OutlineIcons.IconLayoutGridRemove(),
         Icons.IconLayoutKanban => OutlineIcons.IconLayoutKanban(),
         Icons.IconLayoutKanbanFilled => FilledIcons.IconLayoutKanbanFilled(),
@@ -10986,11 +11157,6 @@ internal static class IconCatalog
         Icons.IconLetterJSmall => OutlineIcons.IconLetterJSmall(),
         Icons.IconLetterK => OutlineIcons.IconLetterK(),
         Icons.IconLetterKSmall => OutlineIcons.IconLetterKSmall(),
-        _ => default,
-    };
-
-    static IconDefinition Get10(Icons icon) => icon switch
-    {
         Icons.IconLetterL => OutlineIcons.IconLetterL(),
         Icons.IconLetterLSmall => OutlineIcons.IconLetterLSmall(),
         Icons.IconLetterM => OutlineIcons.IconLetterM(),
@@ -11164,6 +11330,7 @@ internal static class IconCatalog
         Icons.IconLoop => OutlineIcons.IconLoop(),
         Icons.IconLuggage => OutlineIcons.IconLuggage(),
         Icons.IconLuggageOff => OutlineIcons.IconLuggageOff(),
+        Icons.IconLunarNode => OutlineIcons.IconLunarNode(),
         Icons.IconLungs => OutlineIcons.IconLungs(),
         Icons.IconLungsFilled => FilledIcons.IconLungsFilled(),
         Icons.IconLungsOff => OutlineIcons.IconLungsOff(),
@@ -11317,6 +11484,11 @@ internal static class IconCatalog
         Icons.IconMathPiDivide2 => OutlineIcons.IconMathPiDivide2(),
         Icons.IconMathSec => OutlineIcons.IconMathSec(),
         Icons.IconMathSin => OutlineIcons.IconMathSin(),
+        _ => default,
+    };
+
+    static IconDefinition Get11(Icons icon) => icon switch
+    {
         Icons.IconMathSymbols => OutlineIcons.IconMathSymbols(),
         Icons.IconMathTg => OutlineIcons.IconMathTg(),
         Icons.IconMathXDivide2 => OutlineIcons.IconMathXDivide2(),
@@ -11357,6 +11529,7 @@ internal static class IconCatalog
         Icons.IconMenu4 => OutlineIcons.IconMenu4(),
         Icons.IconMenuDeep => OutlineIcons.IconMenuDeep(),
         Icons.IconMenuOrder => OutlineIcons.IconMenuOrder(),
+        Icons.IconMercury => OutlineIcons.IconMercury(),
         Icons.IconMesh => OutlineIcons.IconMesh(),
         Icons.IconMeshFilled => FilledIcons.IconMeshFilled(),
         Icons.IconMessage => OutlineIcons.IconMessage(),
@@ -11391,11 +11564,6 @@ internal static class IconCatalog
         Icons.IconMessageBolt => OutlineIcons.IconMessageBolt(),
         Icons.IconMessageCancel => OutlineIcons.IconMessageCancel(),
         Icons.IconMessageChatbot => OutlineIcons.IconMessageChatbot(),
-        _ => default,
-    };
-
-    static IconDefinition Get11(Icons icon) => icon switch
-    {
         Icons.IconMessageChatbotFilled => FilledIcons.IconMessageChatbotFilled(),
         Icons.IconMessageCheck => OutlineIcons.IconMessageCheck(),
         Icons.IconMessageCircle => OutlineIcons.IconMessageCircle(),
@@ -11684,6 +11852,7 @@ internal static class IconCatalog
         Icons.IconNeedle => OutlineIcons.IconNeedle(),
         Icons.IconNeedleFilled => FilledIcons.IconNeedleFilled(),
         Icons.IconNeedleThread => OutlineIcons.IconNeedleThread(),
+        Icons.IconNeptune => OutlineIcons.IconNeptune(),
         Icons.IconNetwork => OutlineIcons.IconNetwork(),
         Icons.IconNetworkOff => OutlineIcons.IconNetworkOff(),
         Icons.IconNewSection => OutlineIcons.IconNewSection(),
@@ -11716,9 +11885,15 @@ internal static class IconCatalog
         Icons.IconNumber0Small => OutlineIcons.IconNumber0Small(),
         Icons.IconNumber1 => OutlineIcons.IconNumber1(),
         Icons.IconNumber10 => OutlineIcons.IconNumber10(),
+        Icons.IconNumber100Dots => OutlineIcons.IconNumber100Dots(),
         Icons.IconNumber100Small => OutlineIcons.IconNumber100Small(),
         Icons.IconNumber10Small => OutlineIcons.IconNumber10Small(),
         Icons.IconNumber11 => OutlineIcons.IconNumber11(),
+        _ => default,
+    };
+
+    static IconDefinition Get12(Icons icon) => icon switch
+    {
         Icons.IconNumber11Small => OutlineIcons.IconNumber11Small(),
         Icons.IconNumber123 => OutlineIcons.IconNumber123(),
         Icons.IconNumber12Small => OutlineIcons.IconNumber12Small(),
@@ -11796,11 +11971,6 @@ internal static class IconCatalog
         Icons.IconNumber72Small => OutlineIcons.IconNumber72Small(),
         Icons.IconNumber73Small => OutlineIcons.IconNumber73Small(),
         Icons.IconNumber74Small => OutlineIcons.IconNumber74Small(),
-        _ => default,
-    };
-
-    static IconDefinition Get12(Icons icon) => icon switch
-    {
         Icons.IconNumber75Small => OutlineIcons.IconNumber75Small(),
         Icons.IconNumber76Small => OutlineIcons.IconNumber76Small(),
         Icons.IconNumber77Small => OutlineIcons.IconNumber77Small(),
@@ -11858,6 +12028,7 @@ internal static class IconCatalog
         Icons.IconOmega => OutlineIcons.IconOmega(),
         Icons.IconOpacity => OutlineIcons.IconOpacity(),
         Icons.IconOpacityFilled => FilledIcons.IconOpacityFilled(),
+        Icons.IconOpposition => OutlineIcons.IconOpposition(),
         Icons.IconOption => OutlineIcons.IconOption(),
         Icons.IconOrbit => OutlineIcons.IconOrbit(),
         Icons.IconOrbitVertical => OutlineIcons.IconOrbitVertical(),
@@ -11940,7 +12111,6 @@ internal static class IconCatalog
         Icons.IconPencilPinFilled => FilledIcons.IconPencilPinFilled(),
         Icons.IconPencilPlus => OutlineIcons.IconPencilPlus(),
         Icons.IconPencilQuestion => OutlineIcons.IconPencilQuestion(),
-        Icons.IconPencilRuler => OutlineIcons.IconPencilRuler(),
         Icons.IconPencilSearch => OutlineIcons.IconPencilSearch(),
         Icons.IconPencilShare => OutlineIcons.IconPencilShare(),
         Icons.IconPencilSpark => OutlineIcons.IconPencilSpark(),
@@ -12100,6 +12270,7 @@ internal static class IconCatalog
         Icons.IconPinEnd => OutlineIcons.IconPinEnd(),
         Icons.IconPinFilled => FilledIcons.IconPinFilled(),
         Icons.IconPinInvoke => OutlineIcons.IconPinInvoke(),
+        Icons.IconPinOff => OutlineIcons.IconPinOff(),
         Icons.IconPingPong => OutlineIcons.IconPingPong(),
         Icons.IconPinned => OutlineIcons.IconPinned(),
         Icons.IconPinnedFilled => FilledIcons.IconPinnedFilled(),
@@ -12123,6 +12294,11 @@ internal static class IconCatalog
         Icons.IconPlanet => OutlineIcons.IconPlanet(),
         Icons.IconPlanetOff => OutlineIcons.IconPlanetOff(),
         Icons.IconPlant => OutlineIcons.IconPlant(),
+        _ => default,
+    };
+
+    static IconDefinition Get13(Icons icon) => icon switch
+    {
         Icons.IconPlant2 => OutlineIcons.IconPlant2(),
         Icons.IconPlant2Off => OutlineIcons.IconPlant2Off(),
         Icons.IconPlantOff => OutlineIcons.IconPlantOff(),
@@ -12201,16 +12377,12 @@ internal static class IconCatalog
         Icons.IconPlugConnectedX => OutlineIcons.IconPlugConnectedX(),
         Icons.IconPlugOff => OutlineIcons.IconPlugOff(),
         Icons.IconPlugX => OutlineIcons.IconPlugX(),
-        _ => default,
-    };
-
-    static IconDefinition Get13(Icons icon) => icon switch
-    {
         Icons.IconPlunger => OutlineIcons.IconPlunger(),
         Icons.IconPlus => OutlineIcons.IconPlus(),
         Icons.IconPlusEqual => OutlineIcons.IconPlusEqual(),
         Icons.IconPlusFilled => FilledIcons.IconPlusFilled(),
         Icons.IconPlusMinus => OutlineIcons.IconPlusMinus(),
+        Icons.IconPluto => OutlineIcons.IconPluto(),
         Icons.IconPng => OutlineIcons.IconPng(),
         Icons.IconPodium => OutlineIcons.IconPodium(),
         Icons.IconPodiumOff => OutlineIcons.IconPodiumOff(),
@@ -12437,6 +12609,7 @@ internal static class IconCatalog
         Icons.IconRobot => OutlineIcons.IconRobot(),
         Icons.IconRobotFace => OutlineIcons.IconRobotFace(),
         Icons.IconRobotOff => OutlineIcons.IconRobotOff(),
+        Icons.IconRobotUser => OutlineIcons.IconRobotUser(),
         Icons.IconRocket => OutlineIcons.IconRocket(),
         Icons.IconRocketOff => OutlineIcons.IconRocketOff(),
         Icons.IconRockingChair => OutlineIcons.IconRockingChair(),
@@ -12482,6 +12655,7 @@ internal static class IconCatalog
         Icons.IconRotateClockwise => OutlineIcons.IconRotateClockwise(),
         Icons.IconRotateClockwise2 => OutlineIcons.IconRotateClockwise2(),
         Icons.IconRotateDot => OutlineIcons.IconRotateDot(),
+        Icons.IconRotateKey => OutlineIcons.IconRotateKey(),
         Icons.IconRotateRectangle => OutlineIcons.IconRotateRectangle(),
         Icons.IconRoulette => OutlineIcons.IconRoulette(),
         Icons.IconRoute => OutlineIcons.IconRoute(),
@@ -12492,6 +12666,7 @@ internal static class IconCatalog
         Icons.IconRouteScan => OutlineIcons.IconRouteScan(),
         Icons.IconRouteSquare => OutlineIcons.IconRouteSquare(),
         Icons.IconRouteSquare2 => OutlineIcons.IconRouteSquare2(),
+        Icons.IconRouteText => OutlineIcons.IconRouteText(),
         Icons.IconRouteX => OutlineIcons.IconRouteX(),
         Icons.IconRouteX2 => OutlineIcons.IconRouteX2(),
         Icons.IconRouter => OutlineIcons.IconRouter(),
@@ -12524,12 +12699,18 @@ internal static class IconCatalog
         Icons.IconSailboat2 => OutlineIcons.IconSailboat2(),
         Icons.IconSailboatOff => OutlineIcons.IconSailboatOff(),
         Icons.IconSalad => OutlineIcons.IconSalad(),
+        _ => default,
+    };
+
+    static IconDefinition Get14(Icons icon) => icon switch
+    {
         Icons.IconSaladFilled => FilledIcons.IconSaladFilled(),
         Icons.IconSalt => OutlineIcons.IconSalt(),
         Icons.IconSandbox => OutlineIcons.IconSandbox(),
         Icons.IconSatellite => OutlineIcons.IconSatellite(),
         Icons.IconSatelliteFilled => FilledIcons.IconSatelliteFilled(),
         Icons.IconSatelliteOff => OutlineIcons.IconSatelliteOff(),
+        Icons.IconSaturn => OutlineIcons.IconSaturn(),
         Icons.IconSausage => OutlineIcons.IconSausage(),
         Icons.IconScale => OutlineIcons.IconScale(),
         Icons.IconScaleFilled => FilledIcons.IconScaleFilled(),
@@ -12587,6 +12768,7 @@ internal static class IconCatalog
         Icons.IconSelectAll => OutlineIcons.IconSelectAll(),
         Icons.IconSelectFilled => FilledIcons.IconSelectFilled(),
         Icons.IconSelector => OutlineIcons.IconSelector(),
+        Icons.IconSelfHosting => OutlineIcons.IconSelfHosting(),
         Icons.IconSemiTrailer => OutlineIcons.IconSemiTrailer(),
         Icons.IconSend => OutlineIcons.IconSend(),
         Icons.IconSend2 => OutlineIcons.IconSend2(),
@@ -12606,11 +12788,6 @@ internal static class IconCatalog
         Icons.IconServerOff => OutlineIcons.IconServerOff(),
         Icons.IconServerSpark => OutlineIcons.IconServerSpark(),
         Icons.IconServerless => OutlineIcons.IconServerless(),
-        _ => default,
-    };
-
-    static IconDefinition Get14(Icons icon) => icon switch
-    {
         Icons.IconServicemark => OutlineIcons.IconServicemark(),
         Icons.IconSettings => OutlineIcons.IconSettings(),
         Icons.IconSettings2 => OutlineIcons.IconSettings2(),
@@ -12902,6 +13079,10 @@ internal static class IconCatalog
         Icons.IconSquareChevronsRightFilled => FilledIcons.IconSquareChevronsRightFilled(),
         Icons.IconSquareChevronsUp => OutlineIcons.IconSquareChevronsUp(),
         Icons.IconSquareChevronsUpFilled => FilledIcons.IconSquareChevronsUpFilled(),
+        Icons.IconSquareCornerBottomLeft => OutlineIcons.IconSquareCornerBottomLeft(),
+        Icons.IconSquareCornerBottomRight => OutlineIcons.IconSquareCornerBottomRight(),
+        Icons.IconSquareCornerTopLeft => OutlineIcons.IconSquareCornerTopLeft(),
+        Icons.IconSquareCornerTopRight => OutlineIcons.IconSquareCornerTopRight(),
         Icons.IconSquareDashed => OutlineIcons.IconSquareDashed(),
         Icons.IconSquareDashedTopSolid => OutlineIcons.IconSquareDashedTopSolid(),
         Icons.IconSquareDashedX => OutlineIcons.IconSquareDashedX(),
@@ -12923,6 +13104,11 @@ internal static class IconCatalog
         Icons.IconSquareF6Filled => FilledIcons.IconSquareF6Filled(),
         Icons.IconSquareF7 => OutlineIcons.IconSquareF7(),
         Icons.IconSquareF7Filled => FilledIcons.IconSquareF7Filled(),
+        _ => default,
+    };
+
+    static IconDefinition Get15(Icons icon) => icon switch
+    {
         Icons.IconSquareF8 => OutlineIcons.IconSquareF8(),
         Icons.IconSquareF8Filled => FilledIcons.IconSquareF8Filled(),
         Icons.IconSquareF9 => OutlineIcons.IconSquareF9(),
@@ -13011,11 +13197,6 @@ internal static class IconCatalog
         Icons.IconSquareNumber8Filled => FilledIcons.IconSquareNumber8Filled(),
         Icons.IconSquareNumber9 => OutlineIcons.IconSquareNumber9(),
         Icons.IconSquareNumber9Filled => FilledIcons.IconSquareNumber9Filled(),
-        _ => default,
-    };
-
-    static IconDefinition Get15(Icons icon) => icon switch
-    {
         Icons.IconSquareOff => OutlineIcons.IconSquareOff(),
         Icons.IconSquarePercentage => OutlineIcons.IconSquarePercentage(),
         Icons.IconSquarePercentageFilled => FilledIcons.IconSquarePercentageFilled(),
@@ -13212,6 +13393,7 @@ internal static class IconCatalog
         Icons.IconSum => OutlineIcons.IconSum(),
         Icons.IconSumOff => OutlineIcons.IconSumOff(),
         Icons.IconSun => OutlineIcons.IconSun(),
+        Icons.IconSunArrowUp => OutlineIcons.IconSunArrowUp(),
         Icons.IconSunElectricity => OutlineIcons.IconSunElectricity(),
         Icons.IconSunFilled => FilledIcons.IconSunFilled(),
         Icons.IconSunHigh => OutlineIcons.IconSunHigh(),
@@ -13327,6 +13509,11 @@ internal static class IconCatalog
         Icons.IconTallymarks => OutlineIcons.IconTallymarks(),
         Icons.IconTank => OutlineIcons.IconTank(),
         Icons.IconTarget => OutlineIcons.IconTarget(),
+        _ => default,
+    };
+
+    static IconDefinition Get16(Icons icon) => icon switch
+    {
         Icons.IconTarget2 => OutlineIcons.IconTarget2(),
         Icons.IconTargetArrow => OutlineIcons.IconTargetArrow(),
         Icons.IconTargetFilled => FilledIcons.IconTargetFilled(),
@@ -13416,11 +13603,6 @@ internal static class IconCatalog
         Icons.IconTimeDuration10 => OutlineIcons.IconTimeDuration10(),
         Icons.IconTimeDuration15 => OutlineIcons.IconTimeDuration15(),
         Icons.IconTimeDuration30 => OutlineIcons.IconTimeDuration30(),
-        _ => default,
-    };
-
-    static IconDefinition Get16(Icons icon) => icon switch
-    {
         Icons.IconTimeDuration45 => OutlineIcons.IconTimeDuration45(),
         Icons.IconTimeDuration5 => OutlineIcons.IconTimeDuration5(),
         Icons.IconTimeDuration60 => OutlineIcons.IconTimeDuration60(),
@@ -13548,6 +13730,7 @@ internal static class IconCatalog
         Icons.IconTriangleSquareCircle => OutlineIcons.IconTriangleSquareCircle(),
         Icons.IconTriangleSquareCircleFilled => FilledIcons.IconTriangleSquareCircleFilled(),
         Icons.IconTriangles => OutlineIcons.IconTriangles(),
+        Icons.IconTriangularDistribution => OutlineIcons.IconTriangularDistribution(),
         Icons.IconTrident => OutlineIcons.IconTrident(),
         Icons.IconTrolley => OutlineIcons.IconTrolley(),
         Icons.IconTrolleyFilled => FilledIcons.IconTrolleyFilled(),
@@ -13583,9 +13766,11 @@ internal static class IconCatalog
         Icons.IconUnderline => OutlineIcons.IconUnderline(),
         Icons.IconUnderlineOff => OutlineIcons.IconUnderlineOff(),
         Icons.IconUnicycle => OutlineIcons.IconUnicycle(),
+        Icons.IconUniformDistribution => OutlineIcons.IconUniformDistribution(),
         Icons.IconUniverse => OutlineIcons.IconUniverse(),
         Icons.IconUnlink => OutlineIcons.IconUnlink(),
         Icons.IconUpload => OutlineIcons.IconUpload(),
+        Icons.IconUranus => OutlineIcons.IconUranus(),
         Icons.IconUrgent => OutlineIcons.IconUrgent(),
         Icons.IconUsb => OutlineIcons.IconUsb(),
         Icons.IconUser => OutlineIcons.IconUser(),
@@ -13677,6 +13862,7 @@ internal static class IconCatalog
         Icons.IconVersionsFilled => FilledIcons.IconVersionsFilled(),
         Icons.IconVersionsOff => OutlineIcons.IconVersionsOff(),
         Icons.IconVideo => OutlineIcons.IconVideo(),
+        Icons.IconVideoConference => OutlineIcons.IconVideoConference(),
         Icons.IconVideoFilled => FilledIcons.IconVideoFilled(),
         Icons.IconVideoMinus => OutlineIcons.IconVideoMinus(),
         Icons.IconVideoMinusFilled => FilledIcons.IconVideoMinusFilled(),
@@ -13728,6 +13914,11 @@ internal static class IconCatalog
         Icons.IconWand => OutlineIcons.IconWand(),
         Icons.IconWandFilled => FilledIcons.IconWandFilled(),
         Icons.IconWandOff => OutlineIcons.IconWandOff(),
+        _ => default,
+    };
+
+    static IconDefinition Get17(Icons icon) => icon switch
+    {
         Icons.IconWash => OutlineIcons.IconWash(),
         Icons.IconWashDry => OutlineIcons.IconWashDry(),
         Icons.IconWashDry1 => OutlineIcons.IconWashDry1(),
@@ -13821,11 +14012,6 @@ internal static class IconCatalog
         Icons.IconWorldDown => OutlineIcons.IconWorldDown(),
         Icons.IconWorldDownload => OutlineIcons.IconWorldDownload(),
         Icons.IconWorldExclamation => OutlineIcons.IconWorldExclamation(),
-        _ => default,
-    };
-
-    static IconDefinition Get17(Icons icon) => icon switch
-    {
         Icons.IconWorldFilled => FilledIcons.IconWorldFilled(),
         Icons.IconWorldFlame => OutlineIcons.IconWorldFlame(),
         Icons.IconWorldHeart => OutlineIcons.IconWorldHeart(),

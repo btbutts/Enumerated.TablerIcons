@@ -5,6 +5,314 @@
 enum Catalog12 {
     static func definition(_ icon: Icons) -> IconDefinition {
         switch icon {
+        case .IconNumber11Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 14 8L 15 8L 15 16", opacity: 1),
+            ])
+        case .IconNumber123:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 3 10L 5 8L 5 16M 9 8L 12 8C 12.552285 8 13 8.447715 13 9L 13 11C 13 11.552285 12.552285 12 12 12L 10 12C 9.447715 12 9 12.447715 9 13L 9 15C 9 15.552285 9.447715 16 10 16L 13 16M 17 8L 19.5 8C 20.328427 8 21 8.671573 21 9.5L 21 10.5C 21 11.328427 20.328427 12 19.5 12L 18 12L 19.5 12C 20.328427 12 21 12.671573 21 13.5L 21 14.5C 21 15.328427 20.328427 16 19.5 16L 17 16", opacity: 1),
+            ])
+        case .IconNumber12Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 13 8L 16 8C 16.552285 8 17 8.447715 17 9L 17 11C 17 11.552285 16.552285 12 16 12L 14 12C 13.447715 12 13 12.447715 13 13L 13 15C 13 15.552285 13.447715 16 14 16L 17 16", opacity: 1),
+            ])
+        case .IconNumber13Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 13 8L 15.5 8C 16.328427 8 17 8.671573 17 9.5L 17 10.5C 17 11.328427 16.328427 12 15.5 12L 14 12L 15.5 12C 16.328427 12 17 12.671573 17 13.5L 17 14.5C 17 15.328427 16.328427 16 15.5 16L 13 16", opacity: 1),
+            ])
+        case .IconNumber14Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 13 8L 13 11C 13 11.552285 13.447715 12 14 12L 17 12M 17 8L 17 16", opacity: 1),
+            ])
+        case .IconNumber15Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 13 15C 13 15.552285 13.447715 16 14 16L 16 16C 16.552285 16 17 15.552285 17 15L 17 13C 17 12.447715 16.552285 12 16 12L 13 12L 13 8L 17 8", opacity: 1),
+            ])
+        case .IconNumber16Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 17 9C 17 8.447715 16.552285 8 16 8L 14 8C 13.447715 8 13 8.447715 13 9L 13 15C 13 15.552285 13.447715 16 14 16L 16 16C 16.552285 16 17 15.552285 17 15L 17 13C 17 12.447715 16.552285 12 16 12L 13 12", opacity: 1),
+            ])
+        case .IconNumber17Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 13 8L 17 8L 15 16", opacity: 1),
+            ])
+        case .IconNumber18Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 15 12L 14 12C 13.447715 12 13 11.552285 13 11L 13 9C 13 8.447715 13.447715 8 14 8L 16 8C 16.552285 8 17 8.447715 17 9L 17 11C 17 11.552285 16.552285 12 16 12L 14 12C 13.447715 12 13 12.447715 13 13L 13 15C 13 15.552285 13.447715 16 14 16L 16 16C 16.552285 16 17 15.552285 17 15L 17 13C 17 12.447715 16.552285 12 16 12", opacity: 1),
+            ])
+        case .IconNumber19Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8L 9 8L 9 16M 13 15C 13 15.552285 13.447715 16 14 16L 16 16C 16.552285 16 17 15.552285 17 15L 17 9C 17 8.447715 16.552285 8 16 8L 14 8C 13.447715 8 13 8.447715 13 9L 13 11C 13 11.552285 13.447715 12 14 12L 17 12", opacity: 1),
+            ])
+        case .IconNumber1Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 11 8L 12 8L 12 16", opacity: 1),
+            ])
+        case .IconNumber2:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 8C 8 5.790861 9.790861 4 12 4C 14.209139 4 16 5.790861 16 8C 16 9.098 15.436 10.025 14.841 10.815L 8 20L 16 20", opacity: 1),
+            ])
+        case .IconNumber20Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 10L 14 14C 14 15.104569 14.895431 16 16 16C 17.104569 16 18 15.104569 18 14L 18 10C 18 8.895431 17.104569 8 16 8C 14.895431 8 14 8.895431 14 10M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber21Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 8L 16 8L 16 16M 7 8L 10 8C 10.552285 8 11 8.447715 11 9L 11 11C 11 11.552285 10.552285 12 10 12L 8 12C 7.447715 12 7 12.447715 7 13L 7 15C 7 15.552285 7.447715 16 8 16L 11 16", opacity: 1),
+            ])
+        case .IconNumber22Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 18 16M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber23Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 16.5 8C 17.328427 8 18 8.671573 18 9.5L 18 10.5C 18 11.328427 17.328427 12 16.5 12L 15 12L 16.5 12C 17.328427 12 18 12.671573 18 13.5L 18 14.5C 18 15.328427 17.328427 16 16.5 16L 14 16M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber24Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 18 8L 18 16M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber25Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12L 14 8L 18 8M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber26Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber27Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 18 8L 16 16M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber28Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 16 12L 15 12C 14.447715 12 14 11.552285 14 11L 14 9C 14 8.447715 14.447715 8 15 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber29Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 6 8L 9 8C 9.552285 8 10 8.447715 10 9L 10 11C 10 11.552285 9.552285 12 9 12L 7 12C 6.447715 12 6 12.447715 6 13L 6 15C 6 15.552285 6.447715 16 7 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber2Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 10 8L 13 8C 13.552285 8 14 8.447715 14 9L 14 11C 14 11.552285 13.552285 12 13 12L 11 12C 10.447715 12 10 12.447715 10 13L 10 15C 10 15.552285 10.447715 16 11 16L 14 16", opacity: 1),
+            ])
+        case .IconNumber3:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 12 12C 14.209139 12 16 10.209139 16 8C 16 5.790861 14.209139 4 12 4C 9.790861 4 8 5.790861 8 8M 8 16C 8 18.209139 9.790861 20 12 20C 14.209139 20 16 18.209139 16 16C 16 13.790861 14.209139 12 12 12", opacity: 1),
+            ])
+        case .IconNumber30Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 10L 14 14C 14 15.104569 14.895431 16 16 16C 17.104569 16 18 15.104569 18 14L 18 10C 18 8.895431 17.104569 8 16 8C 14.895431 8 14 8.895431 14 10M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber31Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 8L 16 8L 16 16M 7 8L 9.5 8C 10.328427 8 11 8.671573 11 9.5L 11 10.5C 11 11.328427 10.328427 12 9.5 12L 8 12L 9.5 12C 10.328427 12 11 12.671573 11 13.5L 11 14.5C 11 15.328427 10.328427 16 9.5 16L 7 16", opacity: 1),
+            ])
+        case .IconNumber32Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 18 16M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber33Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 16.5 8C 17.328427 8 18 8.671573 18 9.5L 18 10.5C 18 11.328427 17.328427 12 16.5 12L 15 12L 16.5 12C 17.328427 12 18 12.671573 18 13.5L 18 14.5C 18 15.328427 17.328427 16 16.5 16L 14 16M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber34Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 18 8L 18 16M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber35Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12L 14 8L 18 8M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber36Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber37Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 18 8L 16 16M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber38Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 16 12L 15 12C 14.447715 12 14 11.552285 14 11L 14 9C 14 8.447715 14.447715 8 15 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber39Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 6 8L 8.5 8C 9.328427 8 10 8.671573 10 9.5L 10 10.5C 10 11.328427 9.328427 12 8.5 12L 7 12L 8.5 12C 9.328427 12 10 12.671573 10 13.5L 10 14.5C 10 15.328427 9.328427 16 8.5 16L 6 16", opacity: 1),
+            ])
+        case .IconNumber3Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 10 8L 12.5 8C 13.328427 8 14 8.671573 14 9.5L 14 10.5C 14 11.328427 13.328427 12 12.5 12L 11 12L 12.5 12C 13.328427 12 14 12.671573 14 13.5L 14 14.5C 14 15.328427 13.328427 16 12.5 16L 10 16", opacity: 1),
+            ])
+        case .IconNumber4:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 20L 15 5L 7 16L 17 16", opacity: 1),
+            ])
+        case .IconNumber40Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 10L 14 14C 14 15.104569 14.895431 16 16 16C 17.104569 16 18 15.104569 18 14L 18 10C 18 8.895431 17.104569 8 16 8C 14.895431 8 14 8.895431 14 10M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber41Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 8L 16 8L 16 16M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber42Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 18 16M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber43Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 16.5 8C 17.328427 8 18 8.671573 18 9.5L 18 10.5C 18 11.328427 17.328427 12 16.5 12L 15 12L 16.5 12C 17.328427 12 18 12.671573 18 13.5L 18 14.5C 18 15.328427 17.328427 16 16.5 16L 14 16M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber44Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 18 8L 18 16M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber45Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12L 14 8L 18 8M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber46Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber47Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 18 8L 16 16M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber48Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 16 12L 15 12C 14.447715 12 14 11.552285 14 11L 14 9C 14 8.447715 14.447715 8 15 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber49Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 6 8L 6 11C 6 11.552285 6.447715 12 7 12L 10 12M 10 8L 10 16", opacity: 1),
+            ])
+        case .IconNumber4Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 10 8L 10 11C 10 11.552285 10.447715 12 11 12L 14 12M 14 8L 14 16", opacity: 1),
+            ])
+        case .IconNumber5:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 20L 12 20C 14.209139 20 16 18.209139 16 16C 16 13.790861 14.209139 12 12 12L 8 12L 8 4L 16 4", opacity: 1),
+            ])
+        case .IconNumber50Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 10L 14 14C 14 15.104569 14.895431 16 16 16C 17.104569 16 18 15.104569 18 14L 18 10C 18 8.895431 17.104569 8 16 8C 14.895431 8 14 8.895431 14 10M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber51Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 8L 16 8L 16 16M 7 15C 7 15.552285 7.447715 16 8 16L 10 16C 10.552285 16 11 15.552285 11 15L 11 13C 11 12.447715 10.552285 12 10 12L 7 12L 7 8L 11 8", opacity: 1),
+            ])
+        case .IconNumber52Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 18 16M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber53Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 16.5 8C 17.328427 8 18 8.671573 18 9.5L 18 10.5C 18 11.328427 17.328427 12 16.5 12L 15 12L 16.5 12C 17.328427 12 18 12.671573 18 13.5L 18 14.5C 18 15.328427 17.328427 16 16.5 16L 14 16M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber54Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 18 8L 18 16M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber55Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12L 14 8L 18 8M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber56Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber57Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 18 8L 16 16M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber58Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 16 12L 15 12C 14.447715 12 14 11.552285 14 11L 14 9C 14 8.447715 14.447715 8 15 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber59Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12L 6 8L 10 8", opacity: 1),
+            ])
+        case .IconNumber5Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 10 15C 10 15.552285 10.447715 16 11 16L 13 16C 13.552285 16 14 15.552285 14 15L 14 13C 14 12.447715 13.552285 12 13 12L 10 12L 10 8L 14 8", opacity: 1),
+            ])
+        case .IconNumber6:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 16C 8 18.209139 9.790861 20 12 20C 14.209139 20 16 18.209139 16 16L 16 15C 16 12.790861 14.209139 11 12 11C 9.790861 11 8 12.790861 8 15M 16 8C 16 5.790861 14.209139 4 12 4C 9.790861 4 8 5.790861 8 8L 8 16", opacity: 1),
+            ])
+        case .IconNumber60Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 10L 14 14C 14 15.104569 14.895431 16 16 16C 17.104569 16 18 15.104569 18 14L 18 10C 18 8.895431 17.104569 8 16 8C 14.895431 8 14 8.895431 14 10M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber61Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 8L 16 8L 16 16M 11 9C 11 8.447715 10.552285 8 10 8L 8 8C 7.447715 8 7 8.447715 7 9L 7 15C 7 15.552285 7.447715 16 8 16L 10 16C 10.552285 16 11 15.552285 11 15L 11 13C 11 12.447715 10.552285 12 10 12L 7 12", opacity: 1),
+            ])
+        case .IconNumber62Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 18 16M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber63Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 16.5 8C 17.328427 8 18 8.671573 18 9.5L 18 10.5C 18 11.328427 17.328427 12 16.5 12L 15 12L 16.5 12C 17.328427 12 18 12.671573 18 13.5L 18 14.5C 18 15.328427 17.328427 16 16.5 16L 14 16M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber64Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 18 8L 18 16M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber65Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12L 14 8L 18 8M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber66Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber67Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 18 8L 16 16M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber68Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 16 12L 15 12C 14.447715 12 14 11.552285 14 11L 14 9C 14 8.447715 14.447715 8 15 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber69Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 9C 18 8.447715 17.552285 8 17 8L 15 8C 14.447715 8 14 8.447715 14 9L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 10 9C 10 8.447715 9.552285 8 9 8L 7 8C 6.447715 8 6 8.447715 6 9L 6 15C 6 15.552285 6.447715 16 7 16L 9 16C 9.552285 16 10 15.552285 10 15L 10 13C 10 12.447715 9.552285 12 9 12L 6 12", opacity: 1),
+            ])
+        case .IconNumber6Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 9C 14 8.447715 13.552285 8 13 8L 11 8C 10.447715 8 10 8.447715 10 9L 10 15C 10 15.552285 10.447715 16 11 16L 13 16C 13.552285 16 14 15.552285 14 15L 14 13C 14 12.447715 13.552285 12 13 12L 10 12", opacity: 1),
+            ])
+        case .IconNumber7:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 8 4L 16 4L 12 20", opacity: 1),
+            ])
+        case .IconNumber70Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 10L 14 14C 14 15.104569 14.895431 16 16 16C 17.104569 16 18 15.104569 18 14L 18 10C 18 8.895431 17.104569 8 16 8C 14.895431 8 14 8.895431 14 10M 6 8L 10 8L 8 16", opacity: 1),
+            ])
+        case .IconNumber71Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 8L 16 8L 16 16M 7 8L 11 8L 9 16", opacity: 1),
+            ])
+        case .IconNumber72Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 17 8C 17.552285 8 18 8.447715 18 9L 18 11C 18 11.552285 17.552285 12 17 12L 15 12C 14.447715 12 14 12.447715 14 13L 14 15C 14 15.552285 14.447715 16 15 16L 18 16M 6 8L 10 8L 8 16", opacity: 1),
+            ])
+        case .IconNumber73Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 16.5 8C 17.328427 8 18 8.671573 18 9.5L 18 10.5C 18 11.328427 17.328427 12 16.5 12L 15 12L 16.5 12C 17.328427 12 18 12.671573 18 13.5L 18 14.5C 18 15.328427 17.328427 16 16.5 16L 14 16M 6 8L 10 8L 8 16", opacity: 1),
+            ])
+        case .IconNumber74Small:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 14 8L 14 11C 14 11.552285 14.447715 12 15 12L 18 12M 18 8L 18 16M 6 8L 10 8L 8 16", opacity: 1),
+            ])
         case .IconNumber75Small:
             return IconDefinition(figures: [
                 IconFigure(paint: .stroke, commands: "M 14 15C 14 15.552285 14.447715 16 15 16L 17 16C 17.552285 16 18 15.552285 18 15L 18 13C 18 12.447715 17.552285 12 17 12L 14 12L 14 8L 18 8M 6 8L 10 8L 8 16", opacity: 1),
@@ -232,6 +540,10 @@ enum Catalog12 {
         case .IconOpacityFilled:
             return IconDefinition(figures: [
                 IconFigure(paint: .fill, commands: "M 5 2L 19 2C 20.656854 2 22 3.343146 22 5L 22 19C 22 20.656854 20.656854 22 19 22L 5 22C 3.343146 22 2 20.656854 2 19L 2 5C 2 3.343146 3.343146 2 5 2ZM 5 18C 5 18.552285 5.447715 19 6 19C 6.552285 19 7 18.552285 7 18C 7 17.447715 6.552285 17 6 17C 5.447715 17 5 17.447715 5 18M 17 18C 17 18.552285 17.447715 19 18 19C 18.552285 19 19 18.552285 19 18C 19 17.447715 18.552285 17 18 17C 17.447715 17 17 17.447715 17 18M 8 18C 8 18.552285 8.447715 19 9 19C 9.552285 19 10 18.552285 10 18C 10 17.447715 9.552285 17 9 17C 8.447715 17 8 17.447715 8 18M 11 18.01C 11 18.562285 11.447715 19.01 12 19.01C 12.552285 19.01 13 18.562285 13 18.01C 13 17.457715 12.552285 17.01 12 17.01C 11.447715 17.01 11 17.457715 11 18.01M 14 18.01C 14 18.562285 14.447715 19.01 15 19.01C 15.552285 19.01 16 18.562285 16 18.01C 16 17.457715 15.552285 17.01 15 17.01C 14.447715 17.01 14 17.457715 14 18.01M 17 15.01C 17 15.562285 17.447715 16.01 18 16.01C 18.552285 16.01 19 15.562285 19 15.01C 19 14.457715 18.552285 14.01 18 14.01C 17.447715 14.01 17 14.457715 17 15.01M 8 15.01C 8 15.562285 8.447715 16.01 9 16.01C 9.552285 16.01 10 15.562285 10 15.01C 10 14.457715 9.552285 14.01 9 14.01C 8.447715 14.01 8 14.457715 8 15.01M 11 15.02C 11 15.572285 11.447715 16.02 12 16.02C 12.552285 16.02 13 15.572285 13 15.02C 13 14.467715 12.552285 14.02 12 14.02C 11.447715 14.02 11 14.467715 11 15.02M 14 15.02C 14 15.572285 14.447715 16.02 15 16.02C 15.552285 16.02 16 15.572285 16 15.02C 16 14.467715 15.552285 14.02 15 14.02C 14.447715 14.02 14 14.467715 14 15.02M 17 12.02C 17 12.572285 17.447715 13.02 18 13.02C 18.552285 13.02 19 12.572285 19 12.02C 19 11.467715 18.552285 11.02 18 11.02C 17.447715 11.02 17 11.467715 17 12.02M 11 12.03C 11 12.582285 11.447715 13.03 12 13.03C 12.552285 13.03 13 12.582285 13 12.03C 13 11.477715 12.552285 11.03 12 11.03C 11.447715 11.03 11 11.477715 11 12.03M 14 12.03C 14 12.582285 14.447715 13.03 15 13.03C 15.552285 13.03 16 12.582285 16 12.03C 16 11.477715 15.552285 11.03 15 11.03C 14.447715 11.03 14 11.477715 14 12.03M 17 9.03C 17 9.582285 17.447715 10.03 18 10.03C 18.552285 10.03 19 9.582285 19 9.03C 19 8.477715 18.552285 8.03 18 8.03C 17.447715 8.03 17 8.477715 17 9.03M 17 6.04C 17 6.592285 17.447715 7.04 18 7.04C 18.552285 7.04 19 6.592285 19 6.04C 19 5.487715 18.552285 5.04 18 5.04C 17.447715 5.04 17 5.487715 17 6.04M 14 9.04C 14 9.592285 14.447715 10.04 15 10.04C 15.552285 10.04 16 9.592285 16 9.04C 16 8.487715 15.552285 8.04 15 8.04C 14.447715 8.04 14 8.487715 14 9.04", opacity: 1),
+            ])
+        case .IconOpposition:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 4 17.5C 4 18.880712 5.119288 20 6.5 20C 7.880712 20 9 18.880712 9 17.5C 9 16.119288 7.880712 15 6.5 15C 5.119288 15 4 16.119288 4 17.5M 15 6.5C 15 7.880712 16.119288 9 17.5 9C 18.880712 9 20 7.880712 20 6.5C 20 5.119288 18.880712 4 17.5 4C 16.119288 4 15 5.119288 15 6.5M 8.3 15.7L 15.7 8.3", opacity: 1),
             ])
         case .IconOption:
             return IconDefinition(figures: [
@@ -561,10 +873,6 @@ enum Catalog12 {
         case .IconPencilQuestion:
             return IconDefinition(figures: [
                 IconFigure(paint: .stroke, commands: "M 8 20L 14 14L 17 11L 18.5 9.5C 19.604569 8.395431 19.604569 6.604569 18.5 5.5C 17.395431 4.395431 15.604569 4.395431 14.5 5.5L 4 16L 4 20L 8 20M 13.5 6.5L 17.5 10.5M 19 22L 19 22.01M 19 19C 19.922589 18.997053 20.723828 18.364309 20.940553 17.467532C 21.157278 16.570755 20.733422 15.64194 19.914 15.218C 19.094873 14.798393 18.094618 14.998527 17.5 15.701", opacity: 1),
-            ])
-        case .IconPencilRuler:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 4 20L 8 20L 18.5 9.5C 19.604569 8.395431 19.604569 6.604569 18.5 5.5C 17.395431 4.395431 15.604569 4.395431 14.5 5.5L 4 16L 4 20M 13.5 6.5L 17.5 10.5M 7.3 11.3L 3 7L 7 3L 11.3 7.3M 8 7L 9.5 5.5M 12.7 16.7L 17 21L 21 17L 16.7 12.7M 17 16L 18.5 14.5", opacity: 1),
             ])
         case .IconPencilSearch:
             return IconDefinition(figures: [
@@ -1215,6 +1523,10 @@ enum Catalog12 {
             return IconDefinition(figures: [
                 IconFigure(paint: .stroke, commands: "M 21 13L 21 18C 21 18.552285 20.552285 19 20 19L 4 19C 3.447715 19 3 18.552285 3 18L 3 6C 3 5.447715 3.447715 5 4 5L 13 5M 17 7C 17 8.104569 17.895431 9 19 9C 20.104569 9 21 8.104569 21 7C 21 5.895431 20.104569 5 19 5C 17.895431 5 17 5.895431 17 7M 10 11L 14 11L 14 15M 10 15L 14 11", opacity: 1),
             ])
+        case .IconPinOff:
+            return IconDefinition(figures: [
+                IconFigure(paint: .stroke, commands: "M 15 4.5L 11.75 7.75M 9.182 9.182L 7 10L 5.5 11.5L 12.5 18.5L 14 17L 14.818 14.818M 16.25 12.25L 19.5 9M 9 15L 4.5 19.5M 14.5 4L 20 9.5M 3 3L 21 21", opacity: 1),
+            ])
         case .IconPingPong:
             return IconDefinition(figures: [
                 IconFigure(paint: .stroke, commands: "M 12.718 20.713C 9.371513 21.659166 5.808282 20.225902 4.049042 17.226022C 2.289802 14.226142 2.778504 10.416675 5.238 7.958L 5.958 7.238C 8.367606 4.828376 12.081355 4.305066 15.063 5.955L 17.45 3.61C 18.239703 2.827398 19.50523 2.80419 20.323096 3.557312C 21.140963 4.310433 21.221968 5.573578 20.507 6.425L 20.391 6.551L 18.045 8.938C 19.63504 11.811842 19.211542 15.380169 16.993 17.802M 11 18C 11 19.656854 12.343146 21 14 21C 15.656854 21 17 19.656854 17 18C 17 16.343146 15.656854 15 14 15C 12.343146 15 11 16.343146 11 18M 9.3 5.3L 18.7 14.7", opacity: 1),
@@ -1306,318 +1618,6 @@ enum Catalog12 {
         case .IconPlant:
             return IconDefinition(figures: [
                 IconFigure(paint: .stroke, commands: "M 7 15L 17 15L 17 19C 17 20.104569 16.104569 21 15 21L 9 21C 7.895431 21 7 20.104569 7 19L 7 15M 12 9C 12 5.686292 9.313708 3 6 3L 3 3L 3 5C 3 8.313708 5.686292 11 9 11L 12 11M 12 11C 12 7.686292 14.686292 5 18 5L 21 5L 21 6C 21 9.313708 18.313708 12 15 12L 12 12M 12 15L 12 9", opacity: 1),
-            ])
-        case .IconPlant2:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 2 9C 2 14.522847 6.477153 19 12 19C 17.522847 19 22 14.522847 22 9M 12 19C 12 13.477153 16.477153 9 22 9M 2 9C 7.522847 9 12 13.477153 12 19M 12 4C 14.039217 5.9467 15.130599 8.68428 14.99 11.5M 9.01 11.5C 8.869401 8.68428 9.960783 5.9467 12 4", opacity: 1),
-            ])
-        case .IconPlant2Off:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 2 9C 2 14.523 6.477 19 12 19C 13.921925 19.003246 15.803684 18.449971 17.418 17.407M 19.555 15.552C 21.135074 13.735273 22.003643 11.40772 22 9M 12 19C 12 17.012 12.58 15.16 13.58 13.603M 15.458 11.436C 17.273427 9.861445 19.59688 8.996277 22 9M 2 9C 7.522847 9 12 13.477153 12 19M 12 4C 13.915734 5.829901 14.999653 8.363741 15 11.013M 9.01 11.5C 8.971214 10.723593 9.02594 9.945339 9.173 9.182M 10.255 6.24C 10.723592 5.411747 11.311562 4.656989 12 4M 3 3L 21 21", opacity: 1),
-            ])
-        case .IconPlantOff:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 17 17L 17 19C 17 20.104569 16.104569 21 15 21L 9 21C 7.895431 21 7 20.104569 7 19L 7 15L 15 15M 11.9 7.908C 11.44948 5.470299 9.546186 3.560647 7.11 3.102M 3 3L 3 5C 3 8.313708 5.686292 11 9 11L 11 11M 12.531 8.528C 13.502434 6.379565 15.64215 4.999255 18 5L 21 5L 21 6C 21.000385 8.9423 18.867156 11.450761 15.963 11.923M 12 15L 12 12M 3 3L 21 21", opacity: 1),
-            ])
-        case .IconPlayBasketball:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 9.007 5C 9.007 6.104569 9.902431 7 11.007 7C 12.111569 7 13.007 6.104569 13.007 5C 13.007 3.895431 12.111569 3 11.007 3C 9.902431 3 9.007 3.895431 9.007 5M 5 21L 8 18L 8.75 16.5M 14 21L 14 17L 10 14L 10.5 8M 5 12L 6 9L 10.5 8L 14 11L 18 10.5M 18.007 15.5C 18.007 16.328427 18.678573 17 19.507 17C 20.335427 17 21.007 16.328427 21.007 15.5C 21.007 14.671573 20.335427 14 19.507 14C 18.678573 14 18.007 14.671573 18.007 15.5", opacity: 1),
-            ])
-        case .IconPlayBug:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 3.5 18C 3.5 19.656854 4.619288 21 6 21C 7.380712 21 8.5 19.656854 8.5 18C 8.5 16.343146 7.380712 15 6 15C 4.619288 15 3.5 16.343146 3.5 18M 2 18L 3.5 18M 8.5 18L 10 18M 9.5 14.5L 8 16M 2.5 14.5L 4 16M 2.5 21.5L 4 20M 8 20L 9.5 21.5M 13 16L 21 11L 8 3L 8 11", opacity: 1),
-            ])
-        case .IconPlayBugs:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 3.5 18C 3.5 19.656854 4.619288 21 6 21C 7.380712 21 8.5 19.656854 8.5 18C 8.5 16.343146 7.380712 15 6 15C 4.619288 15 3.5 16.343146 3.5 18M 2 17.5L 3.5 17.5M 8.5 17.5L 10 17.5M 9.5 14.5L 8 16M 2.5 14.5L 4 16M 2.5 21.5L 4 20M 8 20L 9.5 21.5M 15.5 16L 22 11L 11 3M 13 12.5L 15 11L 4 3L 4 11", opacity: 1),
-            ])
-        case .IconPlayCard:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 12 16L 9 12L 12 8L 15 12L 12 16", opacity: 1),
-            ])
-        case .IconPlayCard1:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 12 9L 12 15", opacity: 1),
-            ])
-        case .IconPlayCard10:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 9 9L 9 15M 12 13C 12 14.105 12.672 15 13.5 15C 14.328 15 15 14.105 15 13L 15 11C 15 9.895 14.328 9 13.5 9C 12.672 9 12 9.895 12 11L 12 13", opacity: 1),
-            ])
-        case .IconPlayCard10Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 9 8C 8.447715 8 8 8.447715 8 9L 8 15C 8 15.552285 8.447715 16 9 16C 9.552285 16 10 15.552285 10 15L 10 9C 10 8.447715 9.552285 8 9 8M 13.5 8C 12.047 8 11 9.395 11 11L 11 13C 11 14.605 12.047 16 13.5 16C 14.953 16 16 14.605 16 13L 16 11C 16 9.395 14.953 8 13.5 8M 13.5 10C 13.703 10 14 10.395 14 11L 14 13C 14 13.605 13.703 14 13.5 14C 13.297 14 13 13.605 13 13L 13 11C 13 10.395 13.297 10 13.5 10M 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard1Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 12 8C 11.447715 8 11 8.447715 11 9L 11 15C 11 15.552285 11.447715 16 12 16C 12.552285 16 13 15.552285 13 15L 13 9C 13 8.447715 12.552285 8 12 8M 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard2:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 9L 13 9C 13.552285 9 14 9.447715 14 10L 14 11C 14 11.552285 13.552285 12 13 12L 11 12C 10.447715 12 10 12.447715 10 13L 10 14C 10 14.552285 10.447715 15 11 15L 14 15", opacity: 1),
-            ])
-        case .IconPlayCard2Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.447715 18 16 18.447715 16 19C 16 19.552285 16.447715 20 17 20L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 13 8L 10 8C 9.447715 8 9 8.447715 9 9C 9 9.552285 9.447715 10 10 10L 13 10L 13 11L 11 11C 9.895431 11 9 11.895431 9 13L 9 14C 9 15.104569 9.895431 16 11 16L 14 16C 14.552285 16 15 15.552285 15 15C 15 14.447715 14.552285 14 14 14L 11 14L 11 13L 13 13C 14.104569 13 15 12.104569 15 11L 15 10C 15 8.895431 14.104569 8 13 8M 7.01 4L 7 4C 6.447715 4 6 4.447715 6 5C 6 5.552285 6.447715 6 7 6L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard3:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 9L 12.5 9C 13.328427 9 14 9.671573 14 10.5C 14 11.328427 13.328427 12 12.5 12L 11 12L 12.5 12C 13.328427 12 14 12.671573 14 13.5C 14 14.328427 13.328427 15 12.5 15L 10 15", opacity: 1),
-            ])
-        case .IconPlayCard3Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 12.5 8L 10 8C 9.447715 8 9 8.447715 9 9C 9 9.552285 9.447715 10 10 10L 12.5 10C 12.758989 9.999523 12.975474 10.196892 12.998875 10.454822C 13.022276 10.712752 12.844846 10.945859 12.59 10.992L 12.5 11L 11 11C 9.713 11 9.668 12.864 10.867 12.993L 11 13L 12.5 13C 12.776142 13 13 13.223858 13 13.5C 13 13.776142 12.776142 14 12.5 14L 10 14C 9.447715 14 9 14.447715 9 15C 9 15.552285 9.447715 16 10 16L 12.5 16C 13.880712 16 15 14.880712 15 13.5L 14.995 13.336C 14.963808 12.862245 14.798357 12.407167 14.518 12.024L 14.499 12L 14.518 11.976C 15.073917 11.21603 15.155676 10.208167 14.729522 9.36853C 14.303368 8.528893 13.441593 7.999916 12.5 8M 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard4:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 9L 10 11C 10 11.552285 10.447715 12 11 12L 14 12M 14 9L 14 15", opacity: 1),
-            ])
-        case .IconPlayCard4Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 14 8C 13.447715 8 13 8.447715 13 9L 13 11L 11 11L 11 9C 11 8.447715 10.552285 8 10 8C 9.447715 8 9 8.447715 9 9L 9 11C 9 12.104569 9.895431 13 11 13L 13 13L 13 15C 13.000067 15.506975 13.379507 15.933684 13.883 15.993L 14 16C 14.552285 16 15 15.552285 15 15L 15 9C 15 8.447715 14.552285 8 14 8M 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard5:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 15L 13 15C 13.552285 15 14 14.552285 14 14L 14 13C 14 12.447715 13.552285 12 13 12L 10 12L 10 9L 14 9", opacity: 1),
-            ])
-        case .IconPlayCard5Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.447715 18 16 18.447715 16 19C 16 19.552285 16.447715 20 17 20L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 14 8L 10 8C 9.447715 8 9 8.447715 9 9L 9 12C 9 12.552285 9.447715 13 10 13L 13 13L 13 14L 10 14C 9.447715 14 9 14.447715 9 15C 9 15.552285 9.447715 16 10 16L 13 16C 14.104569 16 15 15.104569 15 14L 15 13L 14.995 12.85C 14.916503 11.806323 14.046625 10.999669 13 11L 11 11L 11 10L 14 10C 14.552285 10 15 9.552285 15 9C 15 8.447715 14.552285 8 14 8M 7.01 4L 7 4C 6.447715 4 6 4.447715 6 5C 6 5.552285 6.447715 6 7 6L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard6:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 14 9L 11 9C 10.447715 9 10 9.447715 10 10L 10 14C 10 14.552285 10.447715 15 11 15L 13 15C 13.552285 15 14 14.552285 14 14L 14 13C 14 12.447715 13.552285 12 13 12L 10 12", opacity: 1),
-            ])
-        case .IconPlayCard6Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 14 8L 11 8C 9.895431 8 9 8.895431 9 10L 9 14C 9 15.104569 9.895431 16 11 16L 13 16C 14.104569 16 15 15.104569 15 14L 15 13L 14.995 12.85C 14.916503 11.806323 14.046625 10.999669 13 11L 11 11L 11 10L 14 10C 14.552285 10 15 9.552285 15 9C 15 8.447715 14.552285 8 14 8M 13 13L 13 14L 11 14L 11 13ZM 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard7:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 10 9L 14 9L 12 15M 8 6L 8.01 6M 16 18L 16.01 18", opacity: 1),
-            ])
-        case .IconPlayCard7Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.447715 18 16 18.447715 16 19C 16 19.552285 16.447715 20 17 20L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 14 8L 10 8C 9.447715 8 9 8.447715 9 9L 9.007 9.117C 9.066316 9.620493 9.493025 9.999933 10 10L 12.612 10L 11.052 14.684C 10.929806 15.02534 11.001933 15.406082 11.240508 15.679079C 11.479082 15.952075 11.846729 16.074559 12.201363 15.999195C 12.555996 15.92383 12.842061 15.662423 12.949 15.316L 14.949 9.316C 15.050576 9.011027 14.999356 8.675818 14.811342 8.415095C 14.623328 8.154371 14.321444 7.999923 14 8M 7.01 4L 7 4C 6.447715 4 6 4.447715 6 5C 6 5.552285 6.447715 6 7 6L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard8:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 12 12L 11 12C 10.447715 12 10 11.552285 10 11L 10 10C 10 9.447715 10.447715 9 11 9L 13 9C 13.552285 9 14 9.447715 14 10L 14 11C 14 11.552285 13.552285 12 13 12L 12 12M 12 12L 11 12C 10.447715 12 10 12.447715 10 13L 10 14C 10 14.552285 10.447715 15 11 15L 13 15C 13.552285 15 14 14.552285 14 14L 14 13C 14 12.447715 13.552285 12 13 12", opacity: 1),
-            ])
-        case .IconPlayCard8Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 13 8L 11 8C 9.895431 8 9 8.895431 9 10L 9 11C 9 11.365 9.098 11.707 9.268 12.001C 9.098 12.294 9 12.636 9 13L 9 14C 9 15.104569 9.895431 16 11 16L 13 16C 14.104569 16 15 15.104569 15 14L 15 13C 14.999985 12.648922 14.907554 12.304033 14.732 12C 14.902 11.707 15 11.365 15 11L 15 10C 15 8.895431 14.104569 8 13 8M 13 13L 13 14L 11 14L 11 13ZM 13 10L 13 11L 11 11L 11 10ZM 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCard9:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 15L 13 15C 13.552285 15 14 14.552285 14 14L 14 10C 14 9.447715 13.552285 9 13 9L 11 9C 10.447715 9 10 9.447715 10 10L 10 11C 10 11.552285 10.447715 12 11 12L 14 12", opacity: 1),
-            ])
-        case .IconPlayCard9Filled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.447715 18 16 18.447715 16 19C 16 19.552285 16.447715 20 17 20L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 13 8L 11 8C 9.895431 8 9 8.895431 9 10L 9 11L 9.005 11.15C 9.083497 12.193677 9.953375 13.000331 11 13L 13 13L 13 14L 10 14C 9.447715 14 9 14.447715 9 15C 9 15.552285 9.447715 16 10 16L 13 16C 14.104569 16 15 15.104569 15 14L 15 10C 15 8.895431 14.104569 8 13 8M 13 10L 13 11L 11 11L 11 10ZM 7.01 4L 7 4C 6.447715 4 6 4.447715 6 5C 6 5.552285 6.447715 6 7 6L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCardA:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 15L 10 11C 10 9.895431 10.895431 9 12 9C 13.104569 9 14 9.895431 14 11L 14 15M 10 13L 14 13", opacity: 1),
-            ])
-        case .IconPlayCardAFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 12 8C 10.343146 8 9 9.343146 9 11L 9 15C 9 15.552285 9.447715 16 10 16C 10.552285 16 11 15.552285 11 15L 11 14L 13 14L 13 15C 13.000067 15.506975 13.379507 15.933684 13.883 15.993L 14 16C 14.552285 16 15 15.552285 15 15L 15 11C 15 9.343146 13.656854 8 12 8M 12 10C 12.552285 10 13 10.447715 13 11L 13 12L 11 12L 11 11C 11.000067 10.493025 11.379507 10.066316 11.883 10.007ZM 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCardFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.616941 1.999152 19.942632 3.281907 19.995 4.898C 19.998333 4.931333 20 4.965333 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 16.01 17L 16 17C 15.447715 17 15 17.447715 15 18C 15 18.552285 15.447715 19 16 19L 16.01 19C 16.562285 19 17.01 18.552285 17.01 18C 17.01 17.447715 16.562285 17 16.01 17M 12.8 7.4C 12.611146 7.148194 12.314757 7 12 7C 11.685243 7 11.388854 7.148194 11.2 7.4L 8.2 11.4C 7.933333 11.755556 7.933333 12.244444 8.2 12.6L 11.188 16.584L 11.2 16.6C 11.204667 16.606667 11.210333 16.613333 11.217 16.62C 11.23926 16.651543 11.265099 16.680402 11.294 16.706L 11.31 16.724L 11.328 16.74C 11.344667 16.756 11.362 16.770333 11.38 16.783L 11.405 16.803C 11.431039 16.824453 11.459182 16.843215 11.489 16.859L 11.545 16.889C 11.555667 16.895667 11.566667 16.901667 11.578 16.907L 11.621 16.924C 11.644681 16.935756 11.669469 16.945135 11.695 16.952C 11.793202 16.98511 11.896386 17.00101 12 16.999L 12.047 16.999C 12.078808 16.997182 12.110511 16.993845 12.142 16.989C 12.197271 16.981237 12.251794 16.96886 12.305 16.952L 12.33 16.944L 12.379 16.924C 12.405791 16.916254 12.43137 16.904811 12.455 16.89C 12.483028 16.877166 12.509808 16.861767 12.535 16.844C 12.564355 16.825488 12.592727 16.805461 12.62 16.784C 12.651598 16.761428 12.68046 16.735251 12.706 16.706L 12.724 16.69L 12.74 16.672L 12.783 16.62L 12.8 16.6L 12.809 16.588L 15.8 12.6C 16.066667 12.244444 16.066667 11.755556 15.8 11.4ZM 8.01 5L 8 5C 7.447715 5 7 5.447715 7 6C 7 6.552285 7.447715 7 8 7L 8.01 7C 8.562285 7 9.01 6.552285 9.01 6C 9.01 5.447715 8.562285 5 8.01 5", opacity: 1),
-            ])
-        case .IconPlayCardJ:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 9L 14 9L 14 13C 14 14.104569 13.104569 15 12 15C 10.895431 15 10 14.104569 10 13", opacity: 1),
-            ])
-        case .IconPlayCardJFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.447715 18 16 18.447715 16 19C 16 19.552285 16.447715 20 17 20L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 14 8L 10 8C 9.447715 8 9 8.447715 9 9L 9.007 9.117C 9.066316 9.620493 9.493025 9.999933 10 10L 13 10L 13 13C 13 13.552285 12.552285 14 12 14C 11.447715 14 11 13.552285 11 13C 11 12.447715 10.552285 12 10 12C 9.447715 12 9 12.447715 9 13C 9 14.656854 10.343146 16 12 16C 13.656854 16 15 14.656854 15 13L 15 9C 15 8.447715 14.552285 8 14 8M 7.01 4L 7 4C 6.447715 4 6 4.447715 6 5C 6 5.552285 6.447715 6 7 6L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCardK:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 10 9L 10 15M 14 9L 11 12L 14 15M 10 12L 11 12", opacity: 1),
-            ])
-        case .IconPlayCardKFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 10 8C 9.447715 8 9 8.447715 9 9L 9 15C 9 15.552285 9.447715 16 10 16C 10.552285 16 11 15.552285 11 15L 11 13.415L 13.293 15.707C 13.649269 16.063235 14.214915 16.098802 14.613 15.79L 14.707 15.707L 14.79 15.613C 15.098802 15.214915 15.063235 14.649269 14.707 14.293L 12.415 12L 14.707 9.707C 14.966957 9.455926 15.071213 9.084122 14.979697 8.734493C 14.888182 8.384863 14.615137 8.111818 14.265507 8.020303C 13.915878 7.928787 13.544074 8.033043 13.293 8.293L 11 10.584L 11 9C 10.999933 8.493025 10.620493 8.066316 10.117 8.007ZM 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCardOff:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 7 3L 17 3C 18.104569 3 19 3.895431 19 5L 19 15M 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5M 16 18L 16.01 18M 13.716 13.712L 12 16L 9 12L 10.29 10.28M 3 3L 21 21", opacity: 1),
-            ])
-        case .IconPlayCardQ:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 12 9C 13.104569 9 14 9.895431 14 11L 14 13C 14 14.104569 13.104569 15 12 15C 10.895431 15 10 14.104569 10 13L 10 11C 10 9.895431 10.895431 9 12 9M 13 14L 14.5 15.5", opacity: 1),
-            ])
-        case .IconPlayCardQFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 12 8C 10.343146 8 9 9.343146 9 11L 9 13C 8.999676 14.030273 9.528051 14.98864 10.399444 15.538309C 11.270837 16.087979 12.363331 16.152048 13.293 15.708L 13.793 16.208C 14.183741 16.598465 14.817035 16.598241 15.2075 16.2075C 15.597965 15.816759 15.597741 15.183465 15.207 14.793L 14.708 14.293C 14.895 13.901 15 13.463 15 13L 15 11C 15 9.343146 13.656854 8 12 8M 12 10C 12.552285 10 13 10.447715 13 11L 13 13C 13 13.552285 12.552285 14 12 14C 11.447715 14 11 13.552285 11 13L 11 11C 11 10.447715 11.447715 10 12 10M 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayCardStar:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 5L 19 19C 19 20.104569 18.104569 21 17 21L 7 21C 5.895431 21 5 20.104569 5 19L 5 5C 5 3.895431 5.895431 3 7 3L 17 3C 18.104569 3 19 3.895431 19 5M 8 6L 8.01 6M 16 18L 16.01 18M 11.75 14.112L 10.12 14.965C 10.021572 15.015667 9.903027 15.006748 9.813288 14.941924C 9.723548 14.877101 9.67783 14.767364 9.695 14.658L 10.005 12.85L 8.688 11.57C 8.607784 11.492324 8.578888 11.375703 8.61356 11.269562C 8.648231 11.16342 8.740398 11.086344 8.851 11.071L 10.671 10.807L 11.486 9.163C 11.535584 9.062803 11.637705 8.999398 11.7495 8.999398C 11.861295 8.999398 11.963416 9.062803 12.013 9.163L 12.827 10.807L 14.647 11.071C 14.757775 11.086027 14.850248 11.162979 14.885152 11.26918C 14.920055 11.37538 14.891262 11.492188 14.811 11.57L 13.493 12.85L 13.803 14.657C 13.822241 14.766958 13.777108 14.878265 13.686719 14.94377C 13.596331 15.009275 13.476505 15.017516 13.378 14.965L 11.75 14.112", opacity: 1),
-            ])
-        case .IconPlayCardStarFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 2C 18.656854 2 20 3.343146 20 5L 20 19C 20 20.656854 18.656854 22 17 22L 7 22C 5.343146 22 4 20.656854 4 19L 4 5C 4 3.343146 5.343146 2 7 2ZM 17.01 18L 17 18C 16.470907 18.000587 16.033835 18.41321 16.002828 18.941395C 15.971821 19.469579 16.35761 19.930509 16.883 19.993L 17.01 20C 17.562285 20 18.01 19.552285 18.01 19C 18.01 18.447715 17.562285 18 17.01 18M 12.03 8.5L 11.915 8.505C 11.531 8.545 11.191 8.778 11.017 9.128L 10.507 10.155L 9.369 10.321C 8.946 10.38 8.589 10.678 8.455 11.089L 8.422 11.214C 8.344614 11.592609 8.466069 11.984509 8.744 12.253L 9.564 13.05L 9.37 14.177C 9.3 14.609 9.477 15.034 9.824 15.285L 9.931 15.353C 10.264121 15.541087 10.669785 15.547861 11.009 15.371L 12.031 14.835L 13.05 15.37C 13.427 15.57 13.89 15.538 14.24 15.284L 14.34 15.204C 14.621 14.945 14.756 14.559 14.69 14.176L 14.496 13.05L 15.319 12.251C 15.629 11.949 15.739 11.499 15.606 11.09L 15.564 10.98C 15.405786 10.624746 15.076011 10.375809 14.691 10.321L 13.553 10.155L 13.045 9.129C 12.854559 8.74303 12.461396 8.498757 12.031 8.499M 7.01 4L 7 4C 6.470907 4.000587 6.033835 4.41321 6.002828 4.941395C 5.971821 5.469579 6.35761 5.930509 6.883 5.993L 7.01 6C 7.562285 6 8.01 5.552285 8.01 5C 8.01 4.447715 7.562285 4 7.01 4", opacity: 1),
-            ])
-        case .IconPlayFootball:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 3 17L 8 18L 8.75 16.5M 14 21L 14 17L 10 14L 11 8M 6 12L 6 9L 11 8L 14 11L 17 12M 18.007 19.5C 18.007 20.328427 18.678573 21 19.507 21C 20.335427 21 21.007 20.328427 21.007 19.5C 21.007 18.671573 20.335427 18 19.507 18C 18.678573 18 18.007 18.671573 18.007 19.5M 10.007 5C 10.007 6.104569 10.902431 7 12.007 7C 13.111569 7 14.007 6.104569 14.007 5C 14.007 3.895431 13.111569 3 12.007 3C 10.902431 3 10.007 3.895431 10.007 5", opacity: 1),
-            ])
-        case .IconPlayHandball:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 13 21L 16.5 19L 12 15L 14 10.5M 5 7L 9 10L 14 10.5L 18 13L 20.5 16M 4 20L 9 19L 10.5 17M 13.007 8C 13.007 9.10457 13.90243 10 15.007 10C 16.11157 10 17.007 9.10457 17.007 8C 17.007 6.895431 16.111569 6 15.007 6C 13.902431 6 13.007 6.895431 13.007 8M 6.007 3.5C 6.007 4.328427 6.678573 5 7.507 5C 8.335427 5 9.007 4.328427 9.007 3.5C 9.007 2.671573 8.335427 2 7.507 2C 6.678573 2 6.007 2.671573 6.007 3.5", opacity: 1),
-            ])
-        case .IconPlayVolleyball:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 11.007 5C 11.007 6.104569 11.902431 7 13.007 7C 14.111569 7 15.007 6.104569 15.007 5C 15.007 3.895431 14.111569 3 13.007 3C 11.902431 3 11.007 3.895431 11.007 5M 19.007 9.5C 19.007 10.328427 19.678573 11 20.507 11C 21.335427 11 22.007 10.328427 22.007 9.5C 22.007 8.671573 21.335427 8 20.507 8C 19.678573 8 19.007 8.671573 19.007 9.5M 2 16L 7 17L 7.5 14.5M 11.5 21L 14 15.5L 8.5 12L 12 8L 15 12L 19 14", opacity: 1),
-            ])
-        case .IconPlayerEject:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 5 12L 19 12L 12 4L 5 12M 5 17C 5 16.447715 5.447715 16 6 16L 18 16C 18.552285 16 19 16.447715 19 17L 19 19C 19 19.552285 18.552285 20 18 20L 6 20C 5.447715 20 5 19.552285 5 19L 5 17", opacity: 1),
-            ])
-        case .IconPlayerEjectFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 11.247 3.341L 4.247 11.341C 3.682 11.988 4.141 13 5 13L 19 13C 19.86 13 20.318 11.988 19.753 11.341L 12.753 3.341C 12.563104 3.123694 12.288587 2.999021 12 2.999021C 11.711413 2.999021 11.436896 3.123694 11.247 3.341ZM 18 15L 6 15C 4.895431 15 4 15.895431 4 17L 4 19C 4 20.104569 4.895431 21 6 21L 18 21C 19.104569 21 20 20.104569 20 19L 20 17C 20 15.895431 19.104569 15 18 15Z", opacity: 1),
-            ])
-        case .IconPlayerPause:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 6 6C 6 5.447715 6.447715 5 7 5L 9 5C 9.552285 5 10 5.447715 10 6L 10 18C 10 18.552285 9.552285 19 9 19L 7 19C 6.447715 19 6 18.552285 6 18L 6 6M 14 6C 14 5.447715 14.447715 5 15 5L 17 5C 17.552285 5 18 5.447715 18 6L 18 18C 18 18.552285 17.552285 19 17 19L 15 19C 14.447715 19 14 18.552285 14 18L 14 6", opacity: 1),
-            ])
-        case .IconPlayerPauseFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 9 4L 7 4C 5.895431 4 5 4.895431 5 6L 5 18C 5 19.104569 5.895431 20 7 20L 9 20C 10.104569 20 11 19.104569 11 18L 11 6C 11 4.895431 10.104569 4 9 4ZM 17 4L 15 4C 13.895431 4 13 4.895431 13 6L 13 18C 13 19.104569 13.895431 20 15 20L 17 20C 18.104569 20 19 19.104569 19 18L 19 6C 19 4.895431 18.104569 4 17 4Z", opacity: 1),
-            ])
-        case .IconPlayerPlay:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 7 4L 7 20L 20 12L 7 4", opacity: 1),
-            ])
-        case .IconPlayerPlayFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 6 4L 6 20C 5.999898 20.362312 6.195778 20.69634 6.512025 20.873139C 6.828271 21.049939 7.215412 21.041852 7.524 20.852L 20.524 12.852C 20.820064 12.670073 21.000458 12.347493 21.000458 12C 21.000458 11.652507 20.820064 11.329927 20.524 11.148L 7.524 3.148C 7.215412 2.958148 6.828271 2.950061 6.512025 3.126861C 6.195778 3.30366 5.999898 3.637688 6 4Z", opacity: 1),
-            ])
-        case .IconPlayerRecord:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 5 12C 5 15.865993 8.134007 19 12 19C 15.865993 19 19 15.865993 19 12C 19 8.134007 15.865993 5 12 5C 8.134007 5 5 8.134007 5 12", opacity: 1),
-            ])
-        case .IconPlayerRecordFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 8 5.072C 11.11285 3.274837 15.042137 3.774394 17.606255 6.293307C 20.170373 8.812221 20.739733 12.732002 18.998217 15.876322C 17.256701 19.020642 13.631916 20.61745 10.136406 19.780171C 6.640896 18.942892 4.132941 15.877111 4.005 12.285L 4 12L 4.005 11.715C 4.103287 8.960285 5.612811 6.450204 8 5.072Z", opacity: 1),
-            ])
-        case .IconPlayerSkipBack:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 20 5L 20 19L 8 12L 20 5M 4 5L 4 19", opacity: 1),
-            ])
-        case .IconPlayerSkipBackFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 19.496 4.136L 7.496 11.136C 7.188568 11.315154 6.999492 11.644176 6.999492 12C 6.999492 12.355824 7.188568 12.684846 7.496 12.864L 19.496 19.864C 19.805331 20.044505 20.187575 20.045803 20.498125 19.867402C 20.808674 19.689001 21.000106 19.358145 21 19L 21 5C 21.000106 4.641855 20.808674 4.310999 20.498125 4.132598C 20.187575 3.954197 19.805331 3.955495 19.496 4.136ZM 4 4C 4.506975 4.000067 4.933684 4.379507 4.993 4.883L 5 5L 5 19C 4.999413 19.529093 4.58679 19.966165 4.058605 19.997172C 3.530421 20.028179 3.069491 19.64239 3.007 19.117L 3 19L 3 5C 3 4.447715 3.447715 4 4 4Z", opacity: 1),
-            ])
-        case .IconPlayerSkipForward:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 4 5L 4 19L 16 12L 4 5M 20 5L 20 19", opacity: 1),
-            ])
-        case .IconPlayerSkipForwardFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 3 5L 3 19C 2.999894 19.358145 3.191326 19.689001 3.501875 19.867402C 3.812425 20.045803 4.194669 20.044505 4.504 19.864L 16.504 12.864C 16.811432 12.684846 17.000508 12.355824 17.000508 12C 17.000508 11.644176 16.811432 11.315154 16.504 11.136L 4.504 4.136C 4.194669 3.955495 3.812425 3.954197 3.501875 4.132598C 3.191326 4.310999 2.999894 4.641855 3 5ZM 20 4C 20.506975 4.000067 20.933684 4.379507 20.993 4.883L 21 5L 21 19C 20.999413 19.529093 20.58679 19.966165 20.058605 19.997172C 19.530421 20.028179 19.069491 19.64239 19.007 19.117L 19 19L 19 5C 19 4.447715 19.447715 4 20 4Z", opacity: 1),
-            ])
-        case .IconPlayerStop:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 5 7C 5 5.895431 5.895431 5 7 5L 17 5C 18.104569 5 19 5.895431 19 7L 19 17C 19 18.104569 18.104569 19 17 19L 7 19C 5.895431 19 5 18.104569 5 17L 5 7", opacity: 1),
-            ])
-        case .IconPlayerStopFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 17 4L 7 4C 5.343146 4 4 5.343146 4 7L 4 17C 4 18.656854 5.343146 20 7 20L 17 20C 18.656854 20 20 18.656854 20 17L 20 7C 20 5.343146 18.656854 4 17 4Z", opacity: 1),
-            ])
-        case .IconPlayerTrackNext:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 3 5L 3 19L 11 12L 3 5M 14 5L 14 19L 22 12L 14 5", opacity: 1),
-            ])
-        case .IconPlayerTrackNextFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 2 5L 2 19C 2 19.86 3.012 20.318 3.659 19.753L 11.659 12.753C 11.876306 12.563104 12.000979 12.288587 12.000979 12C 12.000979 11.711413 11.876306 11.436896 11.659 11.247L 3.659 4.247C 3.012 3.682 2 4.141 2 5ZM 13 5L 13 19C 13 19.86 14.012 20.318 14.659 19.753L 22.659 12.753C 22.876306 12.563104 23.000979 12.288587 23.000979 12C 23.000979 11.711413 22.876306 11.436896 22.659 11.247L 14.659 4.247C 14.012 3.682 13 4.141 13 5Z", opacity: 1),
-            ])
-        case .IconPlayerTrackPrev:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 21 5L 21 19L 13 12L 21 5M 10 5L 10 19L 2 12L 10 5", opacity: 1),
-            ])
-        case .IconPlayerTrackPrevFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 20.341 4.247L 12.341 11.247C 12.123694 11.436896 11.999021 11.711413 11.999021 12C 11.999021 12.288587 12.123694 12.563104 12.341 12.753L 20.341 19.753C 20.988 20.318 22 19.859 22 19L 22 5C 22 4.14 20.988 3.682 20.341 4.247ZM 9.341 4.247L 1.341 11.247C 1.123694 11.436896 0.999021 11.711413 0.999021 12C 0.999021 12.288587 1.123694 12.563104 1.341 12.753L 9.341 19.753C 9.988 20.318 11 19.859 11 19L 11 5C 11 4.14 9.988 3.682 9.341 4.247Z", opacity: 1),
-            ])
-        case .IconPlaylist:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 11 17C 11 18.656854 12.343146 20 14 20C 15.656854 20 17 18.656854 17 17C 17 15.343146 15.656854 14 14 14C 12.343146 14 11 15.343146 11 17M 17 17L 17 4L 21 4M 13 5L 3 5M 3 9L 13 9M 9 13L 3 13", opacity: 1),
-            ])
-        case .IconPlaylistAdd:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 8L 5 8M 5 12L 14 12M 11 16L 5 16M 15 16L 21 16M 18 13L 18 19", opacity: 1),
-            ])
-        case .IconPlaylistFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 21 3C 21.552285 3 22 3.447715 22 4C 22 4.552285 21.552285 5 21 5L 18 5L 18 17C 17.999855 18.810286 16.783918 20.394812 15.035322 20.86337C 13.286726 21.331927 11.441413 20.567699 10.536107 19.00004C 9.630801 17.432381 9.891204 15.452124 11.171017 14.171807C 12.450831 12.891491 14.430986 12.63031 15.999 13.535L 16 4C 16 3.447715 16.447715 3 17 3ZM 14 5C 14 5.552285 13.552285 6 13 6L 3 6C 2.447715 6 2 5.552285 2 5C 2 4.447715 2.447715 4 3 4L 13 4C 13.552285 4 14 4.447715 14 5M 14 9C 14 9.552285 13.552285 10 13 10L 3 10C 2.447715 10 2 9.552285 2 9C 2 8.447715 2.447715 8 3 8L 13 8C 13.552285 8 14 8.447715 14 9M 10 13C 10 13.552285 9.552285 14 9 14L 3 14C 2.447715 14 2 13.552285 2 13C 2 12.447715 2.447715 12 3 12L 9 12C 9.552285 12 10 12.447715 10 13", opacity: 1),
-            ])
-        case .IconPlaylistOff:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 14 14C 12.343146 14 11 15.343146 11 17C 11 18.656854 12.343146 20 14 20C 15.656854 20 17 18.656854 17 17M 17 13L 17 4L 21 4M 13 5L 9 5M 5 5L 3 5M 3 9L 9 9M 9 13L 3 13M 3 3L 21 21", opacity: 1),
-            ])
-        case .IconPlaylistX:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 19 8L 5 8M 5 12L 12 12M 12 16L 5 16M 16 14L 20 18M 20 14L 16 18", opacity: 1),
-            ])
-        case .IconPlaystationCircle:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 12 21C 16.970563 21 21 16.970563 21 12C 21 7.029437 16.970563 3 12 3C 7.029437 3 3 7.029437 3 12C 3 16.970563 7.029437 21 12 21M 7.5 12C 7.5 14.485281 9.514719 16.5 12 16.5C 14.485281 16.5 16.5 14.485281 16.5 12C 16.5 9.514719 14.485281 7.5 12 7.5C 9.514719 7.5 7.5 9.514719 7.5 12", opacity: 1),
-            ])
-        case .IconPlaystationCircleFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 12 22C 6.477153 22 2 17.522847 2 12C 2 6.477153 6.477153 2 12 2C 17.522847 2 22 6.477153 22 12C 22 17.522847 17.522847 22 12 22M 6.5 12C 6.5 15.037566 8.962434 17.5 12 17.5C 15.037566 17.5 17.5 15.037566 17.5 12C 17.5 8.962434 15.037566 6.5 12 6.5C 8.962434 6.5 6.5 8.962434 6.5 12", opacity: 1),
-            ])
-        case .IconPlaystationSquare:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 12 21C 16.970563 21 21 16.970563 21 12C 21 7.029437 16.970563 3 12 3C 7.029437 3 3 7.029437 3 12C 3 16.970563 7.029437 21 12 21M 8 9C 8 8.447715 8.447715 8 9 8L 15 8C 15.552285 8 16 8.447715 16 9L 16 15C 16 15.552285 15.552285 16 15 16L 9 16C 8.447715 16 8 15.552285 8 15L 8 9", opacity: 1),
-            ])
-        case .IconPlaystationSquareFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 12 22C 9.348 22 6.804 20.95 4.929 19.07C 3.054 17.2 2 14.65 2 12C 2 9.35 3.054 6.8 4.929 4.93C 6.804 3.05 9.348 2 12 2C 14.652 2 17.196 3.05 19.071 4.93C 20.946 6.8 22 9.35 22 12C 22 14.65 20.946 17.2 19.071 19.07C 17.196 20.95 14.652 22 12 22ZM 8 10L 8 14C 8 14.53 8.211 15.04 8.586 15.41C 8.961 15.79 9.47 16 10 16L 14 16C 14.53 16 15.039 15.79 15.414 15.41C 15.789 15.04 16 14.53 16 14L 16 10C 16 9.47 15.789 8.96 15.414 8.59C 15.039 8.21 14.53 8 14 8L 10 8C 9.47 8 8.961 8.21 8.586 8.59C 8.211 8.96 8 9.47 8 10Z", opacity: 1),
-            ])
-        case .IconPlaystationTriangle:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 12 21C 16.970563 21 21 16.970563 21 12C 21 7.029437 16.970563 3 12 3C 7.029437 3 3 7.029437 3 12C 3 16.970563 7.029437 21 12 21M 7.5 15L 16.5 15L 12 7L 7.5 15", opacity: 1),
-            ])
-        case .IconPlaystationTriangleFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 12 22C 6.477153 22 2 17.522847 2 12C 2 6.477153 6.477153 2 12 2C 17.522847 2 22 6.477153 22 12C 22 17.522847 17.522847 22 12 22M 7.5 16L 16.5 16C 16.85526 16.000099 17.183901 15.811707 17.363341 15.505095C 17.542781 15.198483 17.546077 14.819688 17.372 14.51L 12.872 6.51C 12.695003 6.194699 12.361583 5.999506 12 5.999506C 11.638417 5.999506 11.304997 6.194699 11.128 6.51L 6.628 14.51C 6.453923 14.819688 6.457219 15.198483 6.636659 15.505095C 6.816099 15.811707 7.14474 16.000099 7.5 16Z", opacity: 1),
-            ])
-        case .IconPlaystationX:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 12 21C 16.970563 21 21 16.970563 21 12C 21 7.029437 16.970563 3 12 3C 7.029437 3 3 7.029437 3 12C 3 16.970563 7.029437 21 12 21M 8.5 8.5L 15.5 15.5M 8.5 15.5L 15.5 8.5", opacity: 1),
-            ])
-        case .IconPlaystationXFilled:
-            return IconDefinition(figures: [
-                IconFigure(paint: .fill, commands: "M 22 12C 22 17.522847 17.522847 22 12 22C 6.477153 22 2 17.522847 2 12C 2 6.477153 6.477153 2 12 2C 17.522847 2 22 6.477153 22 12M 16.207 14.793L 13.414 12L 16.207 9.207C 16.585972 8.814621 16.580552 8.190915 16.194819 7.805181C 15.809085 7.419448 15.185379 7.414028 14.793 7.793L 12 10.586L 9.207 7.793C 8.814621 7.414028 8.190915 7.419448 7.805181 7.805181C 7.419448 8.190915 7.414028 8.814621 7.793 9.207L 10.586 12L 7.793 14.793C 7.414028 15.185379 7.419448 15.809085 7.805181 16.194819C 8.190915 16.580552 8.814621 16.585972 9.207 16.207L 12 13.414L 14.793 16.207C 15.185379 16.585972 15.809085 16.580552 16.194819 16.194819C 16.580552 15.809085 16.585972 15.185379 16.207 14.793Z", opacity: 1),
-            ])
-        case .IconPlug:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 9.785 6L 18 14.215L 15.946 16.269C 14.488491 17.784843 12.325648 18.394798 10.290905 17.863825C 8.256162 17.332853 6.667147 15.743838 6.136175 13.709095C 5.605202 11.674352 6.215157 9.511509 7.731 8.054L 9.785 6M 4 20L 7.5 16.5M 15 4L 11.5 7.5M 20 9L 16.5 12.5", opacity: 1),
-            ])
-        case .IconPlugConnected:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 7 12L 12 17L 10.5 18.5C 9.611821 19.4175 8.297954 19.784837 7.062719 19.461012C 5.827485 19.137187 4.862813 18.172515 4.538988 16.937281C 4.215163 15.702046 4.5825 14.388179 5.5 13.5L 7 12M 17 12L 12 7L 13.5 5.5C 14.388179 4.5825 15.702046 4.215163 16.937281 4.538988C 18.172515 4.862813 19.137187 5.827485 19.461012 7.062719C 19.784837 8.297954 19.4175 9.611821 18.5 10.5L 17 12M 3 21L 5.5 18.5M 18.5 5.5L 21 3M 10 11L 8 13M 13 14L 11 16", opacity: 1),
-            ])
-        case .IconPlugConnectedX:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 20 16L 16 20M 7 12L 12 17L 10.5 18.5C 9.611821 19.4175 8.297954 19.784837 7.062719 19.461012C 5.827485 19.137187 4.862813 18.172515 4.538988 16.937281C 4.215163 15.702046 4.5825 14.388179 5.5 13.5L 7 12M 17 12L 12 7L 13.5 5.5C 14.388179 4.5825 15.702046 4.215163 16.937281 4.538988C 18.172515 4.862813 19.137187 5.827485 19.461012 7.062719C 19.784837 8.297954 19.4175 9.611821 18.5 10.5L 17 12M 3 21L 5.5 18.5M 18.5 5.5L 21 3M 10 11L 8 13M 13 14L 11 16M 16 16L 20 20", opacity: 1),
-            ])
-        case .IconPlugOff:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 16.123 16.092L 15.946 16.269C 14.488491 17.784843 12.325648 18.394798 10.290905 17.863825C 8.256162 17.332853 6.667147 15.743838 6.136175 13.709095C 5.605202 11.674352 6.215157 9.511509 7.731 8.054L 7.89 7.895M 4 20L 7.5 16.5M 15 4L 11.5 7.5M 20 9L 16.5 12.5M 3 3L 21 21", opacity: 1),
-            ])
-        case .IconPlugX:
-            return IconDefinition(figures: [
-                IconFigure(paint: .stroke, commands: "M 13.55 17.733C 12.036882 18.209335 10.394753 18.04581 9.005286 17.280432C 7.615819 16.515054 6.600025 15.214482 6.194 13.681C 5.659417 11.66542 6.245996 9.517935 7.731 8.054L 9.785 6L 16.95 13.165M 4 20L 7.5 16.5M 15 4L 11.5 7.5M 20 9L 16.5 12.5M 16 16L 20 20M 20 16L 16 20", opacity: 1),
             ])
         default: return .empty
         }
