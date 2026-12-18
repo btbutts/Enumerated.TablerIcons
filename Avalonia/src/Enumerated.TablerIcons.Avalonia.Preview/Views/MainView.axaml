@@ -10,125 +10,230 @@
              x:Class="Enumerated.TablerIcons.Avalonia.Preview.Views.MainView"
              x:DataType="vm:MainViewModel"
              x:Name="_self">
+  <UserControl.Styles>
+    <!-- Tiles only react to the pointer. They cannot be selected or focused. -->
+    <Style Selector="Border.tile">
+      <Setter Property="Background" Value="Transparent"/>
+    </Style>
+    <Style Selector="Border.tile:pointerover">
+      <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}"/>
+    </Style>
+
+    <!--
+      Toolbar controls match the Swift preview: a rounded fill in the icon area's color
+      and no outline in any state. The Fluent theme's own hover and focus fills are dark
+      and outlined, so the template parts are styled directly.
+    -->
+    <Style Selector="Border.toolbar TextBox, Border.toolbar ComboBox, Border.toolbar NumericUpDown">
+      <Setter Property="Height" Value="32"/>
+      <Setter Property="MinHeight" Value="32"/>
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="CornerRadius" Value="6"/>
+      <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style Selector="Border.toolbar TextBox /template/ Border#PART_BorderElement">
+      <Setter Property="Background" Value="{DynamicResource SystemControlBackgroundChromeMediumLowBrush}"/>
+      <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+
+    <Style Selector="Border.toolbar ComboBox /template/ Border#Background">
+      <Setter Property="Background" Value="{DynamicResource SystemControlBackgroundChromeMediumLowBrush}"/>
+      <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <!--
+      The template's keyboard focus frame, reused as the hover and click box behind the
+      chevron, so it matches the Width and Height arrow buttons.
+    -->
+    <Style Selector="Border.toolbar ComboBox /template/ Border#HighlightBackground">
+      <Setter Property="IsVisible" Value="True"/>
+      <Setter Property="Width" Value="26"/>
+      <Setter Property="Height" Value="26"/>
+      <Setter Property="Margin" Value="0,0,3,0"/>
+      <Setter Property="HorizontalAlignment" Value="Right"/>
+      <Setter Property="CornerRadius" Value="4"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="Background" Value="Transparent"/>
+    </Style>
+    <Style Selector="Border.toolbar ComboBox:pointerover /template/ Border#HighlightBackground">
+      <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}"/>
+    </Style>
+    <!-- Held down: the hover color at reduced strength, between idle and hover in both themes. -->
+    <Style Selector="Border.toolbar ComboBox:pressed /template/ Border#HighlightBackground">
+      <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}"/>
+      <Setter Property="Opacity" Value="0.55"/>
+    </Style>
+    <Style Selector="Border.toolbar ComboBoxItem">
+      <Setter Property="HorizontalContentAlignment" Value="Center"/>
+    </Style>
+
+    <Style Selector="Border.toolbar NumericUpDown">
+      <Setter Property="Background" Value="{DynamicResource SystemControlBackgroundChromeMediumLowBrush}"/>
+    </Style>
+    <Style Selector="Border.toolbar ButtonSpinner /template/ StackPanel#PART_SpinnerPanel">
+      <Setter Property="Spacing" Value="2"/>
+      <Setter Property="Margin" Value="0,0,3,0"/>
+    </Style>
+    <Style Selector="Border.toolbar ButtonSpinner /template/ RepeatButton">
+      <Setter Property="Width" Value="26"/>
+      <Setter Property="MinWidth" Value="26"/>
+      <Setter Property="Height" Value="26"/>
+      <Setter Property="VerticalAlignment" Value="Center"/>
+      <Setter Property="CornerRadius" Value="4"/>
+      <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style Selector="Border.toolbar ButtonSpinner /template/ RepeatButton /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style Selector="Border.toolbar ButtonSpinner /template/ RepeatButton:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}"/>
+    </Style>
+    <Style Selector="Border.toolbar ButtonSpinner /template/ RepeatButton:pressed /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListLowBrush}"/>
+      <Setter Property="Opacity" Value="0.55"/>
+    </Style>
+
+    <Style Selector="Border.toolbar ButtonSpinner /template/ RepeatButton PathIcon">
+      <Setter Property="Width" Value="11"/>
+      <Setter Property="Height" Value="7"/>
+    </Style>
+
+    <Style Selector="TextBlock.label">
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="VerticalAlignment" Value="Center"/>
+      <Setter Property="Foreground" Value="{DynamicResource SystemControlForegroundBaseMediumBrush}"/>
+    </Style>
+  </UserControl.Styles>
+
   <Design.DataContext>
     <!-- This only sets the DataContext for the previewer in an IDE,
          to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
     <vm:MainViewModel />
   </Design.DataContext>
 
-    <Grid RowDefinitions="50,*">
+    <Grid RowDefinitions="Auto,*">
 
-        <Border Margin="10,5">
-            <Grid ColumnDefinitions="*,5,140,5,140,5,140">
+        <Border Classes="toolbar"
+                Padding="12,8"
+                Background="{DynamicResource SystemControlBackgroundChromeMediumBrush}"
+                BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}"
+                BorderThickness="0,0,0,1">
+            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="12">
                 <TextBox
-                    FontSize="20"
-                    Padding="40,5,5,5"
-                    Text="{Binding SearchText}"/>
-                <ti:TablerIcon 
-                    Icon="IconSearch"
-                    HorizontalAlignment="Left"
-                    Margin="5"
-                    x:Name="_icon"/>
+                    CornerRadius="8"
+                    VerticalContentAlignment="Center"
+                    Padding="0"
+                    PlaceholderText="Search icons"
+                    Text="{Binding SearchText}">
+                    <TextBox.InnerLeftContent>
+                        <ti:TablerIcon
+                            Icon="IconSearch"
+                            Width="16"
+                            Height="16"
+                            Margin="8,0,6,0"
+                            Brush="{DynamicResource SystemControlForegroundBaseHighBrush}"/>
+                    </TextBox.InnerLeftContent>
+                </TextBox>
 
-                <ComboBox 
-                    SelectedItem="{Binding StrokeWidth}"
-                    Grid.Column="2"
-                    SelectedIndex="4"
-                    VerticalAlignment="Stretch"
-                    HorizontalAlignment="Stretch"
-                    Padding="10,15,10,10">
-                    <sys:Single>2.00</sys:Single>
-                    <sys:Single>1.75</sys:Single>
-                    <sys:Single>1.50</sys:Single>
-                    <sys:Single>1.25</sys:Single>
-                    <sys:Single>1.00</sys:Single>
-                    <sys:Single>0.75</sys:Single>
-                    <sys:Single>0.50</sys:Single>
-                </ComboBox>
-                
-                <TextBlock 
-                    Text="Stroke Width"
-                    Grid.Column="2"
-                    VerticalAlignment="Top"
-                    FontSize="12"
-                    Focusable="False"
-                    IsEnabled="False"
-                    Margin="5,2"/>
-                
-                <NumericUpDown 
-                    Grid.Column="4"
-                    Increment="5"
-                    Maximum="200"
-                    Minimum="10"
-                    Padding="10,15,10,5"
-                    Value="{Binding Width}"/>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                    <TextBlock Classes="label" Text="Stroke Width"/>
+                    <ComboBox
+                        Width="84"
+                        VerticalContentAlignment="Center"
+                        Padding="4,0,0,0"
+                        HorizontalContentAlignment="Center"
+                        MaxDropDownHeight="600"
+                        ItemsSource="{Binding StrokeWidths}"
+                        SelectedItem="{Binding StrokeWidth}">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate x:DataType="sys:Single">
+                                <TextBlock Text="{Binding StringFormat={}{0:0.00}}"/>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
 
-                <TextBlock
-                    Text="Width"
-                    Grid.Column="4"
-                    VerticalAlignment="Top"
-                    FontSize="12"
-                    Focusable="False"
-                    IsEnabled="False"
-                    Margin="5,2"/>
+                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="6">
+                    <TextBlock Classes="label" Text="Width"/>
+                    <NumericUpDown
+                        Width="110"
+                        VerticalContentAlignment="Center"
+                        Padding="0"
+                        TextAlignment="Center"
+                        FormatString="0"
+                        Increment="5"
+                        Maximum="200"
+                        Minimum="10"
+                        Value="{Binding Width}"/>
+                </StackPanel>
 
-                <NumericUpDown
-                    Grid.Column="6"
-                    Increment="5"
-                    Maximum="200"
-                    Minimum="10"
-                    Padding="10,15,10,5"
-                    Value="{Binding Height}"/>
-
-                <TextBlock
-                    Text="Height"
-                    Grid.Column="6"
-                    VerticalAlignment="Top"
-                    FontSize="12"
-                    Focusable="False"
-                    IsEnabled="False"
-                    Margin="5,2"/>
-                
+                <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="6">
+                    <TextBlock Classes="label" Text="Height"/>
+                    <NumericUpDown
+                        Width="110"
+                        VerticalContentAlignment="Center"
+                        Padding="0"
+                        TextAlignment="Center"
+                        FormatString="0"
+                        Increment="5"
+                        Maximum="200"
+                        Minimum="10"
+                        Value="{Binding Height}"/>
+                </StackPanel>
             </Grid>
         </Border>
 
-      <ListBox
+      <ScrollViewer
         Grid.Row="1"
-        ItemsSource="{Binding IconsView}"
-        SelectedItem="{Binding SelectedIcon}"
-        ScrollViewer.VerticalScrollBarVisibility="Visible">
-        <ListBox.ItemTemplate >
+        Background="{DynamicResource SystemControlBackgroundChromeMediumLowBrush}"
+        VerticalScrollBarVisibility="Visible">
+        <ItemsControl
+          Margin="12,4"
+          ItemsSource="{Binding IconsView}">
+        <ItemsControl.ItemTemplate>
           <DataTemplate>
-            <StackPanel
+            <Border
                 x:DataType="vm:IconModel"
-                Spacing="10"
-                HorizontalAlignment="Center">
+                Classes="tile"
+                Padding="6"
+                Margin="0,8"
+                CornerRadius="8">
+            <StackPanel
+                Spacing="8"
+                Width="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).CellWidth}">
               <ti:TablerIcon Icon="{Binding Icon}"
+                              HorizontalAlignment="Center"
+                              Brush="{DynamicResource SystemControlHighlightAccentBrush}"
                               Width="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).Width}"
                               Height="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).Height}"
-                              StrokeWidth="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).StrokeWidth}">
-                <ti:TablerIcon.Brush>
-                  <RadialGradientBrush Center="50%,50%">
-                    <GradientStop Color="Red" Offset="0.1"/>
-                    <GradientStop Color="Green" Offset="0.5"/>
-                    <GradientStop Color="Blue" Offset="0.9"/>
-                  </RadialGradientBrush>
-                </ti:TablerIcon.Brush>
-              </ti:TablerIcon>
+                              StrokeWidth="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).StrokeWidth}"/>
 
-
-              <TextBlock
-                  Text="{Binding Name}"
-                  HorizontalAlignment="Center" />
+              <!-- Always two lines tall, so every row lines up. -->
+              <StackPanel Height="28">
+                <TextBlock
+                    Text="{Binding FirstLine}"
+                    FontSize="{x:Static vm:MainViewModel.NameFontSize}"
+                    LineHeight="{x:Static vm:MainViewModel.NameLineHeight}"
+                    HorizontalAlignment="Center" />
+                <TextBlock
+                    Text="{Binding SecondLine}"
+                    FontSize="{x:Static vm:MainViewModel.NameFontSize}"
+                    LineHeight="{x:Static vm:MainViewModel.NameLineHeight}"
+                    HorizontalAlignment="Center" />
+              </StackPanel>
             </StackPanel>
+            </Border>
           </DataTemplate>
-        </ListBox.ItemTemplate>
+        </ItemsControl.ItemTemplate>
 
         <ItemsControl.ItemsPanel>
           <ItemsPanelTemplate>
-            <WrapPanel />
+            <l:IconGridPanel
+                ItemWidth="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).SlotWidth}"
+                ItemHeight="{Binding $parent[l:MainView].((vm:MainViewModel)DataContext).SlotHeight}"/>
           </ItemsPanelTemplate>
         </ItemsControl.ItemsPanel>
-      </ListBox>
+        </ItemsControl>
+      </ScrollViewer>
     </Grid>
 </UserControl>
